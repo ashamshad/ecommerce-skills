@@ -1,0 +1,11 @@
+{
+  "name": "ecommerce-skills",
+  "version": "1.0.0",
+  "description": "Data-source skills for Claude Code powering marketing/ecommerce optimization across eiderisofficial.com and tooshinyforya.com",
+  "type": "module",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "google-ads-api": "^24.1.0"
+  }
+}

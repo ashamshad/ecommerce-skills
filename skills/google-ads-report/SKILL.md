@@ -1,0 +1,37 @@
+---
+name: google-ads-report
+description: Use when the user asks about Google Ads performance for eiderisofficial.com or tooshinyforya.com — spend, impressions, clicks, conversions, ROAS, CTR, CPC — at account, campaign, ad group, or keyword level, for any date range.
+---
+
+This skill runs a read-only Node.js script that queries the Google Ads API (via GAQL) for campaign performance data. It never writes to or modifies a live campaign.
+
+## Before invoking
+
+If the script fails with a message about missing `.env` values or a missing refresh token, don't retry — tell the user to complete one-time setup (see `README.md` at the repo root: Google Cloud OAuth client + developer token + `scripts/auth/get-refresh-token.js`) and stop there.
+
+If the error message mentions the developer token being on "Test account" access (rather than Basic/Standard), explain to the user that their Basic Access application with Google is likely still pending review — this is expected and not a bug, and the request should be retried later.
+
+## Invoking the script
+
+```
+node <this-skill-dir>/scripts/campaign-report.js --store <store> --start <YYYY-MM-DD> --end <YYYY-MM-DD> --level <account|campaign|ad_group|keyword>
+```
+
+- `--store`: map the user's casual reference to one of the two exact keys: `eiderisofficial` (eiderisofficial.com) or `tooshinyforya` (tooshinyforya.com). Ask for clarification only if genuinely ambiguous.
+- `--start` / `--end`: resolve relative phrases ("last 30 days", "this month", "Q2", "yesterday") into explicit ISO dates yourself before calling the script — the script only accepts explicit dates, it does no date-phrase parsing. Use the current date from context to anchor relative ranges.
+- `--level`: default to `campaign` unless the user asks for account-level totals, or ad-group/keyword granularity. Keyword-level queries return more rows and take longer — only use it when asked.
+
+## Reading the output
+
+On success, the script prints one JSON object to stdout:
+```
+{ "meta": { "store", "customerId", "level", "dateRange", "rowCount" }, "rows": [...] }
+```
+Each row includes `impressions`, `clicks`, `cost`, `conversions`, `conversionsValue`, `ctr`, `avgCpc`, `roas` (null when cost is 0), plus identifying fields for the chosen level (e.g. `campaignName` at campaign level, `keyword`/`matchType` at keyword level).
+
+On failure, the script prints `{"error": "...", "details"?: ...}` to stderr and exits non-zero.
+
+Never dump the raw JSON to the user. Instead:
+1. Present a compact table of the most relevant rows (e.g. sorted by spend, which the script already does).
+2. Summarize: total spend, total conversions, blended ROAS, and call out standout performers or underperformers (e.g. high spend + low ROAS, unusually high CTR/CPC).
+3. If the user asked a comparative or diagnostic question ("what's underperforming", "where should I cut spend"), lead with the answer, not the raw numbers.
