@@ -27,9 +27,11 @@ node <this-skill-dir>/scripts/campaign-report.js --store <store> --start <YYYY-M
 
 On success, the script prints one JSON object to stdout:
 ```
-{ "meta": { "store", "customerId", "level", "dateRange", "rowCount" }, "rows": [...] }
+{ "meta": { "store", "customerId", "level", "dateRange", "currency", "rowCount" }, "rows": [...] }
 ```
 Each row includes `impressions`, `clicks`, `cost`, `conversions`, `conversionsValue`, `ctr`, `avgCpc`, `roas` (null when cost is 0), plus identifying fields for the chosen level (e.g. `campaignName` at campaign level, `keyword`/`matchType` at keyword level).
+
+**Currency**: `meta.currency` is the Google Ads account's own billing currency (an ISO code like `GBP` or `USD`) — cost/revenue figures are in that currency, never assume USD. Always state the currency explicitly when presenting numbers. If the user gives you figures in a different currency (e.g. a Shopify P&L in USD while the Ads account bills in GBP), convert before comparing — don't silently mix currencies. eiderisofficial's Google Ads account bills in GBP (see `stores/eiderisofficial/context.md`).
 
 On failure, the script prints `{"error": "...", "details"?: ...}` to stderr and exits non-zero.
 

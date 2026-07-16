@@ -17,22 +17,22 @@ function buildQuery(level, start, end) {
 
   switch (level) {
     case 'account':
-      return `SELECT customer.id, customer.descriptive_name, ${metrics}
+      return `SELECT customer.id, customer.descriptive_name, customer.currency_code, ${metrics}
               FROM customer
               WHERE ${dateFilter}`;
     case 'campaign':
-      return `SELECT campaign.id, campaign.name, campaign.status, ${metrics}
+      return `SELECT campaign.id, campaign.name, campaign.status, customer.currency_code, ${metrics}
               FROM campaign
               WHERE ${dateFilter} AND campaign.status != 'REMOVED'
               ORDER BY metrics.cost_micros DESC`;
     case 'ad_group':
-      return `SELECT campaign.id, campaign.name, ad_group.id, ad_group.name, ad_group.status, ${metrics}
+      return `SELECT campaign.id, campaign.name, ad_group.id, ad_group.name, ad_group.status, customer.currency_code, ${metrics}
               FROM ad_group
               WHERE ${dateFilter} AND ad_group.status != 'REMOVED'
               ORDER BY metrics.cost_micros DESC`;
     case 'keyword':
       return `SELECT campaign.id, campaign.name, ad_group.id, ad_group.name,
-                     ad_group_criterion.keyword.text, ad_group_criterion.keyword.match_type, ${metrics}
+                     ad_group_criterion.keyword.text, ad_group_criterion.keyword.match_type, customer.currency_code, ${metrics}
               FROM keyword_view
               WHERE ${dateFilter}
               ORDER BY metrics.cost_micros DESC`;
@@ -126,6 +126,7 @@ async function main() {
   const query = buildQuery(values.level, start, end);
   const rawRows = await customer.query(query);
   const rows = rawRows.map((row) => shapeRow(values.level, row));
+  const currency = rawRows[0]?.customer?.currency_code ?? null;
 
   emitSuccess(
     {
@@ -133,6 +134,7 @@ async function main() {
       customerId: account.customerId,
       level: values.level,
       dateRange: { start, end },
+      currency,
       rowCount: rows.length,
     },
     rows
