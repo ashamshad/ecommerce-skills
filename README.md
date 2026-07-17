@@ -36,3 +36,15 @@ Steps 3–5 are per Google login, not per store — if all your stores' ad accou
 ## Store context & niche knowledge
 
 `stores/<store>/context.md` holds durable, human-readable business context for that store — niche, product lines, markets, brand positioning, competitors, seasonality — plus a dated **Learnings log** that skills append to when an analysis surfaces something worth remembering (a pattern, a decision, an open question). This is what keeps the toolkit's knowledge of each store's niche compounding over time instead of resetting with every conversation: read the file before analyzing that store's data, and propose an addition to the log after, rather than treating every session as a blank slate.
+
+## Troubleshooting
+
+### eiderisofficial — duplicate Google Ads conversion tracking
+
+Discovered 2026-07-17: two conversion actions, **"Purchase"** and **"Google Shopping App Purchase"**, were both firing for the same real orders on the `US-Catch All-Pmax-NC` campaign, doubling reported conversions/revenue and feeding inflated signal to Maximize Conversions bidding. Full write-up in `stores/eiderisofficial/context.md`'s Learnings log.
+
+**How to verify the fix actually landed** (a marketing manager reported fixing it, but an API check on 2026-07-17 showed no change yet — both actions still `ENABLED` with the same primary/counted status as before):
+
+1. **Google Ads UI**: Tools & Settings (wrench icon) → Measurement → Conversions. Find "Purchase" and "Google Shopping App Purchase" — one of them should now show as **Paused/Removed**, or show as **not counted in "Conversions"** (Secondary). If both still show as active and counted, the fix hasn't taken effect at the account level.
+2. **Ask what was actually changed and where** — if it was a website/tag-level fix (e.g. removing a duplicate tracking snippet) rather than an Ads-side settings change, step 1 won't show anything different; it'll only show up in the next real order's data.
+3. **The real proof**: the next actual order. Ask Claude to pull the conversion-action breakdown for that order's date — a genuine fix means the order shows up as **one** conversion (from one action), not duplicated across both.
