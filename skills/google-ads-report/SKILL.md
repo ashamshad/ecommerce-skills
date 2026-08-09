@@ -33,6 +33,8 @@ Each row includes `impressions`, `clicks`, `cost`, `conversions`, `conversionsVa
 
 **Currency**: `meta.currency` is the Google Ads account's own billing currency (an ISO code like `GBP` or `USD`) — cost/revenue figures are in that currency, never assume USD. Always state the currency explicitly when presenting numbers. If the user gives you figures in a different currency (e.g. a Shopify P&L in USD while the Ads account bills in GBP), convert before comparing — don't silently mix currencies. eiderisofficial's Google Ads account bills in GBP (see `stores/eiderisofficial/context.md`).
 
+**Conversion reporting lag**: conversions can take up to ~1-3 days to fully post (click-through attribution windows + processing delay) — the most recent 1-3 days of any date range, especially the current day, will under-report real conversions/value. Never conclude a campaign is "underperforming" or "under-attributing" from a range that includes today or yesterday without flagging that those days aren't settled yet; re-check after the lag window clears before treating a recent-day dip as real.
+
 On failure, the script prints `{"error": "...", "details"?: ...}` to stderr and exits non-zero.
 
 Never dump the raw JSON to the user. Instead:

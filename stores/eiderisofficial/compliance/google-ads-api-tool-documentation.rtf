@@ -1,0 +1,44 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat
+{\fonttbl{\f0\fswiss\fcharset0 Arial;}}
+\fs22
+{\fs32\b Eideris Google Ads Reporting & Campaign Management Tool\par}
+{\fs24\i Technical Documentation - Google Ads API Basic Access Application\par}
+\par
+
+{\fs26\b 1. Overview\par}
+\fs22
+This is an internal tool built for Eideris (eiderisofficial.com), a direct-to-consumer e-commerce brand selling bamboo-based home textiles - bedding (sheets, duvet covers, comforters), towels, and sleepwear - manufactured from bamboo viscose fabric. The tool is used exclusively to manage and analyze our own single Google Ads account (Customer ID 325-421-9446), accessed under manager account 506-671-2897. It is not distributed to, resold to, or used by any other business or third party.\par
+\par
+
+{\fs26\b 2. Technology\par}
+\fs22
+Built in Node.js, using the official google-ads-api npm client library to authenticate (OAuth2 client credentials plus refresh token) and communicate with the Google Ads API via GAQL (Google Ads Query Language) and the relevant typed API services.\par
+\par
+
+{\fs26\b 3. Capabilities\par}
+\fs24\b 3.1 Reporting\b0\fs22\par
+- Queries the campaign, ad_group, and ad_group_criterion (keyword) resources via GAQL for a specified date range.\par
+- Returns impressions, clicks, cost, conversions, conversion value, CTR, average CPC, and ROAS at account, campaign, ad group, or keyword level.\par
+- Used to reconcile Google Ads-reported conversions against real Shopify order data, since Ads-reported figures alone previously overstated real revenue for this account (a duplicate conversion-action issue was identified and corrected using this reporting).\par
+\par
+\fs24\b 3.2 Campaign Management\b0\fs22\par
+- Reads and writes audience signals on existing Performance Max asset groups via the Asset Group Signal service (custom segments, first-party data segments, and predefined interest / affinity / life-event categories).\par
+- Does not create new campaigns; only manages configuration on campaigns that already exist within our own account.\par
+\par
+\fs24\b 3.3 Keyword Planning Services\b0\fs22\par
+- Uses the Keyword Plan Idea Service (GenerateKeywordIdeas) to research estimated search volume and CPC ranges for our product category (bamboo bedding) in prospective new geographic markets - currently Finland, Italy, Poland, and Germany, alongside our existing UK market - before committing advertising budget to any of them.\par
+- Looks up geo-target and language constants via the Geo Target Constant service and the language_constant resource, to correctly scope keyword research by country and language.\par
+\par
+
+{\fs26\b 4. Data Handling\par}
+\fs22
+- All data accessed belongs to our own advertiser account; no data is shared with, sold to, or accessed on behalf of any third party.\par
+- Reporting output is used internally for business decision-making: budget allocation, market-expansion research, and campaign optimization.\par
+- Any future Customer Match or remarketing list usage will be built exclusively from our own first-party customer data (Shopify order history), consistent with Google's Customer Match policy and our published privacy policy.\par
+\par
+
+{\fs26\b 5. Access Scope\par}
+\fs22
+- Single Google Ads account (Eideris, Customer ID 325-421-9446) under a single manager account (506-671-2897), both owned and controlled by the applicant.\par
+- No multi-client or agency use; this tool is not offered as a product or service to any other business or advertiser.\par
+}

@@ -7,6 +7,11 @@ Each skill lives under `skills/<name>/` (a `SKILL.md` + `scripts/`) and is made 
 ## Skills
 
 - `skills/google-ads-report` — Google Ads campaign/ad group/keyword performance (spend, impressions, clicks, conversions, ROAS, CTR, CPC).
+- `skills/shopify-sales-report` — Shopify order/sales performance (gross/net sales, discounts, refunds, AOV, new vs returning customers, top products by revenue).
+- `skills/growth-review` — no script of its own; orchestrates the two skills above for the same period and gives an honest, cross-channel marketing/ecommerce verdict (blended ROAS reconciled against Ads-reported ROAS, blended CAC, week-over-week trend, ranked next actions). Start here when the ask is "how's my store/campaign actually doing," not a single-metric pull.
+- `skills/pl-report` — combines the two skills above into a weekly P&L **CSV file** (one row per week: gross/net sales, COGS, gross profit/margin, ad spend, blended and Ads-reported ROAS, CAC, net-profit estimate). Supports `--exclude-order` for real orders that shouldn't count (e.g. the storeowner testing their own checkout).
+- `skills/shopify-cogs-import` — the one write skill in this repo outside of publishing state: imports a per-variant COGS CSV into Shopify's cost-per-item field (dry run by default, requires explicit `--apply` and an explicit `--fx-rate`). `eiderisofficial` has this populated as of 2026-07-27; `shopify-sales-report` doesn't use it yet (still revenue-only) — see that skill's SKILL.md.
+- `skills/okendo-social-proof-import` — fetches a store's Shopify catalog and generates one Okendo review-import CSV per product, sized/rated for social proof (average > 4.5, not all 5-star). Requires the sibling `okendo-csv-reviews-generator` package to be built.
 
 ## One-time setup (first machine / first provider)
 
@@ -19,6 +24,12 @@ Each skill lives under `skills/<name>/` (a `SKILL.md` + `scripts/`) and is made 
 7. Symlink the skill so Claude Code can see it: `ln -s "$(pwd)/skills/google-ads-report" ~/.claude/skills/google-ads-report`.
 
 Steps 3–5 are per Google login, not per store — if all your stores' ad accounts sit under one Google login/MCC, you only do this once, ever. New provider (GA4, Meta Ads, etc.) means repeating the credential-gathering step for that provider only.
+
+**Shopify** (for `okendo-social-proof-import`, `shopify-sales-report`, `growth-review`): `SHOPIFY_CLIENT_ID`/`SHOPIFY_CLIENT_SECRET` in `.env` (a Shopify custom app using the client credentials grant) plus `shopify.shopDomain` per store in `config/accounts.json`. Already configured for `eiderisofficial` (shares the custom app used by `../update-variants-publishing`). To add `tooshinyforya`, create a custom app in that store's Partner/Admin dashboard and either reuse the same env vars (if one app is meant to serve both stores) or extend `lib/config.js`'s `shopify` credential lookup to be per-store. Also requires the sibling `../okendo-csv-reviews-generator` package to be built (`npm run build` there) — this repo calls its compiled CLI as a subprocess rather than duplicating review-generation logic.
+
+**Shopify Admin API access scopes** — set in Partner/Admin Dashboard → your app → Configuration → Admin API access scopes:
+- `read_orders` — required for `shopify-sales-report`/`growth-review` (order revenue, discounts, refunds, line items). Already granted for eiderisofficial's app as of 2026-07-26 (verified live: `read_customers,write_metaobjects,read_orders,write_products,write_publications`).
+- `read_customers` — optional; enables new-vs-returning customer breakdown. Already granted for eiderisofficial. Without it, `shopify-sales-report` still reports sales totals but flags `customerDataAvailable: false`.
 
 ## Adding a new store
 

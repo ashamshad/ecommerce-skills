@@ -1,8 +1,10 @@
 {
   "eiderisofficial": {
-    "googleAds": { "customerId": "000-000-0000" }
+    "googleAds": { "customerId": "000-000-0000" },
+    "shopify": { "shopDomain": "your-store.myshopify.com" }
   },
   "tooshinyforya": {
-    "googleAds": { "customerId": "000-000-0000" }
+    "googleAds": { "customerId": "000-000-0000" },
+    "shopify": { "shopDomain": "your-store.myshopify.com" }
   }
 }
