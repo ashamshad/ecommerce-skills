@@ -1,0 +1,193 @@
+#!/usr/bin/env node
+import { readFile, writeFile } from 'node:fs/promises';
+
+const base = new URL('./reports/spanish-title-audit/', import.meta.url);
+const products = JSON.parse(await readFile(new URL('spanish-storefront.json', base), 'utf8')).products;
+const planner = JSON.parse(await readFile(new URL('keyword-planner-spain.json', base), 'utf8'));
+const keywordSourceAccount = planner.account === 'thedrenn' ? 'The Drenn Google Ads'
+  : planner.account === 'eiderisofficial' ? 'Eideris Google Ads'
+    : `${planner.account} Google Ads`;
+const metrics = new Map(planner.results.map(row => [row.text.toLocaleLowerCase('es'), row]));
+const suggestions = new Map([
+  ['Baggy Washed Flower Denim Jeans', ['Vaqueros baggy lavados con detalles florales', 'Vaqueros before denim/mezclilla; fit and detail retained']],
+  ['Broken Creme Sneakers', ['Zapatillas crema con acabado desgastado', 'Rotas implies defective footwear; description says distressed finish']],
+  ['Camouflage Fur Collar | Reversible Cotton Jacket', ['Chaqueta reversible de camuflaje con cuello de pelo', 'Lead with jacket; avoid implying pure cotton when description says blend']],
+  ['Cartoon Dinosaur Printed Sweater', ['Jersey con estampado de dinosaurio', 'Jersey is the stronger Spain term than suéter']],
+  ['Cheetah Print Suede French Terry Tracksuit', ['', 'Verify fabric and print: source title says cheetah/suede/French terry, description says leopard/faux fur']],
+  ['Distressed Camouflage Wide-Leg Jeans', ['Vaqueros anchos de camuflaje con efecto desgastado', 'Vaqueros before jeans; fit and pattern retained']],
+  ['Distressed Cargo Denim Shorts', ['Bermudas vaqueras cargo desgastadas', 'Spain wording for denim shorts']],
+  ['Distressed Embroidered Denim Jorts', ['Bermudas vaqueras desgastadas con bordados', 'Spain wording for denim jorts']],
+  ['Embroidered Hip-Hop Street Style Jeans', ['Vaqueros bordados de estilo urbano', 'Lead with the searchable product noun']],
+  ['Fearless Steps | Statement Streetwear T-Shirt', ['Camiseta estampada Fearless Steps de estilo urbano', 'Lead with camiseta; remove literal declaración']],
+  ['Men’s Denim High‑Top Boots', ['Botas altas de tejido vaquero para hombre', 'Mezclilla is low demand in Spain; avoid cowboy boot implication']],
+  ['Men’s Distressed Streetwear Jeans', ['Vaqueros desgastados de estilo urbano para hombre', 'Lead with vaqueros and retain male targeting']],
+  ['Men’s Graffiti Print Denim Shorts Hip-Hop Streetwear', ['Bermudas vaqueras con grafiti para hombre', 'Replace shorts/mezclilla with Spain product term']],
+  ['Men’s Premium Summer Graphic T-Shirt – Loose Fit Suede Design', ['', 'Verify fabric and design: source description does not establish suede']],
+  ["Men's Versatile Chunky-soled Dr Martens Boots", ['Botas negras con suela gruesa y cordones para hombre', 'Remove unverified third-party brand claim; product description gives visible details']],
+  ["Men's Vintage Deconstructed Distressed Jeans", ['Vaqueros desgastados de diseño deconstruido para hombre', 'Vaqueros first; retain differentiating design']],
+  ["Men's Y2K Double-Waist Baggy Sweatpants", ['Pantalones de chándal baggy de doble cintura para hombre', 'Use Spain product noun and specific fit']],
+  ['Oversized Star Stripe Knit Sweater With Fringe', ['Jersey oversize de punto con rayas, estrellas y flecos', 'Jersey first; keep pattern and fringe']],
+  ['Pleated Belted Machete Track Pants', ['Pantalones anchos plisados con cintura asimétrica', 'Machete is a literal mistranslation; description confirms wide leg and wrap waist']],
+  ['Retro Wide-Leg Denim Shorts', ['Bermudas vaqueras anchas de estilo retro', 'Spain wording for denim shorts']],
+  ['Scimitar 3D Baggy Original Denim Straight Jeans', ['', 'Verify cut and product image: title combines scimitar, baggy, and straight']],
+  ['Strap Detail | Washed Denim Shorts', ['Bermudas vaqueras lavadas con detalle de tiras', 'Put product type before divider and use Spain wording']],
+  ['Structured Seam | Y2k T-Shirt', ['Camiseta Y2K con costuras estructuradas', 'Put product noun before design label']],
+  ['Vintage Embroidered Cross Washed Scimitar Jeans', ['', 'Verify image: description mentions stripes and chain, not embroidered cross']],
+  ['Vintage Washed Patchwork Distressed Scimitar Jeans', ['', 'Verify image: description mentions curved barrel leg and layered waistband, not patchwork']],
+  ['Washed Denim | Cargo Pants', ['Pantalones cargo vaqueros con efecto lavado', 'Lead with cargo trousers; remove divider']],
+  ["Women's Beaded Denim Jacket", ['Chaqueta vaquera con cuentas para mujer', 'Chaqueta vaquera has stronger Spain demand than chaqueta de mezclilla']],
+  ["Women's Flowy Draping High-Waisted Denim Jeans", ['Vaqueros de tiro alto y corte fluido para mujer', 'Vaqueros first; remove redundant jeans/mezclilla']],
+  ["Women's Ripped Cargo Jeans", ['Vaqueros cargo rotos para mujer', 'Vaqueros first; retain cargo style']],
+  ['Womens Star-patchwork Wide-leg Denim Jeans', ['Vaqueros anchos con parches de estrellas para mujer', 'Vaqueros first; retain fit and detail']],
+  ['Floral Print Denim Carpenter Jeans', ['Vaqueros carpenter con estampado floral', 'Remove redundant mezclilla and retain carpenter cut']],
+  ['Gradient Sandwash Detachable Tie Baggy Jeans', ['Vaqueros baggy grises con cintura de lazo', 'Use vaqueros; description confirms grey wash and striped tie detail']],
+  ['Grunge Graffiti | Full-Zip Hoodie', ['Sudadera con capucha y cremallera Graffiti Grunge', 'Put garment and closure before design label']],
+  ['Leopard Print Denim Barrel Jeans', ['Vaqueros barrel con estampado de leopardo', 'Remove redundant mezclilla and keep barrel cut']],
+  ["Leopard Print Denim Straight-leg Men's Pants", ['Vaqueros rectos con estampado de leopardo para hombre', 'Use Spain denim term and put garment first']],
+  ['Leopard Print Wide-Leg Denim Shorts', ['Bermudas vaqueras anchas con estampado de leopardo', 'Use Spain denim-shorts category']],
+  ['Men’s 3D Print  Sweater', ['Jersey con estampado 3D para hombre', 'Use Spain knitwear term']],
+  ["Men's Frayed-hem Distressed Denim Capri Pants", ['', 'Verify length: source title says capri trousers, description says cargo shorts']],
+  ["Men's Oversized Gothic Sweater", ['Jersey gótico oversize para hombre', 'Use Spain knitwear term and searchable fit']],
+  ["Men's Retro High-Waisted Denim Cargo Shorts", ['Bermudas vaqueras cargo de tiro alto para hombre', 'Use Spain denim-shorts category']],
+  ['Men’s Vintage Ripped Straight-Leg Jeans', ['Vaqueros rectos rotos de estilo vintage para hombre', 'Use Spain denim term and retain fit']],
+  ['Mesh 777 | Oversized Jersey', ['Camiseta deportiva de malla oversize 777', 'Source describes a mesh sports top; jersey alone suggests knitwear in Spain']],
+  ['NO MADE | Patch Embroidered T-shirt', ['Camiseta NO MADE con parche bordado', 'Put garment before design label']],
+  ['Oversized Wrinkled Cargo Denim Pants Elastic Waist', ['Pantalones cargo vaqueros oversize de efecto arrugado', 'Use Spain denim term and lead with cargo trousers']],
+  ['Pentagram | Y2K Graphic Hoodie', ['Sudadera con capucha Y2K con pentagrama', 'Put garment before design label']],
+  ['Saint | Layered Streetwear Hoodie', ['Sudadera con capucha Saint de efecto superpuesto', 'Put garment before design label and remove literal phrasing']],
+  ["Spider Web Brocade Men's Sweater", ['Jersey de punto con telaraña para hombre', 'Use Spain knitwear term; description confirms knit fabric']],
+  ['Sweater Men Streetwear Retro Flame Pattern Hip Hop', ['Jersey con estampado de llamas para hombre', 'Use Spain knitwear term and remove generic style filler']],
+  ['Toggle Front Washed Denim Hoodie', ['Sudadera vaquera lavada con capucha y alamares', 'Description confirms denim and toggle fastening']],
+  ['Unisex Distressed Knit Sweater', ['Jersey de punto desgastado unisex', 'Use Spain knitwear term']],
+  ['Unisex Vintage Tassel Loose Fit Sweater', ['Jersey vintage holgado con borlas unisex', 'Use Spain knitwear term']],
+  ['Vintage Color block Denim Hoodie', ['', 'Verify denim claim: source description calls it a soft sweatshirt without confirming denim']],
+  ['Vintage Striped Baseball Knit Sweater Red', ['Jersey de punto rojo a rayas de manga corta para hombre', 'Use Spain knitwear term and description-confirmed sleeve length']],
+  ['Vintage Washed Workwear Denim Shorts', ['Bermudas vaqueras de trabajo con efecto lavado', 'Use Spain denim-shorts category']],
+  ['Washed Denim Fur | Hooded Jacket', ['Chaqueta vaquera lavada con capucha y forro de pelo sintético', 'Put garment first; description confirms faux-fur lining']],
+  ['Washed Hoodie | Panelled Streetwear Pullover', ['Sudadera oversize con capucha y paneles de efecto lavado', 'Put garment and fit before generic style label']],
+  ["Women's Denim Shirt Dress with Lace-Up Waist", ['Vestido camisero vaquero con cintura de cordones para mujer', 'Use Spain denim term']],
+  ["Women's Elegant Loose Fit White Pullover Top", ['Jersey blanco de punto con escote en V para mujer', 'Description identifies a white V-neck knit sweater, not a blouse']],
+  ['Distressed Raw-Edge Panel Sculpted Wide-Leg Jeans', ['Vaqueros anchos desgastados con bajos sin rematar', 'Remove unnatural esculpidos; retain visible raw hem']],
+  ['Fleetwood Mac Graphic Oversized Tee', ['Camiseta oversize con estampado Fleetwood Mac', 'Oversize is the searched fit term; category first']],
+  ['High Street Functional Structured Design Tie-Dye Baggy Jeans', ['Vaqueros baggy negros con costuras curvas', 'Description confirms black wash and curved seams, not tie-dye']],
+  ['Lightweight Blossom Pink Jacket', ['Chaqueta ligera rosa para mujer', 'Remove literal rosa flor; description confirms women’s lightweight jacket']],
+  ['Loose Fit Streetwear Sweater', ['Jersey oversize de punto con paneles en contraste', 'Description confirms knit jumper and contrast panels']],
+  ["Men's Double-Breasted Wool Blend Regalia Coat", ['Abrigo cruzado de mezcla de lana para hombre', 'Remove literal regalia; keep coat construction and material']],
+  ["Men's Utility Half-Zip Hoodie", ['Sudadera con capucha y media cremallera para hombre', 'Remove untranslated Utility as generic filler']],
+  ["Men's Washed Vintage Loose Fit T-Shirt", ['Camiseta holgada de efecto lavado vintage para hombre', 'Use natural word order and retain wash/fit']],
+  ['Mens Loose Casual Retro Bootcut Jeans', ['Vaqueros bootcut holgados de estilo retro para hombre', 'Use Spain denim term and clear fit']],
+  ['Oversized Cotton Knit Short-Sleeve T-Shirt Black', ['Camiseta negra oversize de punto de algodón para hombre', 'Description confirms men’s cotton knit tee; oversize is more natural than extragrande']],
+  ['Spray Paint Star Print Distressed Sweatpants', ['Pantalones de chándal baggy con estrellas estampadas', 'Description confirms printed stars and baggy fit, not actual spray paint']],
+  ['Vintage Suede Leather Cargo Jacket for Men', ['Chaqueta cargo de ante de estilo vintage para hombre', 'Use Spain material term ante instead of cuero de gamuza']],
+  ["Women's Long Sleeve Oversized Wool Coat", ['Abrigo largo de lana oversize para mujer', 'Use natural Spain fit wording']],
+  ["Women's Low Heel Mid Calf Boots", ['Botas de media caña con tacón bajo para mujer', 'Use Spain footwear term media caña']],
+  ["Women's Yoga Casual Loose Shorts", ['Shorts deportivos holgados para mujer', 'Description identifies track shorts; generic shorts has substantial Spain demand']],
+  ["Men's Vintage Style Leather Vigilante Jacket", ['', 'Verify material: source title says leather, description says faux leather with sherpa lining']],
+]);
+// Keyword phrases are representative search queries, not search volume for full product titles.
+// Keep semantic corrections in the file even when the proposed phrase has less demand.
+const comparisons = new Map([
+  ['Baggy Washed Flower Denim Jeans', ['vaqueros holgados', 'vaqueros baggy', 'Close fit-term comparison']],
+  ['Broken Creme Sneakers', ['zapatillas rotas', 'zapatillas desgastadas', 'Accuracy correction; proposed phrase has lower volume']],
+  ['Camouflage Fur Collar | Reversible Cotton Jacket', ['cuello de piel camuflaje', 'chaqueta reversible', 'Category-first correction; proposed phrase is broader']],
+  ['Cartoon Dinosaur Printed Sweater', ['suéter dinosaurio', 'jersey dinosaurio', 'Close product-term comparison']],
+  ['Distressed Camouflage Wide-Leg Jeans', ['jeans camuflaje', 'vaqueros camuflaje', 'Close product-term comparison']],
+  ['Distressed Cargo Denim Shorts', ['shorts de mezclilla', 'bermudas vaqueras', 'Comparable Spain denim-shorts category phrases']],
+  ['Distressed Embroidered Denim Jorts', ['shorts de mezclilla', 'bermudas vaqueras', 'Comparable Spain denim-shorts category phrases']],
+  ['Embroidered Hip-Hop Street Style Jeans', ['jeans bordados', 'vaqueros bordados', 'Close product-term comparison']],
+  ['Fearless Steps | Statement Streetwear T-Shirt', ['camiseta streetwear', 'camiseta estampada', 'Category-first correction; design phrases differ']],
+  ['Men’s Denim High‑Top Boots', ['botas de mezclilla hombre', 'botas altas hombre', 'Proposed phrase is broader; Spanish material wording also improves']],
+  ['Men’s Distressed Streetwear Jeans', ['jeans desgastados hombre', 'vaqueros desgastados hombre', 'Close product-term comparison']],
+  ['Men’s Graffiti Print Denim Shorts Hip-Hop Streetwear', ['shorts de mezclilla hombre', 'bermudas vaqueras hombre', 'Comparable Spain denim-shorts category phrases']],
+  ["Men's Versatile Chunky-soled Dr Martens Boots", ['botas dr martens hombre', 'botas negras hombre', 'Accuracy/brand-claim correction; branded and generic phrases are not comparable']],
+  ["Men's Vintage Deconstructed Distressed Jeans", ['jeans vintage hombre', 'vaqueros vintage hombre', 'Close product-term comparison']],
+  ["Men's Y2K Double-Waist Baggy Sweatpants", ['pantalones deportivos hombre', 'pantalones de chándal hombre', 'Comparable Spain sweatpants category phrases']],
+  ['Oversized Star Stripe Knit Sweater With Fringe', ['suéter de punto', 'jersey de punto', 'Close product-term comparison']],
+  ['Pleated Belted Machete Track Pants', ['pantalones tipo machete', 'pantalones anchos', 'Accuracy correction; proposed phrase is broader']],
+  ['Retro Wide-Leg Denim Shorts', ['shorts de mezclilla', 'bermudas vaqueras', 'Comparable Spain denim-shorts category phrases']],
+  ['Strap Detail | Washed Denim Shorts', ['shorts de mezclilla', 'bermudas vaqueras', 'Comparable Spain denim-shorts category phrases']],
+  ['Structured Seam | Y2k T-Shirt', ['costura estructurada camiseta', 'camiseta y2k', 'Category-first correction; phrases differ']],
+  ['Washed Denim | Cargo Pants', ['vaqueros lavados', 'pantalones cargo', 'Category-first correction; proposed phrase is broader']],
+  ["Women's Beaded Denim Jacket", ['chaqueta de mezclilla mujer', 'chaqueta vaquera mujer', 'Close product-term comparison']],
+  ["Women's Flowy Draping High-Waisted Denim Jeans", ['jeans mujer', 'vaqueros mujer', 'Broad product-term comparison']],
+  ["Women's Ripped Cargo Jeans", ['jeans cargo mujer', 'vaqueros cargo mujer', 'Close product-term comparison']],
+  ['Womens Star-patchwork Wide-leg Denim Jeans', ['jeans anchos mujer', 'vaqueros anchos mujer', 'Close product-term comparison']],
+  ['Floral Print Denim Carpenter Jeans', ['pantalones de mezclilla', 'vaqueros', 'Term-level proxy only; current title already begins with vaqueros']],
+  ['Gradient Sandwash Detachable Tie Baggy Jeans', ['jeans', 'vaqueros', 'Broad product-term comparison; description also supports the new detail order']],
+  ['Grunge Graffiti | Full-Zip Hoodie', ['sudadera con cremallera', 'sudadera con cremallera', 'Same search term; change is title order and readability']],
+  ['Leopard Print Denim Barrel Jeans', ['vaqueros', 'vaqueros', 'Same search term; remove redundant regional material wording']],
+  ["Leopard Print Denim Straight-leg Men's Pants", ['pantalones de mezclilla hombre', 'vaqueros hombre', 'Broad Spain denim-term comparison']],
+  ['Leopard Print Wide-Leg Denim Shorts', ['shorts de mezclilla', 'bermudas vaqueras', 'Comparable Spain denim-shorts category phrases']],
+  ['Men’s 3D Print  Sweater', ['suéter hombre', 'jersey hombre', 'Broad Spain knitwear-term comparison']],
+  ["Men's Oversized Gothic Sweater", ['suéter extragrande', 'jersey oversize', 'Fit wording and knitwear-term proxy; first phrase has no reported volume']],
+  ["Men's Retro High-Waisted Denim Cargo Shorts", ['shorts de mezclilla hombre', 'bermudas vaqueras hombre', 'Comparable Spain denim-shorts category phrases']],
+  ['Men’s Vintage Ripped Straight-Leg Jeans', ['jeans hombre', 'vaqueros hombre', 'Broad Spain denim-term comparison']],
+  ['Mesh 777 | Oversized Jersey', ['jersey oversize', 'camiseta oversize', 'Category accuracy correction; sports mesh top is not knitwear']],
+  ['NO MADE | Patch Embroidered T-shirt', ['camiseta', 'camiseta', 'Same search term; change puts the garment before the design label']],
+  ['Oversized Wrinkled Cargo Denim Pants Elastic Waist', ['pantalones cargo', 'pantalones cargo', 'Same search term; change removes regional material wording and shortens title']],
+  ['Pentagram | Y2K Graphic Hoodie', ['sudadera con capucha', 'sudadera con capucha', 'Same search term; change puts the garment before the design label']],
+  ['Saint | Layered Streetwear Hoodie', ['sudadera con capucha', 'sudadera con capucha', 'Same search term; change fixes literal design wording']],
+  ["Spider Web Brocade Men's Sweater", ['suéter de punto', 'jersey de punto', 'Close Spain knitwear-term comparison']],
+  ['Sweater Men Streetwear Retro Flame Pattern Hip Hop', ['suéter hombre', 'jersey hombre', 'Broad Spain knitwear-term comparison']],
+  ['Toggle Front Washed Denim Hoodie', ['sudadera de mezclilla', 'sudadera vaquera', 'Close Spain denim-term comparison']],
+  ['Unisex Distressed Knit Sweater', ['suéter de punto', 'jersey de punto', 'Close Spain knitwear-term comparison']],
+  ['Unisex Vintage Tassel Loose Fit Sweater', ['suéter', 'jersey', 'Broad Spain knitwear-term comparison']],
+  ['Vintage Striped Baseball Knit Sweater Red', ['suéter de punto', 'jersey de punto', 'Close Spain knitwear-term comparison']],
+  ['Vintage Washed Workwear Denim Shorts', ['shorts de mezclilla', 'bermudas vaqueras', 'Comparable Spain denim-shorts category phrases']],
+  ['Washed Denim Fur | Hooded Jacket', ['chaqueta de mezclilla', 'chaqueta vaquera', 'Close Spain denim-jacket term comparison']],
+  ['Washed Hoodie | Panelled Streetwear Pullover', ['sudadera con capucha', 'sudadera con capucha', 'Same search term; change removes divider and brings fit forward']],
+  ["Women's Denim Shirt Dress with Lace-Up Waist", ['vestido de mezclilla mujer', 'vestido vaquero mujer', 'Close Spain denim-dress term comparison']],
+  ["Women's Elegant Loose Fit White Pullover Top", ['blusa mujer', 'jersey mujer', 'Category accuracy correction; source description identifies a knitted sweater']],
+  ['Distressed Raw-Edge Panel Sculpted Wide-Leg Jeans', ['vaqueros', 'vaqueros', 'Same search term; change removes unnatural adjective']],
+  ['Fleetwood Mac Graphic Oversized Tee', ['camiseta extragrande', 'camiseta oversize', 'Close Spain fit-term comparison']],
+  ['High Street Functional Structured Design Tie-Dye Baggy Jeans', ['vaqueros holgados', 'vaqueros baggy', 'Fit term and source-detail accuracy correction']],
+  ['Lightweight Blossom Pink Jacket', ['chaqueta mujer', 'chaqueta mujer', 'Same search term; change removes literal rosa flor']],
+  ['Loose Fit Streetwear Sweater', ['sudadera', 'jersey', 'Category accuracy correction; source says knit jumper']],
+  ["Men's Double-Breasted Wool Blend Regalia Coat", ['abrigo', 'abrigo', 'Same search term; change removes literal regalia']],
+  ["Men's Utility Half-Zip Hoodie", ['sudadera con capucha hombre', 'sudadera con capucha hombre', 'Same search term; change removes untranslated filler']],
+  ["Men's Washed Vintage Loose Fit T-Shirt", ['camiseta hombre', 'camiseta hombre', 'Same search term; change improves natural word order']],
+  ['Mens Loose Casual Retro Bootcut Jeans', ['vaqueros hombre', 'vaqueros hombre', 'Same search term; change clarifies bootcut fit']],
+  ['Oversized Cotton Knit Short-Sleeve T-Shirt Black', ['camiseta extragrande', 'camiseta oversize', 'Close Spain fit-term comparison']],
+  ['Spray Paint Star Print Distressed Sweatpants', ['pantalones de chándal', 'pantalones de chándal', 'Same search term; change avoids implying actual spray paint']],
+  ['Vintage Suede Leather Cargo Jacket for Men', ['chaqueta de gamuza hombre', 'chaqueta de ante hombre', 'Close Spain material-term comparison']],
+  ["Women's Long Sleeve Oversized Wool Coat", ['abrigo extragrande mujer', 'abrigo oversize mujer', 'Close Spain fit-term comparison; first phrase has no reported volume']],
+  ["Women's Low Heel Mid Calf Boots", ['botas media pantorrilla mujer', 'botas media caña mujer', 'Close Spain boot-height term comparison']],
+  ["Women's Yoga Casual Loose Shorts", ['pantalones cortos de yoga mujer', 'shorts deportivos mujer', 'Category accuracy correction; description calls them track shorts']],
+]);
+const seen = new Set();
+const rows = products.flatMap(p => {
+  const suggestion = suggestions.get(p.sourceTitle);
+  if (suggestion) seen.add(p.sourceTitle);
+  if (!suggestion?.[0]) return [];
+  const comparison = comparisons.get(p.sourceTitle);
+  if (!comparison) throw new Error(`Missing comparison for ${p.sourceTitle}`);
+  const [currentKeyword, proposedKeyword, evidenceNote] = comparison;
+  const current = metrics.get(currentKeyword.toLocaleLowerCase('es'));
+  const proposed = metrics.get(proposedKeyword.toLocaleLowerCase('es'));
+  if (!current || !proposed) throw new Error(`Missing Planner result for ${p.sourceTitle}: ${currentKeyword} / ${proposedKeyword}`);
+  return [{ sourceTitle: p.sourceTitle, currentSpanishTitle: p.spanishTitle,
+    proposedSpanishTitle: suggestion[0],
+    keywordMarket: 'Spain', keywordLanguage: 'Spanish', keywordNetwork: 'Google Search',
+    keywordSourceAccount,
+    currentKeyword, currentAvgMonthlySearches: current.avgMonthlySearches ?? '',
+    currentKeywordCompetition: current.competition ?? '',
+    proposedKeyword, proposedAvgMonthlySearches: proposed.avgMonthlySearches ?? '',
+    proposedKeywordCompetition: proposed.competition ?? '',
+    evidenceNote, reason: suggestion[1], productUrl: p.url }];
+});
+const missing = [...suggestions.keys()].filter(title => !seen.has(title));
+if (missing.length) throw new Error(`Unmatched source titles: ${missing.join(' | ')}`);
+if (rows.length !== comparisons.size) throw new Error('Comparison count does not match proposed title count');
+const fields = ['sourceTitle', 'currentSpanishTitle', 'proposedSpanishTitle',
+  'keywordMarket', 'keywordLanguage', 'keywordNetwork', 'keywordSourceAccount',
+  'currentKeyword', 'currentAvgMonthlySearches', 'currentKeywordCompetition',
+  'proposedKeyword', 'proposedAvgMonthlySearches', 'proposedKeywordCompetition',
+  'evidenceNote', 'reason', 'productUrl'];
+const csv = [fields.join(','), ...rows.map(row => fields.map(field => `"${String(row[field]).replaceAll('"', '""')}"`).join(','))].join('\n') + '\n';
+await writeFile(new URL('title-review.csv', base), csv);
+const verificationOnly = [...suggestions.values()].filter(([title]) => !title).length;
+console.log(JSON.stringify({ proposedProducts: rows.length, verificationOnly,
+  noClearRewrite: products.length - rows.length - verificationOnly,
+  withoutCurrentSearchVolume: rows.filter(x => x.currentAvgMonthlySearches === '').length,
+  withoutProposedSearchVolume: rows.filter(x => x.proposedAvgMonthlySearches === '').length,
+  maxProposedLength: Math.max(...rows.map(x => x.proposedSpanishTitle.length)) }));
