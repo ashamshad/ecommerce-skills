@@ -3,3 +3,5 @@ node_modules/
 config/accounts.json
 .DS_Store
 stores/*/okendo-imports/
+stores/thedrenn/reports/customer-photo-outreach-2026-11-11/*.csv
+stores/*/photo-replacements/

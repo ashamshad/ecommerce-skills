@@ -9,10 +9,9 @@ import { parseArgs } from 'node:util';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { getCredentials, getAccount } from '../../../lib/config.js';
 import { emitSuccess, emitError } from '../../../lib/output.js';
 import { parseCsv } from '../../../lib/csv.js';
-import { getShopifyAccessToken, shopifyGraphQL, isAccessDeniedFor } from '../../../lib/shopify.js';
+import { openShopify, isAccessDeniedFor } from '../../../lib/shopify.js';
 
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(SCRIPT_DIR, '../../..');
@@ -77,7 +76,7 @@ function matchVariant(exactMap, sizeMap, productTitle, variantTitle) {
   return null;
 }
 
-async function fetchAllVariants(shopDomain, accessToken) {
+async function fetchAllVariants(shop) {
   const query = `
     query Products($cursor: String) {
       products(first: 50, after: $cursor) {
@@ -95,7 +94,7 @@ async function fetchAllVariants(shopDomain, accessToken) {
   let cursor = null;
   const products = [];
   while (true) {
-    const json = await shopifyGraphQL(shopDomain, accessToken, query, { cursor });
+    const json = await shop.graphql(query, { cursor });
     if (json.errors) throw new Error(`Shopify GraphQL errors: ${JSON.stringify(json.errors)}`);
     products.push(...json.data.products.nodes);
     if (!json.data.products.pageInfo.hasNextPage) break;
@@ -113,7 +112,7 @@ const BULK_UPDATE_MUTATION = `
   }
 `;
 
-async function applyUpdates(shopDomain, accessToken, matched) {
+async function applyUpdates(shop, matched) {
   const byProduct = new Map();
   for (const m of matched) {
     if (!byProduct.has(m.productId)) byProduct.set(m.productId, []);
@@ -123,7 +122,7 @@ async function applyUpdates(shopDomain, accessToken, matched) {
   let updated = 0;
   const errors = [];
   for (const [productId, variants] of byProduct) {
-    const json = await shopifyGraphQL(shopDomain, accessToken, BULK_UPDATE_MUTATION, {
+    const json = await shop.graphql(BULK_UPDATE_MUTATION, {
       productId,
       variants: variants.map((v) => ({
         id: v.variantId,
@@ -175,16 +174,10 @@ async function main() {
   const csvRows = loadCsvRows(csvPath);
   const { exactMap, sizeMap } = buildMatchIndex(csvRows);
 
-  const credentials = getCredentials('shopify');
-  const account = getAccount(values.store, 'shopify');
-  const shopDomain = account.shopDomain;
-  const { accessToken } = await getShopifyAccessToken(
-    shopDomain,
-    credentials.clientId,
-    credentials.clientSecret
-  );
+  const shop = await openShopify(values.store);
+  const shopDomain = shop.domain;
 
-  const products = await fetchAllVariants(shopDomain, accessToken);
+  const products = await fetchAllVariants(shop);
 
   const matched = [];
   const unmatchedVariants = [];
@@ -235,7 +228,7 @@ async function main() {
     return;
   }
 
-  const { updated, errors } = await applyUpdates(shopDomain, accessToken, matched);
+  const { updated, errors } = await applyUpdates(shop, matched);
   emitSuccess(
     {
       store: values.store,

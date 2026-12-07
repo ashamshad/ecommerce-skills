@@ -29,10 +29,15 @@ server.listen(0, '127.0.0.1', () => {
   const authorizeUrl = oAuth2Client.generateAuthUrl({
     access_type: 'offline',
     prompt: 'consent',
-    scope: ['https://www.googleapis.com/auth/adwords'],
+    // Keep reporting/mutation access for Google Ads and also allow direct,
+    // country-level product controls through the Merchant API.
+    scope: [
+      'https://www.googleapis.com/auth/adwords',
+      'https://www.googleapis.com/auth/content',
+    ],
   });
 
-  console.log('Open this URL in your browser and approve access with the Google account that manages both stores\' Google Ads accounts:\n');
+  console.log('Open this URL in your browser and approve both Google Ads and Merchant Center access with the account that manages the stores:\n');
   console.log(authorizeUrl);
   console.log('\nWaiting for authorization...');
 

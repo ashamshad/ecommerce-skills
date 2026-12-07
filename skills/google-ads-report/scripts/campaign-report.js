@@ -1,15 +1,11 @@
-// Usage: node campaign-report.js --store <eiderisofficial|tooshinyforya> --start YYYY-MM-DD --end YYYY-MM-DD [--level account|campaign|ad_group|keyword]
+// Usage: node campaign-report.js --store <configured-store-with-googleAds> --start YYYY-MM-DD --end YYYY-MM-DD [--level account|campaign|ad_group|keyword]
 import { parseArgs } from 'node:util';
-import { GoogleAdsApi, enums } from 'google-ads-api';
-import { getCredentials, getAccount } from '../../../lib/config.js';
-import { microsToCurrency, safeDivide, emitSuccess, emitError } from '../../../lib/output.js';
+import { openGoogleAds } from '../../../lib/google-ads.js';
+import { emitSuccess, emitError } from '../../../lib/output.js';
+import { shapeRow } from './rows.js';
 import { validateDateRange } from '../../../lib/dates.js';
 
 const LEVELS = ['account', 'campaign', 'ad_group', 'keyword'];
-
-function digitsOnly(id) {
-  return id ? String(id).replace(/[^0-9]/g, '') : undefined;
-}
 
 function buildQuery(level, start, end) {
   const metrics = `metrics.impressions, metrics.clicks, metrics.cost_micros, metrics.conversions, metrics.conversions_value, metrics.ctr, metrics.average_cpc`;
@@ -41,53 +37,6 @@ function buildQuery(level, start, end) {
   }
 }
 
-function shapeRow(level, row) {
-  const cost = microsToCurrency(row.metrics.cost_micros);
-  const conversionsValue = row.metrics.conversions_value ?? 0;
-  const base = {
-    impressions: row.metrics.impressions ?? 0,
-    clicks: row.metrics.clicks ?? 0,
-    cost,
-    conversions: row.metrics.conversions ?? 0,
-    conversionsValue,
-    ctr: row.metrics.ctr ?? null,
-    avgCpc: microsToCurrency(row.metrics.average_cpc),
-    roas: safeDivide(conversionsValue, cost),
-  };
-
-  if (level === 'account') {
-    return { customerId: row.customer.id, name: row.customer.descriptive_name, ...base };
-  }
-  if (level === 'campaign') {
-    return {
-      campaignId: row.campaign.id,
-      campaignName: row.campaign.name,
-      status: enums.CampaignStatus[row.campaign.status],
-      ...base,
-    };
-  }
-  if (level === 'ad_group') {
-    return {
-      campaignId: row.campaign.id,
-      campaignName: row.campaign.name,
-      adGroupId: row.ad_group.id,
-      adGroupName: row.ad_group.name,
-      status: enums.AdGroupStatus[row.ad_group.status],
-      ...base,
-    };
-  }
-  // keyword
-  return {
-    campaignId: row.campaign.id,
-    campaignName: row.campaign.name,
-    adGroupId: row.ad_group.id,
-    adGroupName: row.ad_group.name,
-    keyword: row.ad_group_criterion.keyword.text,
-    matchType: enums.KeywordMatchType[row.ad_group_criterion.keyword.match_type],
-    ...base,
-  };
-}
-
 async function main() {
   const { values } = parseArgs({
     options: {
@@ -108,30 +57,15 @@ async function main() {
   }
 
   const { start, end } = validateDateRange(values.start, values.end);
-  const credentials = getCredentials('googleAds');
-  const account = getAccount(values.store, 'googleAds');
-
-  const client = new GoogleAdsApi({
-    client_id: credentials.clientId,
-    client_secret: credentials.clientSecret,
-    developer_token: credentials.developerToken,
-  });
-
-  const customer = client.Customer({
-    customer_id: digitsOnly(account.customerId),
-    login_customer_id: digitsOnly(credentials.loginCustomerId),
-    refresh_token: credentials.refreshToken,
-  });
-
-  const query = buildQuery(values.level, start, end);
-  const rawRows = await customer.query(query);
+  const ads = await openGoogleAds(values.store);
+  const rawRows = await ads.search(buildQuery(values.level, start, end));
   const rows = rawRows.map((row) => shapeRow(values.level, row));
-  const currency = rawRows[0]?.customer?.currency_code ?? null;
+  const currency = rawRows[0]?.customer?.currencyCode ?? null;
 
   emitSuccess(
     {
       store: values.store,
-      customerId: account.customerId,
+      customerId: ads.customerId ?? rawRows[0]?.customer?.id ?? null,
       level: values.level,
       dateRange: { start, end },
       currency,

@@ -17,7 +17,7 @@ If the script fails with a message about a missing `read_orders` scope, don't re
 node <this-skill-dir>/scripts/sales-report.js --store <store> --start <YYYY-MM-DD> --end <YYYY-MM-DD> [--top-products <n>] [--exclude-order <name-or-id> ...]
 ```
 
-- `--store`: map the user's casual reference to the exact key used in `config/accounts.json` (e.g. `eiderisofficial`, `tooshinyforya`). Ask for clarification only if genuinely ambiguous.
+- `--store`: map the user's casual reference to the exact key used in `config/accounts.json` (e.g. `eiderisofficial`, `thedrenn`). Ask for clarification only if genuinely ambiguous.
 - `--start` / `--end`: resolve relative phrases ("last 30 days", "this month", "since the campaign launched") into explicit ISO dates yourself — the script does no date-phrase parsing. Use the current date from context to anchor relative ranges. Date filtering is by calendar day in the shop's own timezone (Shopify's `created_at` search granularity), same caveat as the Google Ads skill's day-level filtering.
 - `--top-products` (default `10`): how many top-by-revenue products to return.
 - `--exclude-order` (repeatable): drop a specific real order from every total — for personal/test purchases that aren't flagged by Shopify's own `test` order attribute (e.g. the storeowner buying from their own live store to check checkout). Accepts the order name with or without `#` (e.g. `1031` or `#1031`) or the raw GID. Excluded orders are reported separately under `meta.manuallyExcluded` (`count`/`value`), never silently dropped.

@@ -21,12 +21,11 @@ Confirm `okendo-csv-reviews-generator` (the sibling package at
 if the script errors about it not being built, tell the user to run
 `npm run build` there once, then retry.
 
-Currently only `eiderisofficial` has Shopify credentials configured
-(`config/accounts.json` + `.env`, shared with the `update-variants-publishing`
-project's custom app). If the user asks for `tooshinyforya` and it isn't
-configured yet, tell them what's needed: a Shopify custom app (client
-credentials grant) for that store, its `SHOPIFY_CLIENT_ID`/`SHOPIFY_CLIENT_SECRET`
-in `.env`, and a `shopify.shopDomain` entry for it in `config/accounts.json`.
+Each store needs its own `shopify.shopDomain` entry in `config/accounts.json`
+and its app credentials in `.env` as `SHOPIFY_<STORE_KEY>_CLIENT_ID` and
+`SHOPIFY_<STORE_KEY>_CLIENT_SECRET`. The legacy unprefixed variables are
+supported for Eideris only. If a store is not configured, report the missing
+domain or variable names without requesting secret values in chat.
 
 **Before running against the full catalog for the first time**, run with
 `--limit 2` or a specific `--handle` first so the user can review a sample
@@ -41,9 +40,12 @@ node <this-skill-dir>/scripts/generate-imports.js --store <store> [options]
 ```
 
 Key options (all have sensible defaults — only override what the user asks for):
-- `--store` (required): `eiderisofficial` or `tooshinyforya`.
+- `--store` (required): a key in `config/accounts.json`, such as `eiderisofficial` or `thedrenn`.
 - `--layout <combined|per-product>` (default `combined`): `combined` writes one CSV (`<store>-okendo-import.csv`) with every product's rows, matching how Okendo's importer is normally used for bulk uploads — one file, one import. `per-product` writes one CSV per product handle instead, for when the user wants to review/upload products individually.
 - `--handle <handle>`: target a single product by its Shopify handle (for sampling/testing).
+- `--collection <handle>`: scope to products in a Shopify collection; combine with `--template <suffix>` to exclude unrelated products in that collection.
+- `--template <suffix>`: keep only products using the specified product template suffix.
+- `--test-data`: produce synthetic test rows only. Prefixes `TEST` to reviewer names, uses `example.invalid` emails, sets `isVerifiedBuyer=false`, `isApproved=false` and `status=pending`, and limits reviewer profiles to US, Poland and UK. Keep these rows in moderation; do not approve them as genuine customer reviews.
 - `--limit <n>`: cap how many products are processed (for sampling/testing).
 - `--status <active|any>` (default `active`): skip draft/archived products by default.
 - `--min-reviews`/`--max-reviews` (default `15`/`30`): each product gets a random count in this range so counts don't look uniform across the catalog.
@@ -73,6 +75,8 @@ On success, the script prints one JSON object to stdout:
 ```
 { "meta": { "store", "shopDomain", "productCount", "totalReviews", "layout", "outputDir", "combinedOutputPath", "targetAverageRating", "productsBelowTarget" }, "rows": [...] }
 ```
+For `--test-data`, the output directory also contains `README-TEST-DATA.txt`. The combined CSV is named `TEST-<store>-okendo-pending.csv`; each row is clearly labelled and remains pending if uploaded. Check per-product counts, country mix, rating averages, duplicate bodies and pending/verified flags before handing over test data.
+
 `meta.combinedOutputPath` is set (and is the one file to upload) when
 `--layout combined` (the default); it's `null` under `--layout per-product`,
 where each row's own `outputPath` is the file to upload instead. Each row is
@@ -86,7 +90,7 @@ Shopify credential setup gap — see "Before invoking" above.
 
 Never dump the raw JSON to the user. Instead:
 1. Summarize: how many products, total reviews, `outputDir` (and `combinedOutputPath` under the default layout), and whether `meta.productsBelowTarget` is non-zero (call out by name any product that still fell short after 15 attempts — very rare, but worth flagging rather than silently shipping a sub-4.5 file).
-2. Remind the user this still requires manual upload via Okendo Admin (Settings → Import/Export → Import) — one upload for the combined file, or one per file under `--layout per-product`.
+2. For regular output, remind the user this still requires manual upload via Okendo Admin (Settings → Import/Export → Import) — one upload for the combined file, or one per file under `--layout per-product`. For `--test-data`, state that the rows are synthetic, pending, unapproved, and have not been uploaded.
 3. If this was a sample run (`--limit`/`--handle`), ask whether to proceed with the full catalog.
 
 ## Building on the store's knowledge

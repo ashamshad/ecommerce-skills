@@ -1,6 +1,6 @@
 ---
 name: google-ads-report
-description: Use when the user asks about Google Ads performance for eiderisofficial.com or tooshinyforya.com — spend, impressions, clicks, conversions, ROAS, CTR, CPC — at account, campaign, ad group, or keyword level, for any date range.
+description: Use when the user asks about Google Ads performance for a configured store, including eiderisofficial.com, thedrenn.com, and tooshinyforya.com — spend, impressions, clicks, conversions, ROAS, CTR, CPC — at account, campaign, ad group, or keyword level, for any date range.
 ---
 
 This skill runs a read-only Node.js script that queries the Google Ads API (via GAQL) for campaign performance data. It never writes to or modifies a live campaign.
@@ -19,7 +19,7 @@ If the error message mentions the developer token being on "Test account" access
 node <this-skill-dir>/scripts/campaign-report.js --store <store> --start <YYYY-MM-DD> --end <YYYY-MM-DD> --level <account|campaign|ad_group|keyword>
 ```
 
-- `--store`: map the user's casual reference to one of the two exact keys: `eiderisofficial` (eiderisofficial.com) or `tooshinyforya` (tooshinyforya.com). Ask for clarification only if genuinely ambiguous.
+- `--store`: map the user's casual reference to the matching key in `config/accounts.json` (for example, `eiderisofficial` or `thedrenn`). Ask for clarification only if genuinely ambiguous.
 - `--start` / `--end`: resolve relative phrases ("last 30 days", "this month", "Q2", "yesterday") into explicit ISO dates yourself before calling the script — the script only accepts explicit dates, it does no date-phrase parsing. Use the current date from context to anchor relative ranges.
 - `--level`: default to `campaign` unless the user asks for account-level totals, or ad-group/keyword granularity. Keyword-level queries return more rows and take longer — only use it when asked.
 

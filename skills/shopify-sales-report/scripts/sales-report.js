@@ -1,9 +1,8 @@
 // Usage: node sales-report.js --store <store> --start YYYY-MM-DD --end YYYY-MM-DD [--top-products <n>]
 import { parseArgs } from 'node:util';
-import { getCredentials, getAccount } from '../../../lib/config.js';
 import { emitSuccess, emitError, safeDivide } from '../../../lib/output.js';
 import { validateDateRange } from '../../../lib/dates.js';
-import { getShopifyAccessToken, shopifyGraphQL, isAccessDeniedFor } from '../../../lib/shopify.js';
+import { openShopify, isAccessDeniedFor } from '../../../lib/shopify.js';
 
 const ORDER_FIELDS_WITH_CUSTOMER = `
   id
@@ -40,7 +39,7 @@ function ordersQuery(fields) {
   `;
 }
 
-async function fetchAllOrders(shopDomain, accessToken, searchQuery) {
+async function fetchAllOrders(shop, searchQuery) {
   // Try including customer.numberOfOrders (needs read_customers); if that scope
   // isn't granted, fall back to order-only fields rather than failing outright.
   let fields = ORDER_FIELDS_WITH_CUSTOMER;
@@ -50,7 +49,7 @@ async function fetchAllOrders(shopDomain, accessToken, searchQuery) {
   const orders = [];
 
   while (true) {
-    const json = await shopifyGraphQL(shopDomain, accessToken, ordersQuery(fields), {
+    const json = await shop.graphql(ordersQuery(fields), {
       cursor,
       searchQuery,
     });
@@ -212,24 +211,17 @@ async function main() {
   const { start, end } = validateDateRange(values.start, values.end);
   const topN = Number(values['top-products']) || 10;
 
-  const credentials = getCredentials('shopify');
-  const account = getAccount(values.store, 'shopify');
-  const shopDomain = account.shopDomain;
+  const shop = await openShopify(values.store);
+  const shopDomain = shop.domain;
 
-  const { accessToken } = await getShopifyAccessToken(
-    shopDomain,
-    credentials.clientId,
-    credentials.clientSecret
-  );
-
-  const shopJson = await shopifyGraphQL(shopDomain, accessToken, `{ shop { currencyCode } }`);
+  const shopJson = await shop.graphql(`{ shop { currencyCode } }`);
   if (shopJson.errors) {
     throw new Error(`Shopify GraphQL errors: ${JSON.stringify(shopJson.errors)}`);
   }
   const currency = shopJson.data.shop.currencyCode;
 
   const searchQuery = `created_at:>='${start}' AND created_at:<='${end}'`;
-  const { orders, customerDataAvailable } = await fetchAllOrders(shopDomain, accessToken, searchQuery);
+  const { orders, customerDataAvailable } = await fetchAllOrders(shop, searchQuery);
   const excludeSet = new Set(values['exclude-order'].map(normalizeOrderRef));
   const stats = aggregate(orders, customerDataAvailable, topN, excludeSet);
   const { topProducts, ...summary } = stats;

@@ -1,10 +1,38 @@
 {
   "eiderisofficial": {
-    "googleAds": { "customerId": "000-000-0000" },
-    "shopify": { "shopDomain": "your-store.myshopify.com" }
+    "googleAds": {
+      "customerId": "000-000-0000"
+    },
+    "shopify": {
+      "shopDomain": "your-store.myshopify.com"
+    }
   },
   "tooshinyforya": {
-    "googleAds": { "customerId": "000-000-0000" },
-    "shopify": { "shopDomain": "your-store.myshopify.com" }
+    "shopify": {
+      "shopDomain": "too-shiny-for-ya.myshopify.com",
+      "credentialPrefix": "TOOSHINY"
+    },
+    "googleAds": {
+      "customerId": "000-000-0000",
+      "loginCustomerId": null
+    }
+  },
+  "thedrenn": {
+    "googleAds": {
+      "customerId": "000-000-0000"
+    },
+    "shopify": {
+      "shopDomain": "your-thedrenn-shop.myshopify.com"
+    },
+    "paypal": {
+      "accountName": "Noverllo Commerce",
+      "credentialPrefix": "NOVERLLO",
+      "environment": "live"
+    }
+  },
+  "zyvio": {
+    "shopify": {
+      "shopDomain": "0hxs95-6f.myshopify.com"
+    }
   }
 }

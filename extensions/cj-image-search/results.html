@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search image on CJ</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="results.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div>
+        <p class="eyebrow">CJ PRODUCT SEARCH</p>
+        <h1>Search by image</h1>
+        <p class="lede">Find visually similar CJ products and open the promising ones to check their variants.</p>
+      </div>
+      <span class="badge">Local CJ connector</span>
+    </header>
+
+    <form id="search-form" class="search-panel">
+      <label for="image-url">Product image URL</label>
+      <div class="input-row">
+        <input id="image-url" type="url" inputmode="url" placeholder="https://cdn.example.com/product.jpg" required>
+        <button id="search-button" type="submit">Search CJ</button>
+      </div>
+      <p class="hint">Right-click a product image on any page and choose <strong>Search this image on CJ</strong>, or paste its public HTTPS image URL here.</p>
+    </form>
+
+    <section id="query-panel" class="query-panel" hidden aria-label="Image being searched">
+      <img id="query-image" alt="Image being searched" referrerpolicy="no-referrer">
+      <div>
+        <p class="eyebrow">SOURCE IMAGE</p>
+        <p id="query-url" class="query-url"></p>
+      </div>
+    </section>
+
+    <div id="status" class="status" role="status" aria-live="polite">Choose an image to search.</div>
+    <section id="results" class="results" aria-label="CJ product matches"></section>
+  </main>
+</body>
+</html>

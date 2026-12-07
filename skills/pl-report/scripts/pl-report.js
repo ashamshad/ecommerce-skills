@@ -44,7 +44,10 @@ function weekBuckets(start, end) {
 }
 
 function runScript(scriptPath, args) {
-  const out = execFileSync('node', [scriptPath, ...args], { encoding: 'utf8' });
+  // Reuse the exact Node binary that launched this report. On machines with
+  // multiple Node installations, a bare `node` may resolve to an older binary
+  // that cannot run the ESM-based sibling reports.
+  const out = execFileSync(process.execPath, [scriptPath, ...args], { encoding: 'utf8' });
   return JSON.parse(out);
 }
 

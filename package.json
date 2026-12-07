@@ -3,9 +3,26 @@
   "version": "1.0.0",
   "description": "Data-source skills for Claude Code powering marketing/ecommerce optimization across eiderisofficial.com and tooshinyforya.com",
   "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:cj": "node --test test/cj-research.test.js",
+    "cj:api": "node scripts/cj-research-api.js",
+    "cj:audit": "node scripts/cj-price-audit.js",
+    "test:paypal": "node --test test/paypal-tracking.test.js",
+    "paypal:tracking": "node scripts/paypal-sync-tracking.js",
+    "test:copy": "node --test test/product-copy.test.js",
+    "copy:products": "node scripts/copy-products.js",
+    "test:photos": "node --test test/photo-replace.test.js",
+    "replace:photos": "node scripts/replace-photos.js",
+    "test:options": "node --test test/option-links.test.js"
+  },
   "license": "ISC",
   "dependencies": {
     "dotenv": "^16.4.5",
-    "google-ads-api": "^24.1.0"
+    "google-ads-api": "^24.1.0",
+    "graphql": "17.1.0"
+  },
+  "bin": {
+    "norvello": "bin/norvello.js"
   }
 }

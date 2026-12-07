@@ -1,6 +1,6 @@
 # ecommerce-skills
 
-Claude Code skills for marketing/ecommerce optimization across eiderisofficial.com and tooshinyforya.com.
+Claude Code skills for marketing/ecommerce optimization across configured stores, including Eideris, TheDrenn, and Too Shiny For Ya.
 
 Each skill lives under `skills/<name>/` (a `SKILL.md` + `scripts/`) and is made available to Claude Code by symlinking it into `~/.claude/skills/<name>`. Shared credential loading, output formatting, and date-range helpers live in `lib/` and are reused by every skill. Each store's business/niche context lives in `stores/<store>/context.md` and is reused by every skill too.
 
@@ -25,17 +25,38 @@ Each skill lives under `skills/<name>/` (a `SKILL.md` + `scripts/`) and is made 
 
 Steps 3–5 are per Google login, not per store — if all your stores' ad accounts sit under one Google login/MCC, you only do this once, ever. New provider (GA4, Meta Ads, etc.) means repeating the credential-gathering step for that provider only.
 
-**Shopify** (for `okendo-social-proof-import`, `shopify-sales-report`, `growth-review`): `SHOPIFY_CLIENT_ID`/`SHOPIFY_CLIENT_SECRET` in `.env` (a Shopify custom app using the client credentials grant) plus `shopify.shopDomain` per store in `config/accounts.json`. Already configured for `eiderisofficial` (shares the custom app used by `../update-variants-publishing`). To add `tooshinyforya`, create a custom app in that store's Partner/Admin dashboard and either reuse the same env vars (if one app is meant to serve both stores) or extend `lib/config.js`'s `shopify` credential lookup to be per-store. Also requires the sibling `../okendo-csv-reviews-generator` package to be built (`npm run build` there) — this repo calls its compiled CLI as a subprocess rather than duplicating review-generation logic.
+**Shopify** (for `okendo-social-proof-import`, `shopify-sales-report`, `growth-review`): add `shopify.shopDomain` to `config/accounts.json` and set `SHOPIFY_<STORE_KEY>_CLIENT_ID` / `SHOPIFY_<STORE_KEY>_CLIENT_SECRET` in `.env`, uppercasing the store key and replacing punctuation with underscores. For example, TheDrenn uses `SHOPIFY_THEDRENN_CLIENT_ID` and `SHOPIFY_THEDRENN_CLIENT_SECRET`. If existing variables use a shorter name, set `shopify.credentialPrefix` in the account entry; Too Shiny For Ya uses `TOOSHINY` for `SHOPIFY_TOOSHINY_CLIENT_ID` and `SHOPIFY_TOOSHINY_CLIENT_SECRET`. These are the client credentials for that store's Shopify custom app. The original `SHOPIFY_CLIENT_ID` / `SHOPIFY_CLIENT_SECRET` remain supported for `eiderisofficial` only. The Okendo skill also requires the sibling `../okendo-csv-reviews-generator` package to be built (`npm run build` there).
+
+Release an app version with the required scopes and install that app on the exact `.myshopify.com` shop in `config/accounts.json`. Creating the app and adding credentials to `.env` alone does not install it. The client credentials grant used here requires the app and shop to be in the same Shopify organization.
 
 **Shopify Admin API access scopes** — set in Partner/Admin Dashboard → your app → Configuration → Admin API access scopes:
 - `read_orders` — required for `shopify-sales-report`/`growth-review` (order revenue, discounts, refunds, line items). Already granted for eiderisofficial's app as of 2026-07-26 (verified live: `read_customers,write_metaobjects,read_orders,write_products,write_publications`).
 - `read_customers` — optional; enables new-vs-returning customer breakdown. Already granted for eiderisofficial. Without it, `shopify-sales-report` still reports sales totals but flags `customerDataAvailable: false`.
 
+## Store access for agents
+
+Skills open stores through `lib/shopify.js` (`openShopify`) and `lib/google-ads.js` (`openGoogleAds`). They work the same way on every machine:
+
+- **On the server**, agents have a token in `~/.config/norvello/connections.json` and no store logins. Requests go through the Norvello connections service (see `norvello-commerce/docs/connections.md`), which only allows reads and logs every request. Scripts that change a store stop at their first change with "Only queries are allowed".
+- **On a machine without a token** (the Mac), the logins in `.env` are used, as before.
+
+Any agent can read store data with the `norvello` command (`bin/norvello.js`):
+
+```sh
+norvello stores
+norvello shopify thedrenn '{ orders(first: 5, reverse: true) { nodes { name totalPriceSet { shopMoney { amount } } } } }'
+norvello ads thedrenn "SELECT campaign.name, metrics.cost_micros FROM campaign WHERE segments.date DURING LAST_7_DAYS"
+```
+
+It only allows queries, on every machine. Google Ads rows use the REST API's shape: camelCase fields, enum names, and int64 values (such as `costMicros`) as strings.
+
+A store whose Ads account isn't under the shared manager account sets `"loginCustomerId": null` in its `googleAds` entry in `config/accounts.json` (Too Shiny does).
+
 ## Adding a new store
 
-1. Add an entry to `config/accounts.json` with that store's account ID(s) per provider (e.g. `"newstore": { "googleAds": { "customerId": "..." } }`) — no code changes needed if the provider is already configured.
+1. Add an entry to `config/accounts.json` with that store's account ID(s) per provider (e.g. `"newstore": { "shopify": { "shopDomain": "newstore.myshopify.com" } }`). Add only providers the store uses.
 2. Create `stores/<newstore>/context.md` (copy the structure from `stores/eiderisofficial/context.md`) with whatever niche/brand/market info is known, marking the rest `TBD`.
-3. If the store's ads account is under a different Google login than the existing MCC, you'll need a separate refresh token — see `scripts/auth/get-refresh-token.js`.
+3. For Shopify, add that store's app credentials to `.env` using the variable names above. If the store's ads account is under a different Google login than the existing MCC, it will need a separate refresh token — see `skills/google-ads-report/scripts/auth/get-refresh-token.js`.
 
 ## Adding a new skill (new data source)
 
@@ -59,3 +80,12 @@ Discovered 2026-07-17: two conversion actions, **"Purchase"** and **"Google Shop
 1. **Google Ads UI**: Tools & Settings (wrench icon) → Measurement → Conversions. Find "Purchase" and "Google Shopping App Purchase" — one of them should now show as **Paused/Removed**, or show as **not counted in "Conversions"** (Secondary). If both still show as active and counted, the fix hasn't taken effect at the account level.
 2. **Ask what was actually changed and where** — if it was a website/tag-level fix (e.g. removing a duplicate tracking snippet) rather than an Ads-side settings change, step 1 won't show anything different; it'll only show up in the next real order's data.
 3. **The real proof**: the next actual order. Ask Claude to pull the conversion-action breakdown for that order's date — a genuine fix means the order shows up as **one** conversion (from one action), not duplicated across both.
+
+## PayPal tracking sync
+
+`scripts/paypal-sync-tracking.js` (client in `lib/paypal/`) adds Shopify fulfillment tracking numbers to the matching PayPal transactions for stores with a `paypal` entry in `config/accounts.json` (TheDrenn → Noverllo Commerce). It only touches transactions confirmed to exist in that PayPal account, skips tracking PayPal already has, uses CJ's tracking status (when `CJ_API_KEY` is set) to skip orders still "Processing" at CJ and to send the last-mile carrier's number for shipped CJPacket parcels, and is a dry run unless given `--apply --orders "#1001,#1002"`. Creds: `PAYPAL_<credentialPrefix>_CLIENT_ID` / `_CLIENT_SECRET` in `.env`; the PayPal app needs the "Transaction search" feature enabled.
+
+```
+node scripts/paypal-sync-tracking.js --store thedrenn --start 2026-09-01 --end 2026-11-15
+node scripts/paypal-sync-tracking.js --store thedrenn --start 2026-09-01 --end 2026-11-15 --apply --orders "#1042,#1047"
+```

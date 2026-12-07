@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Search image on CJ",
+  "description": "Find visually similar CJdropshipping products from an image on any page.",
+  "version": "0.1.0",
+  "permissions": ["contextMenus"],
+  "host_permissions": ["http://127.0.0.1:8787/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Search image on CJ"
+  }
+}
