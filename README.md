@@ -48,7 +48,16 @@ norvello shopify thedrenn '{ orders(first: 5, reverse: true) { nodes { name tota
 norvello ads thedrenn "SELECT campaign.name, metrics.cost_micros FROM campaign WHERE segments.date DURING LAST_7_DAYS"
 ```
 
-It only allows queries, on every machine. Google Ads rows use the REST API's shape: camelCase fields, enum names, and int64 values (such as `costMicros`) as strings.
+It only allows queries, on every machine. To change a store, an agent on the server proposes the change, and nothing changes until a person approves it on the Hub's Approvals page:
+
+```sh
+norvello propose thedrenn changes.json   # {"summary": "Why", "changes": [{"id": "gid://shopify/ProductVariant/1", "field": "variant.price", "value": "24.99"}]}
+norvello proposal <id>                   # status, and each change's result once decided
+```
+
+The service reads the current values from the store itself, and the answer includes a link to review the proposal. The fields that can be proposed are listed in `norvello --help`.
+
+Google Ads rows use the REST API's shape: camelCase fields, enum names, and int64 values (such as `costMicros`) as strings.
 
 A store whose Ads account isn't under the shared manager account sets `"loginCustomerId": null` in its `googleAds` entry in `config/accounts.json` (Too Shiny does).
 

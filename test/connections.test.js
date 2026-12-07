@@ -184,3 +184,21 @@ test('shapeRow reads the REST shape, with int64 values as strings', () => {
   assert.equal(keyword.avgCpc, null);
   assert.equal(keyword.roas, null);
 });
+
+test('ConnectionsClient proposes changes and reads a proposal back', async () => {
+  const proposal = { id: '00000000-0000-4000-8000-000000000001', status: 'pending' };
+  const { fetch, calls } = fakeFetch(
+    json({ proposal, unchanged: 1 }, 201),
+    json({ proposal: { ...proposal, status: 'applied' } }),
+    json({ error: 'Change 1: Price: must be an amount, such as 24.99.' }, 400)
+  );
+  const client = new ConnectionsClient({ url: 'http://svc', token: 'nvc_t' }, { fetch });
+  const changes = [{ id: 'gid://shopify/ProductVariant/1', field: 'variant.price', value: '24' }];
+
+  assert.deepEqual(await client.propose('thedrenn', { summary: 'Raise the price', changes }), { proposal, unchanged: 1 });
+  assert.equal(calls[0].url, 'http://svc/v1/proposals');
+  assert.deepEqual(JSON.parse(calls[0].init.body), { store: 'thedrenn', summary: 'Raise the price', changes });
+  assert.equal((await client.proposal(proposal.id)).status, 'applied');
+  assert.equal(calls[1].url, `http://svc/v1/proposals/${proposal.id}`);
+  await assert.rejects(client.propose('thedrenn', { summary: 'x', changes }), /must be an amount/);
+});
