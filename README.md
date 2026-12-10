@@ -38,6 +38,7 @@ Release an app version with the required scopes and install that app on the exac
 Skills open stores through `lib/shopify.js` (`openShopify`) and `lib/google-ads.js` (`openGoogleAds`). They work the same way on every machine:
 
 - **On the server**, agents have a token in `~/.config/norvello/connections.json` and no store logins. Requests go through the Norvello connections service (see `norvello-commerce/docs/connections.md`), which only allows reads and logs every request. Scripts that change a store stop at their first change with "Only queries are allowed".
+- **CJ on the server:** `node scripts/cj-orders.js --store <store> [--since YYYY-MM-DD] [--until YYYY-MM-DD] [--json out.json]` gives a store's CJ order costs (products, shipping, total charged) by the month paid, through the connections service (needs the `cj:read` grant; no customer details). `--order DR1133` shows what CJ sent for one order: the CJ variant (colour and size), SKU, quantity, price and tracking. CJ product search and prices (`cj-cogs.js`, sourcing) still need `CJ_API_KEY` and work on the Mac only.
 - **On a machine without a token** (the Mac), the logins in `.env` are used, as before.
 
 Any agent can read store data with the `norvello` command (`bin/norvello.js`):
