@@ -1,0 +1,174 @@
+{
+  "_about": "UK to US shoe sizes for BLANK19, chosen by the owner on 2026-12-03. Each UK size's foot length comes from the product's own size chart on THE DRENN, and is matched to a standard US men's chart, taking the larger size when between sizes. 'sizes' converts the variants. 'chart' converts the size chart in the description, and must agree with 'sizes' for every size that's on sale.",
+  "mens-lace-up-city-shoes": {
+    "note": "UK 5.5 isn't in the product's chart, so it uses UK + 1.",
+    "sizes": {
+      "UK 5": "US 6",
+      "UK 5.5": "US 6.5",
+      "UK 6.5": "US 7",
+      "UK 7": "US 7.5",
+      "UK 8": "US 8",
+      "UK 9": "US 9",
+      "UK 9.5": "US 9.5",
+      "UK 10.5": "US 10",
+      "UK 11": "US 10.5",
+      "UK 12": "US 11",
+      "UK 13": "US 11.5"
+    },
+    "chart": {
+      "UK 5": "US 6",
+      "UK 6": "US 6.5",
+      "UK 6.5": "US 7",
+      "UK 7": "US 7.5",
+      "UK 8": "US 8",
+      "UK 9": "US 9",
+      "UK 9.5": "US 9.5",
+      "UK 10.5": "US 10",
+      "UK 11": "US 10.5",
+      "UK 12": "US 11",
+      "UK 13": "US 11.5"
+    }
+  },
+  "drenn-retro-graffiti-y2k-punk-skate-sneakers": {
+    "note": "UK 3.5, 5.5, 6.5, 7.5 and 9.5 aren't in the product's chart, so their foot length is estimated halfway between chart rows. UK 5 and 5.5 use US 5.5 and 6, which share 24.0 cm in US charts, so no two sizes match.",
+    "sizes": {
+      "UK 3.5": "US 4.5",
+      "UK 4": "US 5",
+      "UK 5": "US 5.5",
+      "UK 5.5": "US 6",
+      "UK 6": "US 6.5",
+      "UK 6.5": "US 7",
+      "UK 7.5": "US 7.5",
+      "UK 8.5": "US 8",
+      "UK 9.5": "US 9"
+    },
+    "chart": {
+      "UK 3": "US 4",
+      "UK 4": "US 5",
+      "UK 5": "US 5.5",
+      "UK 6": "US 6.5",
+      "UK 7": "US 7",
+      "UK 8": "US 7.5",
+      "UK 8.5": "US 8",
+      "UK 9": "US 8.5",
+      "UK 10": "US 9.5"
+    }
+  },
+  "mens-distressed-low-top-trainers-star-stitch-streetwear-sneakers": {
+    "note": "BLANK19's own product. Every size is in its chart.",
+    "sizes": {
+      "UK 3.5": "US 4",
+      "UK 4": "US 5",
+      "UK 5": "US 6",
+      "UK 6": "US 7",
+      "UK 6.5": "US 7.5",
+      "UK 7": "US 8",
+      "UK 8": "US 8.5",
+      "UK 9": "US 9",
+      "UK 9.5": "US 9.5",
+      "UK 10": "US 10",
+      "UK 11": "US 10.5",
+      "UK 12": "US 11"
+    },
+    "chart": {
+      "UK 3.5": "US 4",
+      "UK 4": "US 5",
+      "UK 5": "US 6",
+      "UK 6": "US 7",
+      "UK 6.5": "US 7.5",
+      "UK 7": "US 8",
+      "UK 8": "US 8.5",
+      "UK 9": "US 9",
+      "UK 9.5": "US 9.5",
+      "UK 10": "US 10",
+      "UK 11": "US 10.5",
+      "UK 12": "US 11"
+    }
+  },
+  "mens-versatile-chunky-soled-dr-martens-boots": {
+    "note": "Every size is in its chart.",
+    "sizes": {
+      "UK 5": "US 6",
+      "UK 6": "US 7",
+      "UK 6.5": "US 7.5",
+      "UK 7": "US 8",
+      "UK 8": "US 8.5",
+      "UK 9": "US 9",
+      "UK 9.5": "US 9.5"
+    },
+    "chart": {
+      "UK 5": "US 6",
+      "UK 6": "US 7",
+      "UK 6.5": "US 7.5",
+      "UK 7": "US 8",
+      "UK 8": "US 8.5",
+      "UK 9": "US 9",
+      "UK 9.5": "US 9.5"
+    }
+  },
+  "unisex-retro-chunky-high-top-platform-sneakers": {
+    "note": "Every size is in its chart.",
+    "sizes": {
+      "UK 2.5": "US 3.5",
+      "UK 3.5": "US 4",
+      "UK 4": "US 5",
+      "UK 5": "US 6",
+      "UK 6": "US 6.5",
+      "UK 6.5": "US 7"
+    },
+    "chart": {
+      "UK 2.5": "US 3.5",
+      "UK 3.5": "US 4",
+      "UK 4": "US 5",
+      "UK 5": "US 6",
+      "UK 6": "US 6.5",
+      "UK 6.5": "US 7"
+    }
+  },
+  "mens-casual-high-top-trendy-shoes": {
+    "note": "Every size is in its chart.",
+    "sizes": {
+      "UK 6": "US 7",
+      "UK 6.5": "US 7.5",
+      "UK 7": "US 8",
+      "UK 8": "US 8.5",
+      "UK 9": "US 9",
+      "UK 9.5": "US 9.5"
+    },
+    "chart": {
+      "UK 6": "US 7",
+      "UK 6.5": "US 7.5",
+      "UK 7": "US 8",
+      "UK 8": "US 8.5",
+      "UK 9": "US 9",
+      "UK 9.5": "US 9.5"
+    }
+  },
+  "black-platform-buckle-combat-boots": {
+    "note": "Every size is in its chart.",
+    "sizes": {
+      "UK 2.5": "US 3.5",
+      "UK 3.5": "US 4",
+      "UK 4": "US 5",
+      "UK 5": "US 6",
+      "UK 6": "US 7",
+      "UK 6.5": "US 7.5",
+      "UK 7": "US 8",
+      "UK 8": "US 8.5",
+      "UK 9": "US 9",
+      "UK 9.5": "US 9.5"
+    },
+    "chart": {
+      "UK 2.5": "US 3.5",
+      "UK 3.5": "US 4",
+      "UK 4": "US 5",
+      "UK 5": "US 6",
+      "UK 6": "US 7",
+      "UK 6.5": "US 7.5",
+      "UK 7": "US 8",
+      "UK 8": "US 8.5",
+      "UK 9": "US 9",
+      "UK 9.5": "US 9.5"
+    }
+  }
+}

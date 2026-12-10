@@ -1,0 +1,66 @@
+{
+  "mens-oversized-deconstructed-streetwear-hoodie": {
+    "status": "created",
+    "productId": "gid://shopify/Product/15475986137378",
+    "adminUrl": "https://admin.shopify.com/store/blank19-t3p1nd4r/products/15475986137378",
+    "differences": [],
+    "at": "2026-12-03T12:07:46.826Z"
+  },
+  "men-s-3d-print-sweater": {
+    "status": "skipped",
+    "reason": "BLANK19 already has a product with this web address.",
+    "at": "2026-12-03T12:07:47.057Z"
+  },
+  "mens-lace-up-city-shoes": {
+    "status": "created",
+    "productId": "gid://shopify/Product/15475986268450",
+    "adminUrl": "https://admin.shopify.com/store/blank19-t3p1nd4r/products/15475986268450",
+    "differences": [],
+    "at": "2026-12-03T12:07:49.342Z"
+  },
+  "men-s-fleece-lined-cargo-pants-warm-winter-tactical-joggers": {
+    "status": "created",
+    "productId": "gid://shopify/Product/15475986432290",
+    "adminUrl": "https://admin.shopify.com/store/blank19-t3p1nd4r/products/15475986432290",
+    "differences": [],
+    "at": "2026-12-03T12:07:51.868Z"
+  },
+  "vintage-embroidered-letter-washed-baseball-cap": {
+    "status": "skipped",
+    "reason": "BLANK19 already has a product with this web address.",
+    "at": "2026-12-03T12:07:52.081Z"
+  },
+  "mens-distressed-low-top-trainers-star-stitch-streetwear-sneakers": {
+    "status": "skipped",
+    "reason": "BLANK19 already has a product with this web address.",
+    "at": "2026-12-03T12:07:52.320Z"
+  },
+  "monkey-washed-fleece-boxy-zip-up-hoodie": {
+    "status": "created",
+    "productId": "gid://shopify/Product/15475986661666",
+    "adminUrl": "https://admin.shopify.com/store/blank19-t3p1nd4r/products/15475986661666",
+    "differences": [],
+    "at": "2026-12-03T12:07:54.447Z"
+  },
+  "lightweight-blossom-pink-jacket": {
+    "status": "created",
+    "productId": "gid://shopify/Product/15475986792738",
+    "adminUrl": "https://admin.shopify.com/store/blank19-t3p1nd4r/products/15475986792738",
+    "differences": [],
+    "at": "2026-12-03T12:07:56.570Z"
+  },
+  "men-s-oversized-tracksuit-set-hooded-sweatshirt-and-jogger-pants": {
+    "status": "created",
+    "productId": "gid://shopify/Product/15475986891042",
+    "adminUrl": "https://admin.shopify.com/store/blank19-t3p1nd4r/products/15475986891042",
+    "differences": [],
+    "at": "2026-12-03T12:07:59.113Z"
+  },
+  "skeleton-graphic-waffle-knit-sweatshirt": {
+    "status": "created",
+    "productId": "gid://shopify/Product/15475987087650",
+    "adminUrl": "https://admin.shopify.com/store/blank19-t3p1nd4r/products/15475987087650",
+    "differences": [],
+    "at": "2026-12-03T12:08:01.199Z"
+  }
+}

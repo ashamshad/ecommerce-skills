@@ -1,0 +1,4395 @@
+{
+  "format": 1,
+  "createdAt": "2026-12-07T11:38:00.390Z",
+  "store": "blank19",
+  "domain": "blank19-t3p1nd4r.myshopify.com",
+  "reuse": {
+    "shopify--color-pattern|grey": "gid://shopify/Metaobject/677977063714",
+    "shopify--color-pattern|black": "gid://shopify/Metaobject/677050679586",
+    "shopify--size|s": "gid://shopify/Metaobject/677051367714",
+    "shopify--size|m": "gid://shopify/Metaobject/677051400482",
+    "shopify--size|l": "gid://shopify/Metaobject/677051433250",
+    "shopify--size|xl": "gid://shopify/Metaobject/677051466018",
+    "shopify--color-pattern|brown": "gid://shopify/Metaobject/677050974498",
+    "shopify--color-pattern|khaki": "gid://shopify/Metaobject/677976768802",
+    "shopify--size|2xl": "gid://shopify/Metaobject/677051498786",
+    "shopify--size|3xl": "gid://shopify/Metaobject/677051564322",
+    "shopify--size|4xl": "gid://shopify/Metaobject/677051597090",
+    "shopify--color-pattern|blue": "gid://shopify/Metaobject/677050777890",
+    "shopify--color-pattern|coffee": "gid://shopify/Metaobject/677050908962",
+    "shopify--color-pattern|pink": "gid://shopify/Metaobject/677051203874",
+    "shopify--color-pattern|dark grey": "gid://shopify/Metaobject/677051007266",
+    "shopify--color-pattern|gray": "gid://shopify/Metaobject/677050810658",
+    "shopify--size|xxl": "gid://shopify/Metaobject/677975621922",
+    "shopify--color-pattern|white": "gid://shopify/Metaobject/677050712354",
+    "shopify--color-pattern|apricot": "gid://shopify/Metaobject/677051236642",
+    "shopify--color-pattern|purple": "gid://shopify/Metaobject/677977129250",
+    "shopify--color-pattern|red": "gid://shopify/Metaobject/677050941730",
+    "shopify--color-pattern|green": "gid://shopify/Metaobject/677050745122",
+    "shopify--color-pattern|yellow": "gid://shopify/Metaobject/677977489698",
+    "shopify--shoe-size|us 5": "gid://shopify/Metaobject/677976998178",
+    "shopify--shoe-size|us 6": "gid://shopify/Metaobject/677975654690",
+    "shopify--shoe-size|us 6.5": "gid://shopify/Metaobject/677975851298",
+    "shopify--shoe-size|us 7": "gid://shopify/Metaobject/677975949602",
+    "shopify--color-pattern|wine red": "gid://shopify/Metaobject/677975589154",
+    "shopify--color-pattern|beige": "gid://shopify/Metaobject/677050876194",
+    "shopify--shoe-size|us 7.5": "gid://shopify/Metaobject/677975982370",
+    "shopify--shoe-size|us 8": "gid://shopify/Metaobject/677976178978",
+    "shopify--shoe-size|us 9": "gid://shopify/Metaobject/677976375586",
+    "shopify--shoe-size|us 9.5": "gid://shopify/Metaobject/677976408354",
+    "shopify--color-pattern|light grey": "gid://shopify/Metaobject/677051138338",
+    "shopify--color-pattern|orange": "gid://shopify/Metaobject/677051105570",
+    "shopify--color-pattern|camel": "gid://shopify/Metaobject/677976572194",
+    "shopify--color-pattern|army green": "gid://shopify/Metaobject/677050843426",
+    "shopify--color-pattern|dark blue": "gid://shopify/Metaobject/677977653538",
+    "shopify--color-pattern|caramel": "gid://shopify/Metaobject/677977522466",
+    "shopify--size|5xl": "gid://shopify/Metaobject/677051629858",
+    "shopify--size|6xl": "gid://shopify/Metaobject/677976604962",
+    "shopify--color-pattern|navy blue": "gid://shopify/Metaobject/677051072802"
+  },
+  "create": [
+    {
+      "key": "shopify--color-pattern|washed charcoal grey",
+      "type": "shopify--color-pattern",
+      "label": "Washed charcoal grey",
+      "handle": "washed-charcoal-grey",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Washed charcoal grey"
+        },
+        {
+          "key": "color",
+          "value": "#808080"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/8\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|washed black",
+      "type": "shopify--color-pattern",
+      "label": "Washed Black",
+      "handle": "washed-black",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Washed Black"
+        },
+        {
+          "key": "color",
+          "value": "#000000"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/1\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|red black",
+      "type": "shopify--color-pattern",
+      "label": "Red Black",
+      "handle": "red-black",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Red Black"
+        },
+        {
+          "key": "color",
+          "value": "#F61F1F"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/13\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|red white",
+      "type": "shopify--color-pattern",
+      "label": "Red White",
+      "handle": "red-white",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Red White"
+        },
+        {
+          "key": "color",
+          "value": "#F61F1F"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/13\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|sapphire blue",
+      "type": "shopify--color-pattern",
+      "label": "Sapphire Blue",
+      "handle": "sapphire-blue",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Sapphire Blue"
+        },
+        {
+          "key": "color",
+          "value": "#005BD3"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/2\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|light blue",
+      "type": "shopify--color-pattern",
+      "label": "Light Blue",
+      "handle": "light-blue",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Light Blue"
+        },
+        {
+          "key": "color",
+          "value": "#6f96ba"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/2\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|lily green",
+      "type": "shopify--color-pattern",
+      "label": "Lily Green",
+      "handle": "lily-green",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Lily Green"
+        },
+        {
+          "key": "color",
+          "value": "#05AA3D"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/9\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|peach",
+      "type": "shopify--color-pattern",
+      "label": "peach",
+      "handle": "peach",
+      "fields": [
+        {
+          "key": "label",
+          "value": "peach"
+        },
+        {
+          "key": "color",
+          "value": "#FFE5B4"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/6\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|navy",
+      "type": "shopify--color-pattern",
+      "label": "Navy",
+      "handle": "navy",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Navy"
+        },
+        {
+          "key": "color",
+          "value": "#282099"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/15\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|fuschia",
+      "type": "shopify--color-pattern",
+      "label": "Fuschia",
+      "handle": "fuschia",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Fuschia"
+        },
+        {
+          "key": "color",
+          "value": "#FF00FF"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/11\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--carry-options|right - handers",
+      "type": "shopify--carry-options",
+      "label": "Right - Handers",
+      "handle": "right-handers",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Right - Handers"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/27206"
+        }
+      ]
+    },
+    {
+      "key": "shopify--carry-options|left - handers",
+      "type": "shopify--carry-options",
+      "label": "Left - Handers",
+      "handle": "left-handers",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Left - Handers"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/27206"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|silver",
+      "type": "shopify--color-pattern",
+      "label": "Silver",
+      "handle": "silver",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Silver"
+        },
+        {
+          "key": "color",
+          "value": "#D3D3D3"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/5\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--shoe-size|us 3.5",
+      "type": "shopify--shoe-size",
+      "label": "US 3.5",
+      "handle": "us-3-5",
+      "fields": [
+        {
+          "key": "label",
+          "value": "US 3.5"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2939"
+        }
+      ]
+    },
+    {
+      "key": "shopify--shoe-size|us 4",
+      "type": "shopify--shoe-size",
+      "label": "US 4",
+      "handle": "us-4",
+      "fields": [
+        {
+          "key": "label",
+          "value": "US 4"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/17100"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|washed blue",
+      "type": "shopify--color-pattern",
+      "label": "Washed Blue",
+      "handle": "washed-blue",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Washed Blue"
+        },
+        {
+          "key": "color",
+          "value": "#6f96ba"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/2\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--shoe-size|us 8.5",
+      "type": "shopify--shoe-size",
+      "label": "US 8.5",
+      "handle": "us-8-5",
+      "fields": [
+        {
+          "key": "label",
+          "value": "US 8.5"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2946"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|coffee green",
+      "type": "shopify--color-pattern",
+      "label": "Coffee Green",
+      "handle": "coffee-green",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Coffee Green"
+        },
+        {
+          "key": "color",
+          "value": "#05AA3D"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/9\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|lime green",
+      "type": "shopify--color-pattern",
+      "label": "Lime Green",
+      "handle": "lime-green",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Lime Green"
+        },
+        {
+          "key": "color",
+          "value": "#05AA3D"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/9\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|blue grey",
+      "type": "shopify--color-pattern",
+      "label": "Blue Grey",
+      "handle": "blue-grey",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Blue Grey"
+        },
+        {
+          "key": "color",
+          "value": "#748DDC"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/2\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--color-pattern|smoky grey",
+      "type": "shopify--color-pattern",
+      "label": "Smoky Grey",
+      "handle": "smoky-grey",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Smoky Grey"
+        },
+        {
+          "key": "color",
+          "value": "#CBC8C8"
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "value": "[\"gid://shopify/TaxonomyValue/8\"]"
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2874"
+        }
+      ]
+    },
+    {
+      "key": "shopify--size|28",
+      "type": "shopify--size",
+      "label": "28",
+      "handle": "28",
+      "fields": [
+        {
+          "key": "label",
+          "value": "28"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2890"
+        }
+      ]
+    },
+    {
+      "key": "shopify--size|29",
+      "type": "shopify--size",
+      "label": "29",
+      "handle": "29",
+      "fields": [
+        {
+          "key": "label",
+          "value": "29"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2885"
+        }
+      ]
+    },
+    {
+      "key": "shopify--size|30",
+      "type": "shopify--size",
+      "label": "30",
+      "handle": "30",
+      "fields": [
+        {
+          "key": "label",
+          "value": "30"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2891"
+        }
+      ]
+    },
+    {
+      "key": "shopify--size|31",
+      "type": "shopify--size",
+      "label": "31",
+      "handle": "31",
+      "fields": [
+        {
+          "key": "label",
+          "value": "31"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2879"
+        }
+      ]
+    },
+    {
+      "key": "shopify--size|32",
+      "type": "shopify--size",
+      "label": "32",
+      "handle": "32",
+      "fields": [
+        {
+          "key": "label",
+          "value": "32"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2892"
+        }
+      ]
+    },
+    {
+      "key": "shopify--size|33",
+      "type": "shopify--size",
+      "label": "33",
+      "handle": "33",
+      "fields": [
+        {
+          "key": "label",
+          "value": "33"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2878"
+        }
+      ]
+    },
+    {
+      "key": "shopify--size|34",
+      "type": "shopify--size",
+      "label": "34",
+      "handle": "34",
+      "fields": [
+        {
+          "key": "label",
+          "value": "34"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2893"
+        }
+      ]
+    },
+    {
+      "key": "shopify--size|36",
+      "type": "shopify--size",
+      "label": "36",
+      "handle": "36",
+      "fields": [
+        {
+          "key": "label",
+          "value": "36"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2894"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "productId": "gid://shopify/Product/15485640048930",
+      "handle": "wide-leg-cotton-joggers-with-side-stripe-panels",
+      "title": "Wide-Leg Cotton Joggers with Side Stripe Panels",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967882010914",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369703883042",
+              "name": "Grey",
+              "entry": "shopify--color-pattern|grey",
+              "label": "Grey"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369703915810",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967882043682",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369703948578",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369703981346",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369704014114",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369704046882",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485640311074",
+      "handle": "acid-wash-oversized-pullover-hoodie",
+      "title": "Acid Wash Oversized Pullover Hoodie",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967882338594",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369704636706",
+              "name": "Washed charcoal grey",
+              "entry": "shopify--color-pattern|washed charcoal grey",
+              "label": "Washed charcoal grey"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369704669474",
+              "name": "Washed Black",
+              "entry": "shopify--color-pattern|washed black",
+              "label": "Washed Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967882371362",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369704702242",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369704735010",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369704767778",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369704800546",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485640442146",
+      "handle": "mens-oversized-faux-leather-two-piece-streetwear-jacket",
+      "title": "Men's Oversized Faux Leather Two Piece Streetwear Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967882502434",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369704964386",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369704997154",
+              "name": "Brown",
+              "entry": "shopify--color-pattern|brown",
+              "label": "Brown"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705029922",
+              "name": "Khaki",
+              "entry": "shopify--color-pattern|khaki",
+              "label": "Khaki"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967882535202",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705062690",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705095458",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705128226",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705160994",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705193762",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705226530",
+              "name": "4XL",
+              "entry": "shopify--size|4xl",
+              "label": "4XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485640573218",
+      "handle": "unisex-y2k-oversized-color-block-streetwear-hoodie",
+      "title": "Unisex Y2K Oversized Color Block Streetwear Hoodie",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967882699042",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705586978",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967882731810",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705619746",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705652514",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705685282",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705718050",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485640638754",
+      "handle": "mens-rose-graphic-acid-wash-t-shirt",
+      "title": "Men's Rose Graphic Acid-Wash T-Shirt",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967882797346",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705816354",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705849122",
+              "name": "Blue",
+              "entry": "shopify--color-pattern|blue",
+              "label": "Blue"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705881890",
+              "name": "Coffee",
+              "entry": "shopify--color-pattern|coffee",
+              "label": "Coffee"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705914658",
+              "name": "Pink",
+              "entry": "shopify--color-pattern|pink",
+              "label": "Pink"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967882830114",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705947426",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369705980194",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706012962",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706045730",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706078498",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485640737058",
+      "handle": "men-s-double-hood-hoodie-3d-geometric-oversized-streetwear-sweatshirt",
+      "title": "Men’s Double Hood Hoodie | 3D Geometric Oversized Streetwear Hoodie",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967882961186",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706340642",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706373410",
+              "name": "Dark Grey",
+              "entry": "shopify--color-pattern|dark grey",
+              "label": "Dark Grey"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706406178",
+              "name": "Gray",
+              "entry": "shopify--color-pattern|gray",
+              "label": "Gray"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706438946",
+              "name": "Red Black",
+              "entry": "shopify--color-pattern|red black",
+              "label": "Red Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706471714",
+              "name": "Red White",
+              "entry": "shopify--color-pattern|red white",
+              "label": "Red White"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706504482",
+              "name": "Sapphire Blue",
+              "entry": "shopify--color-pattern|sapphire blue",
+              "label": "Sapphire Blue"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967882993954",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706537250",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706570018",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706602786",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706635554",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369706668322",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485640933666",
+      "handle": "mens-ripped-distressed-denim-jacket-and-pants-set",
+      "title": "Men's Ripped Distressed Denim Jacket and Pants Set",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967883288866",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369707323682",
+              "name": "Blue",
+              "entry": "shopify--color-pattern|blue",
+              "label": "Blue"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369707356450",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369707389218",
+              "name": "Grey",
+              "entry": "shopify--color-pattern|grey",
+              "label": "Grey"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967883321634",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369707421986",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369707454754",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369707487522",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369707520290",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369707553058",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        "Type isn't connected on the source product either."
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15485641097506",
+      "handle": "unisex-oversized-graphic-hooded-winter-jacket",
+      "title": "Unisex Oversized Graphic Hooded Winter Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967883583778",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710141730",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710174498",
+              "name": "White",
+              "entry": "shopify--color-pattern|white",
+              "label": "White"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967883616546",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710207266",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710240034",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710272802",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710305570",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710338338",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485641195810",
+      "handle": "unisex-hooded-winter-puffer-jacket-windproof-insulated-oversized-parka",
+      "title": "Unisex Hooded Winter Puffer Jacket | Windproof Insulated Oversized Parka",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967883780386",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710731554",
+              "name": "Apricot",
+              "entry": "shopify--color-pattern|apricot",
+              "label": "Apricot"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710764322",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710797090",
+              "name": "Coffee",
+              "entry": "shopify--color-pattern|coffee",
+              "label": "Coffee"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710829858",
+              "name": "Dark Grey",
+              "entry": "shopify--color-pattern|dark grey",
+              "label": "Dark Grey"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710862626",
+              "name": "Purple",
+              "entry": "shopify--color-pattern|purple",
+              "label": "Purple"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710895394",
+              "name": "Khaki",
+              "entry": "shopify--color-pattern|khaki",
+              "label": "Khaki"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710928162",
+              "name": "Light Blue",
+              "entry": "shopify--color-pattern|light blue",
+              "label": "Light Blue"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710960930",
+              "name": "Lily Green",
+              "entry": "shopify--color-pattern|lily green",
+              "label": "Lily Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369710993698",
+              "name": "peach",
+              "entry": "shopify--color-pattern|peach",
+              "label": "peach"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967883813154",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711026466",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711059234",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711092002",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711124770",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711157538",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711190306",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485641392418",
+      "handle": "torba-crossbody-antykradziezowa-unisex",
+      "title": "Unisex Anti-Theft Crossbody Bag",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967884009762",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711386914",
+              "name": "Grey",
+              "entry": "shopify--color-pattern|grey",
+              "label": "Grey"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711419682",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711452450",
+              "name": "Navy",
+              "entry": "shopify--color-pattern|navy",
+              "label": "Navy"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711485218",
+              "name": "Fuschia",
+              "entry": "shopify--color-pattern|fuschia",
+              "label": "Fuschia"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711517986",
+              "name": "Purple",
+              "entry": "shopify--color-pattern|purple",
+              "label": "Purple"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711550754",
+              "name": "Blue",
+              "entry": "shopify--color-pattern|blue",
+              "label": "Blue"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711583522",
+              "name": "Pink",
+              "entry": "shopify--color-pattern|pink",
+              "label": "Pink"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711616290",
+              "name": "Red",
+              "entry": "shopify--color-pattern|red",
+              "label": "Red"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967884042530",
+          "name": "Style",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "carry-options"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711649058",
+              "name": "Right - Handers",
+              "entry": "shopify--carry-options|right - handers",
+              "label": "Right - Handers"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711681826",
+              "name": "Left - Handers",
+              "entry": "shopify--carry-options|left - handers",
+              "label": "Left - Handers"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485641589026",
+      "handle": "womens-washed-wide-leg-denim-jeans",
+      "title": "Women's Washed Wide-Leg Denim Jeans",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967884239138",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369711976738",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967884271906",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712009506",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712042274",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712075042",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712107810",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712140578",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485641752866",
+      "handle": "men-s-premium-mesh-jersey-t-shirt",
+      "title": "Men’s Premium Mesh Jersey T-Shirt",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967884468514",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712435490",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712468258",
+              "name": "Red",
+              "entry": "shopify--color-pattern|red",
+              "label": "Red"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712501026",
+              "name": "Green",
+              "entry": "shopify--color-pattern|green",
+              "label": "Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712533794",
+              "name": "Blue",
+              "entry": "shopify--color-pattern|blue",
+              "label": "Blue"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712566562",
+              "name": "Brown",
+              "entry": "shopify--color-pattern|brown",
+              "label": "Brown"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712599330",
+              "name": "Yellow",
+              "entry": "shopify--color-pattern|yellow",
+              "label": "Yellow"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712632098",
+              "name": "Pink",
+              "entry": "shopify--color-pattern|pink",
+              "label": "Pink"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967884501282",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712664866",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712697634",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712730402",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369712763170",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485641949474",
+      "handle": "unisex-retro-chunky-high-top-platform-sneakers",
+      "title": "Unisex Retro Chunky High-Top Platform Sneakers",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967884730658",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713090850",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713123618",
+              "name": "Silver",
+              "entry": "shopify--color-pattern|silver",
+              "label": "Silver"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967884763426",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "shoe-size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713156386",
+              "name": "US 3.5",
+              "entry": "shopify--shoe-size|us 3.5",
+              "label": "US 3.5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713189154",
+              "name": "US 4",
+              "entry": "shopify--shoe-size|us 4",
+              "label": "US 4"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713221922",
+              "name": "US 5",
+              "entry": "shopify--shoe-size|us 5",
+              "label": "US 5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713254690",
+              "name": "US 6",
+              "entry": "shopify--shoe-size|us 6",
+              "label": "US 6"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713287458",
+              "name": "US 6.5",
+              "entry": "shopify--shoe-size|us 6.5",
+              "label": "US 6.5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713320226",
+              "name": "US 7",
+              "entry": "shopify--shoe-size|us 7",
+              "label": "US 7"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485642047778",
+      "handle": "drenn-ink-splash-letter-print-t-shirt",
+      "title": "Drenn Ink Splash Letter Print T-Shirt",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967884861730",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713451298",
+              "name": "Grey",
+              "entry": "shopify--color-pattern|grey",
+              "label": "Grey"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713484066",
+              "name": "Green",
+              "entry": "shopify--color-pattern|green",
+              "label": "Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713516834",
+              "name": "Wine Red",
+              "entry": "shopify--color-pattern|wine red",
+              "label": "Wine Red"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967884894498",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713549602",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713582370",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713615138",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485642244386",
+      "handle": "drenn-unisex-oversized-abstract-eye-jacquard-knit-sweater",
+      "title": "Drenn Unisex Oversized Abstract Eye Jacquard Knit Sweater",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967885123874",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713942818",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369713975586",
+              "name": "Green",
+              "entry": "shopify--color-pattern|green",
+              "label": "Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714008354",
+              "name": "Khaki",
+              "entry": "shopify--color-pattern|khaki",
+              "label": "Khaki"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714041122",
+              "name": "Red",
+              "entry": "shopify--color-pattern|red",
+              "label": "Red"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714073890",
+              "name": "White",
+              "entry": "shopify--color-pattern|white",
+              "label": "White"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967885156642",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714106658",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714139426",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714172194",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714204962",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714237730",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485642408226",
+      "handle": "mens-hooded-faux-leather-fleece-lined-winter-gilet",
+      "title": "Men's Hooded Faux Leather Fleece Lined Winter Gilet",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967885353250",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714499874",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714532642",
+              "name": "Brown",
+              "entry": "shopify--color-pattern|brown",
+              "label": "Brown"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967885386018",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714565410",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714598178",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714630946",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714663714",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714696482",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714729250",
+              "name": "4XL",
+              "entry": "shopify--size|4xl",
+              "label": "4XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485642506530",
+      "handle": "drenn-dark-contrast-hooded-winter-jacket",
+      "title": "Drenn Dark Contrast | Hooded Winter Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967885484322",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714893090",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967885517090",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714925858",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714958626",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369714991394",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715024162",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485642670370",
+      "handle": "gradient-sandwash-detachable-tie-baggy-jeans",
+      "title": "Gradient Sandwash Detachable Tie Baggy Jeans",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967885713698",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715220770",
+              "name": "Blue",
+              "entry": "shopify--color-pattern|blue",
+              "label": "Blue"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967885746466",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715253538",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715286306",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715319074",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715351842",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485642801442",
+      "handle": "striped-panel-wide-leg-sweatpants",
+      "title": "Striped Panel Wide Leg Sweatpants",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967885910306",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715613986",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715646754",
+              "name": "Grey",
+              "entry": "shopify--color-pattern|grey",
+              "label": "Grey"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967885943074",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715679522",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715712290",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715745058",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369715777826",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485642998050",
+      "handle": "mens-corduroy-straight-wide-leg-casual-pants",
+      "title": "Men's Corduroy Straight Wide-leg Casual Pants",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967886205218",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716105506",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716138274",
+              "name": "Brown",
+              "entry": "shopify--color-pattern|brown",
+              "label": "Brown"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716171042",
+              "name": "Gray",
+              "entry": "shopify--color-pattern|gray",
+              "label": "Gray"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716203810",
+              "name": "Green",
+              "entry": "shopify--color-pattern|green",
+              "label": "Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716236578",
+              "name": "Khaki",
+              "entry": "shopify--color-pattern|khaki",
+              "label": "Khaki"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967886270754",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716269346",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716302114",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716334882",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716367650",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716400418",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485643161890",
+      "handle": "washed-fleece-boxy-hoodie-relaxed-streetwear",
+      "title": "Washed Fleece Boxy Hoodie Relaxed Streetwear",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967886401826",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716662562",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716695330",
+              "name": "Navy",
+              "entry": "shopify--color-pattern|navy",
+              "label": "Navy"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716728098",
+              "name": "Green",
+              "entry": "shopify--color-pattern|green",
+              "label": "Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716760866",
+              "name": "Yellow",
+              "entry": "shopify--color-pattern|yellow",
+              "label": "Yellow"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967886434594",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716793634",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716826402",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716859170",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369716891938",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485643292962",
+      "handle": "urban-style-varsity-jacket-with-patches",
+      "title": "Urban Style Varsity Jacket with Patches",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967886598434",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717121314",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717154082",
+              "name": "White",
+              "entry": "shopify--color-pattern|white",
+              "label": "White"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967886631202",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717186850",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717219618",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717252386",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717285154",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717317922",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485643456802",
+      "handle": "drenn-streetwear-outerwear-gothic-fleece-jacket",
+      "title": "Drenn Streetwear Outerwear | Gothic Fleece Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967886860578",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717612834",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967886893346",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717645602",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717678370",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717711138",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717743906",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485643522338",
+      "handle": "saint-layered-streetwear-hoodie",
+      "title": "Saint | Layered Streetwear Hoodie",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967886958882",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369717973282",
+              "name": "Dark Grey",
+              "entry": "shopify--color-pattern|dark grey",
+              "label": "Dark Grey"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967886991650",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718006050",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718038818",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718071586",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485643620642",
+      "handle": "mens-graffiti-print-washed-zip-up-hoodie",
+      "title": "Men's Graffiti Print Washed Zip-Up Hoodie",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967887089954",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718202658",
+              "name": "Washed Black",
+              "entry": "shopify--color-pattern|washed black",
+              "label": "Washed Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718235426",
+              "name": "Washed Blue",
+              "entry": "shopify--color-pattern|washed blue",
+              "label": "Washed Blue"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967887122722",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718268194",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718300962",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718333730",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718366498",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485643718946",
+      "handle": "mens-oversized-workwear-tracksuit-set",
+      "title": "Men's Oversized Workwear Tracksuit Set",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967887221026",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718530338",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718563106",
+              "name": "Khaki",
+              "entry": "shopify--color-pattern|khaki",
+              "label": "Khaki"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967887253794",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718595874",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718628642",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718661410",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718694178",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718726946",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718759714",
+              "name": "4XL",
+              "entry": "shopify--size|4xl",
+              "label": "4XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485643817250",
+      "handle": "mens-casual-high-top-trendy-shoes",
+      "title": "Men's High Top Graphic Trainers | Dragon Print Streetwear Sneakers",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967887384866",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369718989090",
+              "name": "Beige",
+              "entry": "shopify--color-pattern|beige",
+              "label": "Beige"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719021858",
+              "name": "Blue",
+              "entry": "shopify--color-pattern|blue",
+              "label": "Blue"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967887417634",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "shoe-size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719054626",
+              "name": "US 7",
+              "entry": "shopify--shoe-size|us 7",
+              "label": "US 7"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719087394",
+              "name": "US 7.5",
+              "entry": "shopify--shoe-size|us 7.5",
+              "label": "US 7.5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719120162",
+              "name": "US 8",
+              "entry": "shopify--shoe-size|us 8",
+              "label": "US 8"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719152930",
+              "name": "US 8.5",
+              "entry": "shopify--shoe-size|us 8.5",
+              "label": "US 8.5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719185698",
+              "name": "US 9",
+              "entry": "shopify--shoe-size|us 9",
+              "label": "US 9"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719218466",
+              "name": "US 9.5",
+              "entry": "shopify--shoe-size|us 9.5",
+              "label": "US 9.5"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485643850018",
+      "handle": "mens-oversized-techwear-bomber-jacket",
+      "title": "Men's Oversized Techwear Bomber Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967887450402",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719284002",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967887483170",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719316770",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719349538",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719382306",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719415074",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719447842",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485644013858",
+      "handle": "men-s-reversible-faux-fur-hooded-oversized-bomber-jacket",
+      "title": "Men’s Reversible Faux Fur Hooded Oversized Bomber Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967887712546",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719808290",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967887745314",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719841058",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719873826",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719906594",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369719939362",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485644177698",
+      "handle": "drenn-color-block-hooded-oversized-jacket",
+      "title": "Drenn Color Block Hooded Oversized Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967887909154",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720168738",
+              "name": "Brown",
+              "entry": "shopify--color-pattern|brown",
+              "label": "Brown"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720201506",
+              "name": "Green",
+              "entry": "shopify--color-pattern|green",
+              "label": "Green"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967887941922",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720234274",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720267042",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720299810",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720332578",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720365346",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485644308770",
+      "handle": "drenn-y2k-mens-oversized-fleece-hoodie",
+      "title": "Drenn Y2K Men's Oversized Fleece Hoodie",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967888105762",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720660258",
+              "name": "Light Grey",
+              "entry": "shopify--color-pattern|light grey",
+              "label": "Light Grey"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720693026",
+              "name": "Grey",
+              "entry": "shopify--color-pattern|grey",
+              "label": "Grey"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720725794",
+              "name": "Coffee Green",
+              "entry": "shopify--color-pattern|coffee green",
+              "label": "Coffee Green"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967888138530",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720758562",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720791330",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720824098",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369720856866",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485644538146",
+      "handle": "mens-y2k-double-waist-baggy-sweatpants",
+      "title": "Men's Y2K Double-Waist Baggy Sweatpants",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967888433442",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721348386",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967888466210",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721381154",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721413922",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721446690",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721479458",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721512226",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721544994",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485644701986",
+      "handle": "structured-seam-y2k-t-shirt",
+      "title": "Structured Seam | Y2k T-Shirt",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967888662818",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721807138",
+              "name": "Grey",
+              "entry": "shopify--color-pattern|grey",
+              "label": "Grey"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721839906",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721872674",
+              "name": "Apricot",
+              "entry": "shopify--color-pattern|apricot",
+              "label": "Apricot"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967888695586",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721905442",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721938210",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369721970978",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369722003746",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369722036514",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485644800290",
+      "handle": "quilted-puffer-jacket-with-removable-hood",
+      "title": "Quilted Puffer Jacket with Removable Hood",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967888859426",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369722429730",
+              "name": "Lime Green",
+              "entry": "shopify--color-pattern|lime green",
+              "label": "Lime Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369722462498",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369722495266",
+              "name": "Light Blue",
+              "entry": "shopify--color-pattern|light blue",
+              "label": "Light Blue"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967888892194",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369722528034",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369722560802",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369722593570",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369722626338",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485645127970",
+      "handle": "drenn-oversized-varsity-racing-graphic-t-shirt",
+      "title": "Drenn Oversized Varsity Racing Graphic T-Shirt",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967889350946",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723281698",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723314466",
+              "name": "White",
+              "entry": "shopify--color-pattern|white",
+              "label": "White"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967889383714",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723347234",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723380002",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723412770",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723445538",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723478306",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485645357346",
+      "handle": "mens-patchwork-hooded-puffer-jacket",
+      "title": "Men's Patchwork Hooded Puffer Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967889678626",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723871522",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723904290",
+              "name": "Beige",
+              "entry": "shopify--color-pattern|beige",
+              "label": "Beige"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723937058",
+              "name": "Orange",
+              "entry": "shopify--color-pattern|orange",
+              "label": "Orange"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967889711394",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369723969826",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369724002594",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369724035362",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369724068130",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369724100898",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369724133666",
+              "name": "4XL",
+              "entry": "shopify--size|4xl",
+              "label": "4XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485645652258",
+      "handle": "retro-streetwear-waffle-knit-t-shirt",
+      "title": "Retro Streetwear Waffle‑Knit T-Shirt",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967890071842",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369724592418",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369724625186",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369724657954",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967890104610",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369724690722",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369724723490",
+              "name": "Apricot",
+              "entry": "shopify--color-pattern|apricot",
+              "label": "Apricot"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485645947170",
+      "handle": "mens-plush-fleece-lined-zip-up-streetwear-hoodie",
+      "title": "Men's Plush Fleece Lined Zip Up Streetwear Hoodie",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967890465058",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725083938",
+              "name": "Camel",
+              "entry": "shopify--color-pattern|camel",
+              "label": "Camel"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967890497826",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725116706",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725149474",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725182242",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725215010",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725247778",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485646176546",
+      "handle": "mens-oversized-fleece-lined-lambswool-bomber-jacket",
+      "title": "Men's Oversized Fleece Lined Lambswool Bomber Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967890792738",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725575458",
+              "name": "Army Green",
+              "entry": "shopify--color-pattern|army green",
+              "label": "Army Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725608226",
+              "name": "Dark Blue",
+              "entry": "shopify--color-pattern|dark blue",
+              "label": "Dark Blue"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725640994",
+              "name": "Khaki",
+              "entry": "shopify--color-pattern|khaki",
+              "label": "Khaki"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967890825506",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725673762",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725706530",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725739298",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725772066",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725804834",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369725837602",
+              "name": "4XL",
+              "entry": "shopify--size|4xl",
+              "label": "4XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485646340386",
+      "handle": "mens-winter-fleece-lined-thick-denim-jeans",
+      "title": "Men's Winter Fleece-Lined Thick Denim Jeans",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967890989346",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726066978",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726099746",
+              "name": "Blue Grey",
+              "entry": "shopify--color-pattern|blue grey",
+              "label": "Blue Grey"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726132514",
+              "name": "Smoky Grey",
+              "entry": "shopify--color-pattern|smoky grey",
+              "label": "Smoky Grey"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967891022114",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726165282",
+              "name": "28",
+              "entry": "shopify--size|28",
+              "label": "28"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726198050",
+              "name": "29",
+              "entry": "shopify--size|29",
+              "label": "29"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726230818",
+              "name": "30",
+              "entry": "shopify--size|30",
+              "label": "30"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726263586",
+              "name": "31",
+              "entry": "shopify--size|31",
+              "label": "31"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726296354",
+              "name": "32",
+              "entry": "shopify--size|32",
+              "label": "32"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726329122",
+              "name": "33",
+              "entry": "shopify--size|33",
+              "label": "33"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726361890",
+              "name": "34",
+              "entry": "shopify--size|34",
+              "label": "34"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726394658",
+              "name": "36",
+              "entry": "shopify--size|36",
+              "label": "36"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485646536994",
+      "handle": "mens-winter-lambskin-corduroy-hooded-puffer-jacket",
+      "title": "Men's Winter Lambskin Corduroy Hooded Puffer Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967891218722",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726656802",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726689570",
+              "name": "Caramel",
+              "entry": "shopify--color-pattern|caramel",
+              "label": "Caramel"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726722338",
+              "name": "Green",
+              "entry": "shopify--color-pattern|green",
+              "label": "Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726755106",
+              "name": "Khaki",
+              "entry": "shopify--color-pattern|khaki",
+              "label": "Khaki"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967891251490",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726787874",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726820642",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726853410",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726886178",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726918946",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369726951714",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485646700834",
+      "handle": "men-s-corduroy-fleece-lined-multi-pocket-winter-puffer-gilet",
+      "title": "Men’s Corduroy Fleece-Lined Multi-Pocket Winter Puffer Gilet",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967891448098",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727246626",
+              "name": "Army Green",
+              "entry": "shopify--color-pattern|army green",
+              "label": "Army Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727279394",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727312162",
+              "name": "Khaki",
+              "entry": "shopify--color-pattern|khaki",
+              "label": "Khaki"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967891480866",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727344930",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727377698",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727410466",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727443234",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727476002",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727508770",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727541538",
+              "name": "4XL",
+              "entry": "shopify--size|4xl",
+              "label": "4XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727574306",
+              "name": "5XL",
+              "entry": "shopify--size|5xl",
+              "label": "5XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727607074",
+              "name": "6XL",
+              "entry": "shopify--size|6xl",
+              "label": "6XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485646897442",
+      "handle": "mens-bomber-jacket-with-detachable-hood-warm-winter-style",
+      "title": "Men's Bomber Jacket with Detachable Hood | Warm Winter Style",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967891677474",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727869218",
+              "name": "Army Green",
+              "entry": "shopify--color-pattern|army green",
+              "label": "Army Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727901986",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727934754",
+              "name": "Sapphire Blue",
+              "entry": "shopify--color-pattern|sapphire blue",
+              "label": "Sapphire Blue"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967891710242",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369727967522",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728000290",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728033058",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728065826",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728098594",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485647028514",
+      "handle": "mens-loose-casual-retro-tie-dye-print-bootcut-jeans",
+      "title": "Mens Loose Casual Retro Bootcut Jeans",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967891841314",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728262434",
+              "name": "Blue",
+              "entry": "shopify--color-pattern|blue",
+              "label": "Blue"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967891874082",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728295202",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728327970",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728360738",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728393506",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728426274",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728459042",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485647225122",
+      "handle": "retro-r-star-raglan-t-shirt",
+      "title": "Retro R‑Star Raglan T‑Shirt",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967892103458",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728655650",
+              "name": "Green",
+              "entry": "shopify--color-pattern|green",
+              "label": "Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728688418",
+              "name": "Brown",
+              "entry": "shopify--color-pattern|brown",
+              "label": "Brown"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728721186",
+              "name": "Blue",
+              "entry": "shopify--color-pattern|blue",
+              "label": "Blue"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967892136226",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728753954",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728786722",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728819490",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369728852258",
+              "name": "XXL",
+              "entry": "shopify--size|xxl",
+              "label": "XXL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485647388962",
+      "handle": "drenn-yeti-fur-reversible-zip-up-hoodie",
+      "title": "Drenn Yeti Fur Reversible Zip Up Hoodie",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967892300066",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729212706",
+              "name": "White",
+              "entry": "shopify--color-pattern|white",
+              "label": "White"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729245474",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967892332834",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729278242",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729311010",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729343778",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729376546",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729409314",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729442082",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485647552802",
+      "handle": "men-s-corduroy-sherpa-winter-jacket",
+      "title": "Men’s Corduroy Sherpa Winter Jacket",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967892496674",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729704226",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729736994",
+              "name": "Green",
+              "entry": "shopify--color-pattern|green",
+              "label": "Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729769762",
+              "name": "Brown",
+              "entry": "shopify--color-pattern|brown",
+              "label": "Brown"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729802530",
+              "name": "Navy Blue",
+              "entry": "shopify--color-pattern|navy blue",
+              "label": "Navy Blue"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967892529442",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729835298",
+              "name": "S",
+              "entry": "shopify--size|s",
+              "label": "S"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729868066",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729900834",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729933602",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729966370",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369729999138",
+              "name": "3XL",
+              "entry": "shopify--size|3xl",
+              "label": "3XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369730031906",
+              "name": "4XL",
+              "entry": "shopify--size|4xl",
+              "label": "4XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369730064674",
+              "name": "5XL",
+              "entry": "shopify--size|5xl",
+              "label": "5XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485647749410",
+      "handle": "men-s-long-sleeve-plaid-flannel-shirt",
+      "title": "Men’s Long Sleeve Plaid Flannel Shirt",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967892758818",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369730457890",
+              "name": "Green",
+              "entry": "shopify--color-pattern|green",
+              "label": "Green"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369730490658",
+              "name": "Red",
+              "entry": "shopify--color-pattern|red",
+              "label": "Red"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369730523426",
+              "name": "Grey",
+              "entry": "shopify--color-pattern|grey",
+              "label": "Grey"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967892791586",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369730556194",
+              "name": "M",
+              "entry": "shopify--size|m",
+              "label": "M"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369730588962",
+              "name": "L",
+              "entry": "shopify--size|l",
+              "label": "L"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369730621730",
+              "name": "XL",
+              "entry": "shopify--size|xl",
+              "label": "XL"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369730654498",
+              "name": "2XL",
+              "entry": "shopify--size|2xl",
+              "label": "2XL"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485648011554",
+      "handle": "black-platform-buckle-combat-boots",
+      "title": "Black Platform Buckle Combat Boots",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967893184802",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731408162",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967893217570",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "shoe-size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731440930",
+              "name": "US 3.5",
+              "entry": "shopify--shoe-size|us 3.5",
+              "label": "US 3.5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731473698",
+              "name": "US 4",
+              "entry": "shopify--shoe-size|us 4",
+              "label": "US 4"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731506466",
+              "name": "US 5",
+              "entry": "shopify--shoe-size|us 5",
+              "label": "US 5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731539234",
+              "name": "US 6",
+              "entry": "shopify--shoe-size|us 6",
+              "label": "US 6"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731572002",
+              "name": "US 7",
+              "entry": "shopify--shoe-size|us 7",
+              "label": "US 7"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731604770",
+              "name": "US 7.5",
+              "entry": "shopify--shoe-size|us 7.5",
+              "label": "US 7.5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731637538",
+              "name": "US 8",
+              "entry": "shopify--shoe-size|us 8",
+              "label": "US 8"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731670306",
+              "name": "US 8.5",
+              "entry": "shopify--shoe-size|us 8.5",
+              "label": "US 8.5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731703074",
+              "name": "US 9",
+              "entry": "shopify--shoe-size|us 9",
+              "label": "US 9"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369731735842",
+              "name": "US 9.5",
+              "entry": "shopify--shoe-size|us 9.5",
+              "label": "US 9.5"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "productId": "gid://shopify/Product/15485648240930",
+      "handle": "mens-versatile-chunky-soled-boots",
+      "title": "Men's Versatile Chunky-Soled Boots",
+      "options": [
+        {
+          "optionId": "gid://shopify/ProductOption/17967893479714",
+          "name": "Color",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "color-pattern"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369732161826",
+              "name": "Black",
+              "entry": "shopify--color-pattern|black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "optionId": "gid://shopify/ProductOption/17967893512482",
+          "name": "Size",
+          "metafield": {
+            "namespace": "shopify",
+            "key": "shoe-size"
+          },
+          "values": [
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369732194594",
+              "name": "US 6",
+              "entry": "shopify--shoe-size|us 6",
+              "label": "US 6"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369732227362",
+              "name": "US 7",
+              "entry": "shopify--shoe-size|us 7",
+              "label": "US 7"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369732260130",
+              "name": "US 7.5",
+              "entry": "shopify--shoe-size|us 7.5",
+              "label": "US 7.5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369732292898",
+              "name": "US 8",
+              "entry": "shopify--shoe-size|us 8",
+              "label": "US 8"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369732325666",
+              "name": "US 8.5",
+              "entry": "shopify--shoe-size|us 8.5",
+              "label": "US 8.5"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369732358434",
+              "name": "US 9",
+              "entry": "shopify--shoe-size|us 9",
+              "label": "US 9"
+            },
+            {
+              "valueId": "gid://shopify/ProductOptionValue/15369732391202",
+              "name": "US 9.5",
+              "entry": "shopify--shoe-size|us 9.5",
+              "label": "US 9.5"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "approvalCode": "9cad10517218"
+}

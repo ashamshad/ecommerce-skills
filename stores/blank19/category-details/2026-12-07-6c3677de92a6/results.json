@@ -1,0 +1,509 @@
+{
+  "entries": {
+    "shopify--sleeve-length-type|long": "gid://shopify/Metaobject/678986907938",
+    "shopify--neckline|hooded": "gid://shopify/Metaobject/678986940706",
+    "shopify--age-group|teens": "gid://shopify/Metaobject/678986973474",
+    "shopify--top-length-type|long": "gid://shopify/Metaobject/678987006242",
+    "shopify--outerwear-clothing-features|lightweight": "gid://shopify/Metaobject/678987039010",
+    "shopify--fabric|wool": "gid://shopify/Metaobject/678987071778",
+    "shopify--outerwear-clothing-features|pockets": "gid://shopify/Metaobject/678987104546",
+    "shopify--footwear-material|polyester": "gid://shopify/Metaobject/678987137314",
+    "shopify--activity|skateboarding": "gid://shopify/Metaobject/678987170082",
+    "shopify--heel-height-type|low": "gid://shopify/Metaobject/678987235618",
+    "shopify--sneaker-style|low-top": "gid://shopify/Metaobject/678987268386",
+    "shopify--shoe-fit|regular": "gid://shopify/Metaobject/678987301154",
+    "shopify--outerwear-clothing-features|insulated": "gid://shopify/Metaobject/678987333922",
+    "shopify--activity|universal": "gid://shopify/Metaobject/678987366690",
+    "shopify--top-length-type|medium": "gid://shopify/Metaobject/678987399458",
+    "shopify--fabric|corduroy": "gid://shopify/Metaobject/678987432226",
+    "shopify--fit|wide": "gid://shopify/Metaobject/678987464994",
+    "shopify--fit|tapered leg": "gid://shopify/Metaobject/678987497762",
+    "shopify--outerwear-clothing-features|hooded": "gid://shopify/Metaobject/678987530530",
+    "shopify--outerwear-clothing-features|windproof": "gid://shopify/Metaobject/678987563298",
+    "shopify--fabric|fur": "gid://shopify/Metaobject/678987596066",
+    "shopify--neckline|mandarin": "gid://shopify/Metaobject/678987628834",
+    "shopify--fabric|faux leather": "gid://shopify/Metaobject/678987661602",
+    "shopify--fabric|lycra": "gid://shopify/Metaobject/678987694370",
+    "shopify--clothing-features|stretchable": "gid://shopify/Metaobject/678987727138",
+    "shopify--fabric|denim": "gid://shopify/Metaobject/678987759906",
+    "shopify--pants-length-type|above the knee": "gid://shopify/Metaobject/678987792674",
+    "shopify--fabric|synthetic": "gid://shopify/Metaobject/678987825442",
+    "shopify--neckline|mock": "gid://shopify/Metaobject/678987858210",
+    "shopify--outerwear-clothing-features|thermal": "gid://shopify/Metaobject/678987890978",
+    "shopify--sneaker-style|high-top": "gid://shopify/Metaobject/678987923746",
+    "shopify--fabric|faux fur": "gid://shopify/Metaobject/678987956514",
+    "shopify--pants-length-type|cropped": "gid://shopify/Metaobject/678987989282",
+    "shopify--care-instructions|machine washable": "gid://shopify/Metaobject/678988022050",
+    "shopify--fabric|viscose": "gid://shopify/Metaobject/678988054818",
+    "shopify--clothing-features|wrinkle resistant": "gid://shopify/Metaobject/678988120354",
+    "shopify--closure-type|buckles": "gid://shopify/Metaobject/678988153122",
+    "shopify--heel-height-type|mid": "gid://shopify/Metaobject/678988185890",
+    "shopify--boot-style|combat": "gid://shopify/Metaobject/678988218658",
+    "shopify--heel-height-type|high": "gid://shopify/Metaobject/678988251426",
+    "shopify--boot-style|boot": "gid://shopify/Metaobject/678988284194"
+  },
+  "products": {
+    "gid://shopify/Product/15475986137378": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:48.817Z"
+    },
+    "gid://shopify/Product/15475986268450": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:49.621Z"
+    },
+    "gid://shopify/Product/15475986432290": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:50.385Z"
+    },
+    "gid://shopify/Product/15475986661666": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:51.168Z"
+    },
+    "gid://shopify/Product/15475986792738": {
+      "status": "done",
+      "differences": [
+        "top-length-type isn't part of this category in Shopify, so it wasn't set."
+      ],
+      "at": "2026-12-07T12:12:25.529Z"
+    },
+    "gid://shopify/Product/15475986891042": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:52.649Z"
+    },
+    "gid://shopify/Product/15475987087650": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:53.467Z"
+    },
+    "gid://shopify/Product/15477228831010": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:54.285Z"
+    },
+    "gid://shopify/Product/15477228896546": {
+      "status": "done",
+      "differences": [
+        "pants-length-type isn't part of this category in Shopify, so it wasn't set.",
+        "sleeve-length-type isn't part of this category in Shopify, so it wasn't set."
+      ],
+      "at": "2026-12-07T12:12:26.869Z"
+    },
+    "gid://shopify/Product/15477228994850": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:55.937Z"
+    },
+    "gid://shopify/Product/15477229060386": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:56.747Z"
+    },
+    "gid://shopify/Product/15477229158690": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:57.532Z"
+    },
+    "gid://shopify/Product/15477229224226": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:58.389Z"
+    },
+    "gid://shopify/Product/15477229256994": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:59.146Z"
+    },
+    "gid://shopify/Product/15477229322530": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:10:59.977Z"
+    },
+    "gid://shopify/Product/15477229388066": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:00.729Z"
+    },
+    "gid://shopify/Product/15477229453602": {
+      "status": "done",
+      "differences": [
+        "pants-length-type isn't part of this category in Shopify, so it wasn't set.",
+        "sleeve-length-type isn't part of this category in Shopify, so it wasn't set."
+      ],
+      "at": "2026-12-07T12:12:28.043Z"
+    },
+    "gid://shopify/Product/15477229519138": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:02.070Z"
+    },
+    "gid://shopify/Product/15477229584674": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:02.893Z"
+    },
+    "gid://shopify/Product/15477229650210": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:03.733Z"
+    },
+    "gid://shopify/Product/15477229715746": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:04.560Z"
+    },
+    "gid://shopify/Product/15477229781282": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:05.411Z"
+    },
+    "gid://shopify/Product/15477229814050": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:06.221Z"
+    },
+    "gid://shopify/Product/15477229879586": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:07.072Z"
+    },
+    "gid://shopify/Product/15477229945122": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:07.952Z"
+    },
+    "gid://shopify/Product/15477230010658": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:08.771Z"
+    },
+    "gid://shopify/Product/15477230043426": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:09.583Z"
+    },
+    "gid://shopify/Product/15477230108962": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:10.359Z"
+    },
+    "gid://shopify/Product/15477230207266": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:11.192Z"
+    },
+    "gid://shopify/Product/15477230338338": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:12.025Z"
+    },
+    "gid://shopify/Product/15477230436642": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:12.916Z"
+    },
+    "gid://shopify/Product/15477230469410": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:13.752Z"
+    },
+    "gid://shopify/Product/15477230567714": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:14.557Z"
+    },
+    "gid://shopify/Product/15477230633250": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:15.382Z"
+    },
+    "gid://shopify/Product/15477230698786": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:16.185Z"
+    },
+    "gid://shopify/Product/15477230731554": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:17.044Z"
+    },
+    "gid://shopify/Product/15477230764322": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:17.935Z"
+    },
+    "gid://shopify/Product/15477230862626": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:18.743Z"
+    },
+    "gid://shopify/Product/15477230895394": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:19.502Z"
+    },
+    "gid://shopify/Product/15477230960930": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:20.273Z"
+    },
+    "gid://shopify/Product/15485640048930": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:21.081Z"
+    },
+    "gid://shopify/Product/15485640311074": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:21.942Z"
+    },
+    "gid://shopify/Product/15485640442146": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:22.842Z"
+    },
+    "gid://shopify/Product/15485640573218": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:23.828Z"
+    },
+    "gid://shopify/Product/15485640638754": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:24.893Z"
+    },
+    "gid://shopify/Product/15485640737058": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:25.695Z"
+    },
+    "gid://shopify/Product/15485640933666": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:26.552Z"
+    },
+    "gid://shopify/Product/15485641097506": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:27.509Z"
+    },
+    "gid://shopify/Product/15485641195810": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:28.346Z"
+    },
+    "gid://shopify/Product/15485641392418": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:29.088Z"
+    },
+    "gid://shopify/Product/15485641589026": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:30.049Z"
+    },
+    "gid://shopify/Product/15485641752866": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:30.847Z"
+    },
+    "gid://shopify/Product/15485641949474": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:32.351Z"
+    },
+    "gid://shopify/Product/15485642047778": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:33.329Z"
+    },
+    "gid://shopify/Product/15485642244386": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:34.146Z"
+    },
+    "gid://shopify/Product/15485642408226": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:35.046Z"
+    },
+    "gid://shopify/Product/15485642506530": {
+      "status": "done",
+      "differences": [
+        "top-length-type isn't part of this category in Shopify, so it wasn't set."
+      ],
+      "at": "2026-12-07T12:12:29.503Z"
+    },
+    "gid://shopify/Product/15485642670370": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:36.529Z"
+    },
+    "gid://shopify/Product/15485642801442": {
+      "status": "done",
+      "differences": [
+        "care-instructions isn't part of this category in Shopify, so it wasn't set."
+      ],
+      "at": "2026-12-07T12:12:30.734Z"
+    },
+    "gid://shopify/Product/15485642998050": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:38.339Z"
+    },
+    "gid://shopify/Product/15485643161890": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:39.303Z"
+    },
+    "gid://shopify/Product/15485643292962": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:40.132Z"
+    },
+    "gid://shopify/Product/15485643456802": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:40.904Z"
+    },
+    "gid://shopify/Product/15485643522338": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:41.795Z"
+    },
+    "gid://shopify/Product/15485643620642": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:42.618Z"
+    },
+    "gid://shopify/Product/15485643718946": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:43.552Z"
+    },
+    "gid://shopify/Product/15485643817250": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:44.366Z"
+    },
+    "gid://shopify/Product/15485643850018": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:45.118Z"
+    },
+    "gid://shopify/Product/15485644013858": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:45.921Z"
+    },
+    "gid://shopify/Product/15485644177698": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:46.757Z"
+    },
+    "gid://shopify/Product/15485644308770": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:47.691Z"
+    },
+    "gid://shopify/Product/15485644538146": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:48.544Z"
+    },
+    "gid://shopify/Product/15485644701986": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:49.463Z"
+    },
+    "gid://shopify/Product/15485644800290": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:50.362Z"
+    },
+    "gid://shopify/Product/15485645127970": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:51.266Z"
+    },
+    "gid://shopify/Product/15485645357346": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:52.094Z"
+    },
+    "gid://shopify/Product/15485645652258": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:53.020Z"
+    },
+    "gid://shopify/Product/15485645947170": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:53.843Z"
+    },
+    "gid://shopify/Product/15485646176546": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:54.863Z"
+    },
+    "gid://shopify/Product/15485646340386": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:55.683Z"
+    },
+    "gid://shopify/Product/15485646536994": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:56.530Z"
+    },
+    "gid://shopify/Product/15485646700834": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:57.468Z"
+    },
+    "gid://shopify/Product/15485646897442": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:58.288Z"
+    },
+    "gid://shopify/Product/15485647028514": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:59.097Z"
+    },
+    "gid://shopify/Product/15485647225122": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:11:59.960Z"
+    },
+    "gid://shopify/Product/15485647388962": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:12:00.763Z"
+    },
+    "gid://shopify/Product/15485647552802": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:12:01.671Z"
+    },
+    "gid://shopify/Product/15485647749410": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:12:02.571Z"
+    },
+    "gid://shopify/Product/15485648011554": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:12:03.497Z"
+    },
+    "gid://shopify/Product/15485648240930": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-07T12:12:04.442Z"
+    }
+  }
+}

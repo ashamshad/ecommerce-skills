@@ -1,0 +1,4940 @@
+{
+  "format": 1,
+  "createdAt": "2026-12-07T11:50:00.025Z",
+  "from": "thedrenn",
+  "store": "blank19",
+  "domain": "blank19-t3p1nd4r.myshopify.com",
+  "reuse": {
+    "shopify--fabric|polyester": "gid://shopify/Metaobject/677052186914",
+    "shopify--age-group|adults": "gid://shopify/Metaobject/677057888546",
+    "shopify--target-gender|male": "gid://shopify/Metaobject/677052088610",
+    "shopify--fabric|fleece": "gid://shopify/Metaobject/677052252450",
+    "shopify--target-gender|female": "gid://shopify/Metaobject/677052121378",
+    "shopify--target-gender|unisex": "gid://shopify/Metaobject/677052154146",
+    "shopify--fabric|cotton": "gid://shopify/Metaobject/677052219682",
+    "shopify--pants-length-type|long": "gid://shopify/Metaobject/677776032034",
+    "shopify--closure-type|lace-up": "gid://shopify/Metaobject/677765447970",
+    "shopify--occasion-style|casual": "gid://shopify/Metaobject/677765513506",
+    "shopify--toe-style|round": "gid://shopify/Metaobject/677765579042",
+    "shopify--sleeve-length-type|short": "gid://shopify/Metaobject/678017466658",
+    "shopify--neckline|v-neck": "gid://shopify/Metaobject/678017401122",
+    "shopify--clothing-features|insulated": "gid://shopify/Metaobject/677775966498",
+    "shopify--neckline|crew": "gid://shopify/Metaobject/678017433890",
+    "shopify--fit|straight leg": "gid://shopify/Metaobject/677775999266",
+    "shopify--waist-rise|mid": "gid://shopify/Metaobject/677776064802",
+    "shopify--footwear-material|leather": "gid://shopify/Metaobject/677765480738"
+  },
+  "create": [
+    {
+      "key": "shopify--sleeve-length-type|long",
+      "type": "shopify--sleeve-length-type",
+      "label": "Long",
+      "handle": "long",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Long"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/17094"
+        }
+      ]
+    },
+    {
+      "key": "shopify--neckline|hooded",
+      "type": "shopify--neckline",
+      "label": "Hooded",
+      "handle": "hooded",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Hooded"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/6709"
+        }
+      ]
+    },
+    {
+      "key": "shopify--age-group|teens",
+      "type": "shopify--age-group",
+      "label": "Teens",
+      "handle": "teens",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Teens"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/2404"
+        }
+      ]
+    },
+    {
+      "key": "shopify--top-length-type|long",
+      "type": "shopify--top-length-type",
+      "label": "Long",
+      "handle": "long",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Long"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/17110"
+        }
+      ]
+    },
+    {
+      "key": "shopify--outerwear-clothing-features|lightweight",
+      "type": "shopify--outerwear-clothing-features",
+      "label": "Lightweight",
+      "handle": "lightweight",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Lightweight"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/22779"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fabric|wool",
+      "type": "shopify--fabric",
+      "label": "Wool",
+      "handle": "wool",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Wool"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/16999"
+        }
+      ]
+    },
+    {
+      "key": "shopify--outerwear-clothing-features|pockets",
+      "type": "shopify--outerwear-clothing-features",
+      "label": "Pockets",
+      "handle": "pockets",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Pockets"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/22780"
+        }
+      ]
+    },
+    {
+      "key": "shopify--footwear-material|polyester",
+      "type": "shopify--footwear-material",
+      "label": "Polyester",
+      "handle": "polyester",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Polyester"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/17012"
+        }
+      ]
+    },
+    {
+      "key": "shopify--activity|skateboarding",
+      "type": "shopify--activity",
+      "label": "Skateboarding",
+      "handle": "skateboarding",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Skateboarding"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/24714"
+        }
+      ]
+    },
+    {
+      "key": "shopify--heel-height-type|low",
+      "type": "shopify--heel-height-type",
+      "label": "Low",
+      "handle": "low",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Low"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/17309"
+        }
+      ]
+    },
+    {
+      "key": "shopify--sneaker-style|low-top",
+      "type": "shopify--sneaker-style",
+      "label": "Low-top",
+      "handle": "low-top",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Low-top"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/25021"
+        }
+      ]
+    },
+    {
+      "key": "shopify--shoe-fit|regular",
+      "type": "shopify--shoe-fit",
+      "label": "Regular",
+      "handle": "regular",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Regular"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/3104"
+        }
+      ]
+    },
+    {
+      "key": "shopify--outerwear-clothing-features|insulated",
+      "type": "shopify--outerwear-clothing-features",
+      "label": "Insulated",
+      "handle": "insulated",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Insulated"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/22778"
+        }
+      ]
+    },
+    {
+      "key": "shopify--activity|universal",
+      "type": "shopify--activity",
+      "label": "Universal",
+      "handle": "universal",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Universal"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/21253"
+        }
+      ]
+    },
+    {
+      "key": "shopify--top-length-type|medium",
+      "type": "shopify--top-length-type",
+      "label": "Medium",
+      "handle": "medium",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Medium"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/17111"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fabric|corduroy",
+      "type": "shopify--fabric",
+      "label": "Corduroy",
+      "handle": "corduroy",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Corduroy"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/606"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fit|wide",
+      "type": "shopify--fit",
+      "label": "Wide",
+      "handle": "wide",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Wide"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/3102"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fit|tapered leg",
+      "type": "shopify--fit",
+      "label": "Tapered leg",
+      "handle": "tapered-leg",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Tapered leg"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/418"
+        }
+      ]
+    },
+    {
+      "key": "shopify--outerwear-clothing-features|hooded",
+      "type": "shopify--outerwear-clothing-features",
+      "label": "Hooded",
+      "handle": "hooded",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Hooded"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/22776"
+        }
+      ]
+    },
+    {
+      "key": "shopify--outerwear-clothing-features|windproof",
+      "type": "shopify--outerwear-clothing-features",
+      "label": "Windproof",
+      "handle": "windproof",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Windproof"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/22785"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fabric|fur",
+      "type": "shopify--fabric",
+      "label": "Fur",
+      "handle": "fur",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Fur"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/63"
+        }
+      ]
+    },
+    {
+      "key": "shopify--neckline|mandarin",
+      "type": "shopify--neckline",
+      "label": "Mandarin",
+      "handle": "mandarin",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Mandarin"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/6710"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fabric|faux leather",
+      "type": "shopify--fabric",
+      "label": "Faux leather",
+      "handle": "faux-leather",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Faux leather"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/16985"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fabric|lycra",
+      "type": "shopify--fabric",
+      "label": "Lycra",
+      "handle": "lycra",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Lycra"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/1007"
+        }
+      ]
+    },
+    {
+      "key": "shopify--clothing-features|stretchable",
+      "type": "shopify--clothing-features",
+      "label": "Stretchable",
+      "handle": "stretchable",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Stretchable"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/22809"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fabric|denim",
+      "type": "shopify--fabric",
+      "label": "Denim",
+      "handle": "denim",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Denim"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/54"
+        }
+      ]
+    },
+    {
+      "key": "shopify--pants-length-type|above the knee",
+      "type": "shopify--pants-length-type",
+      "label": "Above the knee",
+      "handle": "above-the-knee",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Above the knee"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/230"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fabric|synthetic",
+      "type": "shopify--fabric",
+      "label": "Synthetic",
+      "handle": "synthetic",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Synthetic"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/62"
+        }
+      ]
+    },
+    {
+      "key": "shopify--neckline|mock",
+      "type": "shopify--neckline",
+      "label": "Mock",
+      "handle": "mock",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Mock"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/6712"
+        }
+      ]
+    },
+    {
+      "key": "shopify--outerwear-clothing-features|thermal",
+      "type": "shopify--outerwear-clothing-features",
+      "label": "Thermal",
+      "handle": "thermal",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Thermal"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/22782"
+        }
+      ]
+    },
+    {
+      "key": "shopify--sneaker-style|high-top",
+      "type": "shopify--sneaker-style",
+      "label": "High-top",
+      "handle": "high-top",
+      "fields": [
+        {
+          "key": "label",
+          "value": "High-top"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/25020"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fabric|faux fur",
+      "type": "shopify--fabric",
+      "label": "Faux fur",
+      "handle": "faux-fur",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Faux fur"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/594"
+        }
+      ]
+    },
+    {
+      "key": "shopify--pants-length-type|cropped",
+      "type": "shopify--pants-length-type",
+      "label": "Cropped",
+      "handle": "cropped",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Cropped"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/232"
+        }
+      ]
+    },
+    {
+      "key": "shopify--care-instructions|machine washable",
+      "type": "shopify--care-instructions",
+      "label": "Machine washable",
+      "handle": "machine-washable",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Machine washable"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/10542"
+        }
+      ]
+    },
+    {
+      "key": "shopify--fabric|viscose",
+      "type": "shopify--fabric",
+      "label": "Viscose",
+      "handle": "viscose",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Viscose"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/55"
+        }
+      ]
+    },
+    {
+      "key": "shopify--clothing-features|wrinkle resistant",
+      "type": "shopify--clothing-features",
+      "label": "Wrinkle resistant",
+      "handle": "wrinkle-resistant",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Wrinkle resistant"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/22814"
+        }
+      ]
+    },
+    {
+      "key": "shopify--closure-type|buckles",
+      "type": "shopify--closure-type",
+      "label": "Buckles",
+      "handle": "buckles",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Buckles"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/6797"
+        }
+      ]
+    },
+    {
+      "key": "shopify--heel-height-type|mid",
+      "type": "shopify--heel-height-type",
+      "label": "Mid",
+      "handle": "mid",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Mid"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/17310"
+        }
+      ]
+    },
+    {
+      "key": "shopify--boot-style|combat",
+      "type": "shopify--boot-style",
+      "label": "Combat",
+      "handle": "combat",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Combat"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/24949"
+        }
+      ]
+    },
+    {
+      "key": "shopify--heel-height-type|high",
+      "type": "shopify--heel-height-type",
+      "label": "High",
+      "handle": "high",
+      "fields": [
+        {
+          "key": "label",
+          "value": "High"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/17311"
+        }
+      ]
+    },
+    {
+      "key": "shopify--boot-style|boot",
+      "type": "shopify--boot-style",
+      "label": "Boot",
+      "handle": "boot",
+      "fields": [
+        {
+          "key": "label",
+          "value": "Boot"
+        },
+        {
+          "key": "taxonomy_reference",
+          "value": "gid://shopify/TaxonomyValue/24945"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "productId": "gid://shopify/Product/15475986137378",
+      "title": "Men's Oversized Deconstructed Streetwear Hoodie",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Polyester"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|hooded"
+          ],
+          "labels": [
+            "Hooded"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15475986268450",
+      "title": "Men's Lace-Up City Shoes",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15475986432290",
+      "title": "Men's Fleece Lined Cargo Trousers | Warm Winter Combat Joggers",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15475986661666",
+      "title": "Monkey Washed Fleece Boxy Zip-Up Hoodie",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults",
+            "shopify--age-group|teens"
+          ],
+          "labels": [
+            "Adults",
+            "Teens"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|fleece"
+          ],
+          "labels": [
+            "Fleece"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15475986792738",
+      "title": "Lightweight Blossom Pink Jacket",
+      "details": [
+        {
+          "key": "top-length-type",
+          "entries": [
+            "shopify--top-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|female"
+          ],
+          "labels": [
+            "Female"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|lightweight"
+          ],
+          "labels": [
+            "Lightweight"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15475986891042",
+      "title": "Men's Oversized Hoodie and Joggers Tracksuit Set",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15475987087650",
+      "title": "Skeleton Graphic Waffle Knit Sweatshirt",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477228831010",
+      "title": "Men's Long Double Breasted Wool Blend Business Casual Winter Overcoat",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|wool",
+            "shopify--fabric|cotton",
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Wool",
+            "Cotton",
+            "Polyester"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|pockets",
+            "shopify--outerwear-clothing-features|lightweight"
+          ],
+          "labels": [
+            "Pockets",
+            "Lightweight"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477228896546",
+      "title": "Unisex Oversized Grey Tracksuit Set – Episodes Baggy Hoodie and Joggers",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male",
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Male",
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15477228994850",
+      "title": "Drenn Retro Graffiti | Y2K Punk Skate Sneakers",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male",
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Male",
+            "Unisex"
+          ]
+        },
+        {
+          "key": "footwear-material",
+          "entries": [
+            "shopify--footwear-material|polyester"
+          ],
+          "labels": [
+            "Polyester"
+          ]
+        },
+        {
+          "key": "activity",
+          "entries": [
+            "shopify--activity|skateboarding"
+          ],
+          "labels": [
+            "Skateboarding"
+          ]
+        },
+        {
+          "key": "closure-type",
+          "entries": [
+            "shopify--closure-type|lace-up"
+          ],
+          "labels": [
+            "Lace-up"
+          ]
+        },
+        {
+          "key": "heel-height-type",
+          "entries": [
+            "shopify--heel-height-type|low"
+          ],
+          "labels": [
+            "Low"
+          ]
+        },
+        {
+          "key": "occasion-style",
+          "entries": [
+            "shopify--occasion-style|casual"
+          ],
+          "labels": [
+            "Casual"
+          ]
+        },
+        {
+          "key": "sneaker-style",
+          "entries": [
+            "shopify--sneaker-style|low-top"
+          ],
+          "labels": [
+            "Low-top"
+          ]
+        },
+        {
+          "key": "toe-style",
+          "entries": [
+            "shopify--toe-style|round"
+          ],
+          "labels": [
+            "Round"
+          ]
+        },
+        {
+          "key": "shoe-fit",
+          "entries": [
+            "shopify--shoe-fit|regular"
+          ],
+          "labels": [
+            "Regular"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229060386",
+      "title": "Men's Long-Sleeved Cotton Overshirt",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229158690",
+      "title": "Unisex Ninja Turtleneck Hoodie | Oversized Y2K Harajuku Streetwear Hoodie",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229224226",
+      "title": "Men’s Y2K Skeleton Oversized Graphic Cotton T-Shirt",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|short"
+          ],
+          "labels": [
+            "Short"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229256994",
+      "title": "Drenn Thermo Fleece Hoodie",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229322530",
+      "title": "Men's Y2K Fur Collar Hooded Puffer Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229388066",
+      "title": "Drenn Abstract Embrace | Artistic Graphic Knit Sweater",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229453602",
+      "title": "Men & Women Oversized Tracksuit Set – Disc Baggy Hoodie and Joggers",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male",
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Male",
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229519138",
+      "title": "Men’s Long Double-Breasted Wool Blend Overcoat|Business/Casual Winter Coat",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|wool",
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Wool",
+            "Polyester"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|v-neck"
+          ],
+          "labels": [
+            "V-neck"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|insulated",
+            "shopify--outerwear-clothing-features|pockets"
+          ],
+          "labels": [
+            "Insulated",
+            "Pockets"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229584674",
+      "title": "Men’s Long Wool Blend Overcoat | Double Collar Business Casual Winter Coat",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester",
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Polyester",
+            "Cotton"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|pockets",
+            "shopify--outerwear-clothing-features|insulated"
+          ],
+          "labels": [
+            "Pockets",
+            "Insulated"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229650210",
+      "title": "Y2K Cyber Hoodie",
+      "details": [
+        {
+          "key": "activity",
+          "entries": [
+            "shopify--activity|universal"
+          ],
+          "labels": [
+            "Universal"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "top-length-type",
+          "entries": [
+            "shopify--top-length-type|medium"
+          ],
+          "labels": [
+            "Medium"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229715746",
+      "title": "Men's Oversized Skull Graphic Hoodie | Gothic Streetwear",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|hooded"
+          ],
+          "labels": [
+            "Hooded"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229781282",
+      "title": "Men's Skull Graphic Grunge Hoodie",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229814050",
+      "title": "Men's Color Block Streetwear Varsity Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229879586",
+      "title": "Black Washed Graphic Oversized Hoodie",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477229945122",
+      "title": "Color block corduroy jogger pants",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|corduroy"
+          ],
+          "labels": [
+            "Corduroy"
+          ]
+        },
+        {
+          "key": "fit",
+          "entries": [
+            "shopify--fit|wide",
+            "shopify--fit|tapered leg"
+          ],
+          "labels": [
+            "Wide",
+            "Tapered leg"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230010658",
+      "title": "Unisex Brooklyn 10 Vintage Oversized Graphic T-Shirt",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230043426",
+      "title": "Men’s Winter Quilted Puffer Gilet",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230108962",
+      "title": "Men's Fleece-Lined Winter Hooded Coat",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230207266",
+      "title": "Men's Reversible Sherpa Fleece-Lined Hooded Winter Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester",
+            "shopify--fabric|fleece"
+          ],
+          "labels": [
+            "Polyester",
+            "Fleece"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|hooded"
+          ],
+          "labels": [
+            "Hooded"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|hooded",
+            "shopify--outerwear-clothing-features|pockets",
+            "shopify--outerwear-clothing-features|insulated",
+            "shopify--outerwear-clothing-features|windproof"
+          ],
+          "labels": [
+            "Hooded",
+            "Pockets",
+            "Insulated",
+            "Windproof"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230338338",
+      "title": "Oversized Vintage Wash Zip-Up Hoodie",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230436642",
+      "title": "Men's Embroidered Varsity/Baseball Bomber Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230469410",
+      "title": "Unisex Winter Corduroy Varsity Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|corduroy",
+            "shopify--fabric|fur"
+          ],
+          "labels": [
+            "Corduroy",
+            "Fur"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|mandarin",
+            "shopify--neckline|v-neck"
+          ],
+          "labels": [
+            "Mandarin",
+            "V-neck"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|insulated"
+          ],
+          "labels": [
+            "Insulated"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230567714",
+      "title": "Men’s Half-Zip Color Block Polo Sweater | Ribbed Knit Pullover",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230633250",
+      "title": "Urban Stitch Detail Hooded Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230698786",
+      "title": "Loose Fit Streetwear Sweater",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230731554",
+      "title": "Men's Sherpa-Lined Zip-Up Hoodie | Warm Winter Hoodie",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230764322",
+      "title": "Men's Fleece Tracksuit Set Winter Jacket and Jogger Pants",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester",
+            "shopify--fabric|wool",
+            "shopify--fabric|fleece"
+          ],
+          "labels": [
+            "Polyester",
+            "Wool",
+            "Fleece"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230862626",
+      "title": "Men’s Waterproof Insulated Jacket | Quilted Lining, Winter Outdoor Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230895394",
+      "title": "Men's Fleece Lined Winter Trousers | Warm Casual Joggers",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15477230960930",
+      "title": "Edgy Graphic T-Shirt with Bold Fearless Energy Design",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "ACTIVE"
+    },
+    {
+      "productId": "gid://shopify/Product/15485640048930",
+      "title": "Wide-Leg Cotton Joggers with Side Stripe Panels",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fit",
+          "entries": [
+            "shopify--fit|wide"
+          ],
+          "labels": [
+            "Wide"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485640311074",
+      "title": "Acid Wash Oversized Pullover Hoodie",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485640442146",
+      "title": "Men's Oversized Faux Leather Two Piece Streetwear Jacket",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|faux leather",
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Faux leather",
+            "Polyester"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|pockets",
+            "shopify--outerwear-clothing-features|lightweight",
+            "shopify--outerwear-clothing-features|hooded"
+          ],
+          "labels": [
+            "Pockets",
+            "Lightweight",
+            "Hooded"
+          ]
+        },
+        {
+          "key": "top-length-type",
+          "entries": [
+            "shopify--top-length-type|medium"
+          ],
+          "labels": [
+            "Medium"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485640573218",
+      "title": "Unisex Y2K Oversized Color Block Streetwear Hoodie",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester",
+            "shopify--fabric|lycra"
+          ],
+          "labels": [
+            "Polyester",
+            "Lycra"
+          ]
+        },
+        {
+          "key": "clothing-features",
+          "entries": [
+            "shopify--clothing-features|stretchable"
+          ],
+          "labels": [
+            "Stretchable"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|hooded"
+          ],
+          "labels": [
+            "Hooded"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485640638754",
+      "title": "Men's Rose Graphic Acid-Wash T-Shirt",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|short"
+          ],
+          "labels": [
+            "Short"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485640737058",
+      "title": "Men’s Double Hood Hoodie | 3D Geometric Oversized Streetwear Hoodie",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485640933666",
+      "title": "Men's Ripped Distressed Denim Jacket and Pants Set",
+      "details": [
+        {
+          "key": "top-length-type",
+          "entries": [
+            "shopify--top-length-type|medium"
+          ],
+          "labels": [
+            "Medium"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|short"
+          ],
+          "labels": [
+            "Short"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|denim"
+          ],
+          "labels": [
+            "Denim"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|above the knee"
+          ],
+          "labels": [
+            "Above the knee"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485641097506",
+      "title": "Unisex Oversized Graphic Hooded Winter Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester",
+            "shopify--fabric|synthetic"
+          ],
+          "labels": [
+            "Polyester",
+            "Synthetic"
+          ]
+        },
+        {
+          "key": "clothing-features",
+          "entries": [
+            "shopify--clothing-features|insulated"
+          ],
+          "labels": [
+            "Insulated"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|hooded",
+            "shopify--outerwear-clothing-features|insulated",
+            "shopify--outerwear-clothing-features|pockets"
+          ],
+          "labels": [
+            "Hooded",
+            "Insulated",
+            "Pockets"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485641195810",
+      "title": "Unisex Hooded Winter Puffer Jacket | Windproof Insulated Oversized Parka",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Polyester"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|mock",
+            "shopify--neckline|hooded"
+          ],
+          "labels": [
+            "Mock",
+            "Hooded"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|pockets",
+            "shopify--outerwear-clothing-features|insulated",
+            "shopify--outerwear-clothing-features|windproof",
+            "shopify--outerwear-clothing-features|hooded",
+            "shopify--outerwear-clothing-features|thermal",
+            "shopify--outerwear-clothing-features|lightweight"
+          ],
+          "labels": [
+            "Pockets",
+            "Insulated",
+            "Windproof",
+            "Hooded",
+            "Thermal",
+            "Lightweight"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485641392418",
+      "title": "Unisex Anti-Theft Crossbody Bag",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485641589026",
+      "title": "Women's Washed Wide-Leg Denim Jeans",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|female"
+          ],
+          "labels": [
+            "Female"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|denim"
+          ],
+          "labels": [
+            "Denim"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485641752866",
+      "title": "Men’s Premium Mesh Jersey T-Shirt",
+      "details": [
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|short"
+          ],
+          "labels": [
+            "Short"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485641949474",
+      "title": "Unisex Retro Chunky High-Top Platform Sneakers",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sneaker-style",
+          "entries": [
+            "shopify--sneaker-style|high-top"
+          ],
+          "labels": [
+            "High-top"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "toe-style",
+          "entries": [
+            "shopify--toe-style|round"
+          ],
+          "labels": [
+            "Round"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485642047778",
+      "title": "Drenn Ink Splash Letter Print T-Shirt",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|short"
+          ],
+          "labels": [
+            "Short"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485642244386",
+      "title": "Drenn Unisex Oversized Abstract Eye Jacquard Knit Sweater",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton",
+            "shopify--fabric|lycra"
+          ],
+          "labels": [
+            "Cotton",
+            "Lycra"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|crew"
+          ],
+          "labels": [
+            "Crew"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485642408226",
+      "title": "Men's Hooded Faux Leather Fleece Lined Winter Gilet",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|faux leather",
+            "shopify--fabric|fleece"
+          ],
+          "labels": [
+            "Faux leather",
+            "Fleece"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|hooded",
+            "shopify--outerwear-clothing-features|pockets",
+            "shopify--outerwear-clothing-features|insulated",
+            "shopify--outerwear-clothing-features|windproof"
+          ],
+          "labels": [
+            "Hooded",
+            "Pockets",
+            "Insulated",
+            "Windproof"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|hooded"
+          ],
+          "labels": [
+            "Hooded"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485642506530",
+      "title": "Drenn Dark Contrast | Hooded Winter Jacket",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|faux leather",
+            "shopify--fabric|polyester",
+            "shopify--fabric|faux fur"
+          ],
+          "labels": [
+            "Faux leather",
+            "Polyester",
+            "Faux fur"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|hooded"
+          ],
+          "labels": [
+            "Hooded"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "top-length-type",
+          "entries": [
+            "shopify--top-length-type|medium"
+          ],
+          "labels": [
+            "Medium"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485642670370",
+      "title": "Gradient Sandwash Detachable Tie Baggy Jeans",
+      "details": [
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|denim"
+          ],
+          "labels": [
+            "Denim"
+          ]
+        },
+        {
+          "key": "fit",
+          "entries": [
+            "shopify--fit|wide"
+          ],
+          "labels": [
+            "Wide"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|cropped"
+          ],
+          "labels": [
+            "Cropped"
+          ]
+        },
+        {
+          "key": "care-instructions",
+          "entries": [
+            "shopify--care-instructions|machine washable"
+          ],
+          "labels": [
+            "Machine washable"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485642801442",
+      "title": "Striped Panel Wide Leg Sweatpants",
+      "details": [
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fit",
+          "entries": [
+            "shopify--fit|wide"
+          ],
+          "labels": [
+            "Wide"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "care-instructions",
+          "entries": [
+            "shopify--care-instructions|machine washable"
+          ],
+          "labels": [
+            "Machine washable"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485642998050",
+      "title": "Men's Corduroy Straight Wide-leg Casual Pants",
+      "details": [
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|corduroy"
+          ],
+          "labels": [
+            "Corduroy"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "fit",
+          "entries": [
+            "shopify--fit|wide"
+          ],
+          "labels": [
+            "Wide"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485643161890",
+      "title": "Washed Fleece Boxy Hoodie Relaxed Streetwear",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485643292962",
+      "title": "Urban Style Varsity Jacket with Patches",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|crew"
+          ],
+          "labels": [
+            "Crew"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485643456802",
+      "title": "Drenn Streetwear Outerwear | Gothic Fleece Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485643522338",
+      "title": "Saint | Layered Streetwear Hoodie",
+      "details": [
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "top-length-type",
+          "entries": [
+            "shopify--top-length-type|medium"
+          ],
+          "labels": [
+            "Medium"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485643620642",
+      "title": "Men's Graffiti Print Washed Zip-Up Hoodie",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485643718946",
+      "title": "Men's Oversized Workwear Tracksuit Set",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Polyester"
+          ]
+        },
+        {
+          "key": "fit",
+          "entries": [
+            "shopify--fit|wide"
+          ],
+          "labels": [
+            "Wide"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|crew"
+          ],
+          "labels": [
+            "Crew"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "top-length-type",
+          "entries": [
+            "shopify--top-length-type|medium"
+          ],
+          "labels": [
+            "Medium"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485643817250",
+      "title": "Men's High Top Graphic Trainers | Dragon Print Streetwear Sneakers",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "sneaker-style",
+          "entries": [
+            "shopify--sneaker-style|high-top"
+          ],
+          "labels": [
+            "High-top"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485643850018",
+      "title": "Men's Oversized Techwear Bomber Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485644013858",
+      "title": "Men’s Reversible Faux Fur Hooded Oversized Bomber Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Polyester"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|hooded",
+            "shopify--outerwear-clothing-features|pockets",
+            "shopify--outerwear-clothing-features|insulated"
+          ],
+          "labels": [
+            "Hooded",
+            "Pockets",
+            "Insulated"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485644177698",
+      "title": "Drenn Color Block Hooded Oversized Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485644308770",
+      "title": "Drenn Y2K Men's Oversized Fleece Hoodie",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485644538146",
+      "title": "Men's Y2K Double-Waist Baggy Sweatpants",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|viscose",
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Viscose",
+            "Polyester"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485644701986",
+      "title": "Structured Seam | Y2k T-Shirt",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "top-length-type",
+          "entries": [
+            "shopify--top-length-type|medium"
+          ],
+          "labels": [
+            "Medium"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|short"
+          ],
+          "labels": [
+            "Short"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|crew"
+          ],
+          "labels": [
+            "Crew"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Polyester"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485644800290",
+      "title": "Quilted Puffer Jacket with Removable Hood",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Polyester"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485645127970",
+      "title": "Drenn Oversized Varsity Racing Graphic T-Shirt",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|crew"
+          ],
+          "labels": [
+            "Crew"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|short"
+          ],
+          "labels": [
+            "Short"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485645357346",
+      "title": "Men's Patchwork Hooded Puffer Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Polyester"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|hooded",
+            "shopify--outerwear-clothing-features|insulated",
+            "shopify--outerwear-clothing-features|pockets"
+          ],
+          "labels": [
+            "Hooded",
+            "Insulated",
+            "Pockets"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485645652258",
+      "title": "Retro Streetwear Waffle‑Knit T-Shirt",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "top-length-type",
+          "entries": [
+            "shopify--top-length-type|medium"
+          ],
+          "labels": [
+            "Medium"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|short"
+          ],
+          "labels": [
+            "Short"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485645947170",
+      "title": "Men's Plush Fleece Lined Zip Up Streetwear Hoodie",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester",
+            "shopify--fabric|fleece"
+          ],
+          "labels": [
+            "Polyester",
+            "Fleece"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485646176546",
+      "title": "Men's Oversized Fleece Lined Lambswool Bomber Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton",
+            "shopify--fabric|polyester"
+          ],
+          "labels": [
+            "Cotton",
+            "Polyester"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|insulated",
+            "shopify--outerwear-clothing-features|pockets",
+            "shopify--outerwear-clothing-features|windproof"
+          ],
+          "labels": [
+            "Insulated",
+            "Pockets",
+            "Windproof"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485646340386",
+      "title": "Men's Winter Fleece-Lined Thick Denim Jeans",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|denim",
+            "shopify--fabric|cotton",
+            "shopify--fabric|fleece"
+          ],
+          "labels": [
+            "Denim",
+            "Cotton",
+            "Fleece"
+          ]
+        },
+        {
+          "key": "clothing-features",
+          "entries": [
+            "shopify--clothing-features|insulated",
+            "shopify--clothing-features|stretchable",
+            "shopify--clothing-features|wrinkle resistant"
+          ],
+          "labels": [
+            "Insulated",
+            "Stretchable",
+            "Wrinkle resistant"
+          ]
+        },
+        {
+          "key": "fit",
+          "entries": [
+            "shopify--fit|straight leg"
+          ],
+          "labels": [
+            "Straight leg"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "waist-rise",
+          "entries": [
+            "shopify--waist-rise|mid"
+          ],
+          "labels": [
+            "Mid"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485646536994",
+      "title": "Men's Winter Lambskin Corduroy Hooded Puffer Jacket",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|polyester",
+            "shopify--fabric|fleece"
+          ],
+          "labels": [
+            "Polyester",
+            "Fleece"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|hooded",
+            "shopify--outerwear-clothing-features|insulated",
+            "shopify--outerwear-clothing-features|pockets",
+            "shopify--outerwear-clothing-features|windproof"
+          ],
+          "labels": [
+            "Hooded",
+            "Insulated",
+            "Pockets",
+            "Windproof"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485646700834",
+      "title": "Men’s Corduroy Fleece-Lined Multi-Pocket Winter Puffer Gilet",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|corduroy",
+            "shopify--fabric|polyester",
+            "shopify--fabric|fleece"
+          ],
+          "labels": [
+            "Corduroy",
+            "Polyester",
+            "Fleece"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|mock"
+          ],
+          "labels": [
+            "Mock"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|insulated",
+            "shopify--outerwear-clothing-features|pockets"
+          ],
+          "labels": [
+            "Insulated",
+            "Pockets"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485646897442",
+      "title": "Men's Bomber Jacket with Detachable Hood | Warm Winter Style",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "neckline",
+          "entries": [
+            "shopify--neckline|mock"
+          ],
+          "labels": [
+            "Mock"
+          ]
+        },
+        {
+          "key": "outerwear-clothing-features",
+          "entries": [
+            "shopify--outerwear-clothing-features|hooded",
+            "shopify--outerwear-clothing-features|pockets",
+            "shopify--outerwear-clothing-features|insulated"
+          ],
+          "labels": [
+            "Hooded",
+            "Pockets",
+            "Insulated"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485647028514",
+      "title": "Mens Loose Casual Retro Bootcut Jeans",
+      "details": [
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|denim",
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Denim",
+            "Cotton"
+          ]
+        },
+        {
+          "key": "pants-length-type",
+          "entries": [
+            "shopify--pants-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "fit",
+          "entries": [
+            "shopify--fit|wide"
+          ],
+          "labels": [
+            "Wide"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485647225122",
+      "title": "Retro R‑Star Raglan T‑Shirt",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "top-length-type",
+          "entries": [
+            "shopify--top-length-type|medium"
+          ],
+          "labels": [
+            "Medium"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|short"
+          ],
+          "labels": [
+            "Short"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|cotton"
+          ],
+          "labels": [
+            "Cotton"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485647388962",
+      "title": "Drenn Yeti Fur Reversible Zip Up Hoodie",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485647552802",
+      "title": "Men’s Corduroy Sherpa Winter Jacket",
+      "details": [
+        {
+          "key": "fabric",
+          "entries": [
+            "shopify--fabric|corduroy"
+          ],
+          "labels": [
+            "Corduroy"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485647749410",
+      "title": "Men’s Long Sleeve Plaid Flannel Shirt",
+      "details": [
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "sleeve-length-type",
+          "entries": [
+            "shopify--sleeve-length-type|long"
+          ],
+          "labels": [
+            "Long"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485648011554",
+      "title": "Black Platform Buckle Combat Boots",
+      "details": [
+        {
+          "key": "footwear-material",
+          "entries": [
+            "shopify--footwear-material|leather"
+          ],
+          "labels": [
+            "Leather"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|unisex"
+          ],
+          "labels": [
+            "Unisex"
+          ]
+        },
+        {
+          "key": "closure-type",
+          "entries": [
+            "shopify--closure-type|lace-up",
+            "shopify--closure-type|buckles"
+          ],
+          "labels": [
+            "Lace-up",
+            "Buckles"
+          ]
+        },
+        {
+          "key": "heel-height-type",
+          "entries": [
+            "shopify--heel-height-type|mid"
+          ],
+          "labels": [
+            "Mid"
+          ]
+        },
+        {
+          "key": "toe-style",
+          "entries": [
+            "shopify--toe-style|round"
+          ],
+          "labels": [
+            "Round"
+          ]
+        },
+        {
+          "key": "occasion-style",
+          "entries": [
+            "shopify--occasion-style|casual"
+          ],
+          "labels": [
+            "Casual"
+          ]
+        },
+        {
+          "key": "boot-style",
+          "entries": [
+            "shopify--boot-style|combat"
+          ],
+          "labels": [
+            "Combat"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    },
+    {
+      "productId": "gid://shopify/Product/15485648240930",
+      "title": "Men's Versatile Chunky-Soled Boots",
+      "details": [
+        {
+          "key": "footwear-material",
+          "entries": [
+            "shopify--footwear-material|leather"
+          ],
+          "labels": [
+            "Leather"
+          ]
+        },
+        {
+          "key": "target-gender",
+          "entries": [
+            "shopify--target-gender|male"
+          ],
+          "labels": [
+            "Male"
+          ]
+        },
+        {
+          "key": "closure-type",
+          "entries": [
+            "shopify--closure-type|lace-up"
+          ],
+          "labels": [
+            "Lace-up"
+          ]
+        },
+        {
+          "key": "heel-height-type",
+          "entries": [
+            "shopify--heel-height-type|mid",
+            "shopify--heel-height-type|high"
+          ],
+          "labels": [
+            "Mid",
+            "High"
+          ]
+        },
+        {
+          "key": "toe-style",
+          "entries": [
+            "shopify--toe-style|round"
+          ],
+          "labels": [
+            "Round"
+          ]
+        },
+        {
+          "key": "occasion-style",
+          "entries": [
+            "shopify--occasion-style|casual"
+          ],
+          "labels": [
+            "Casual"
+          ]
+        },
+        {
+          "key": "boot-style",
+          "entries": [
+            "shopify--boot-style|boot"
+          ],
+          "labels": [
+            "Boot"
+          ]
+        },
+        {
+          "key": "age-group",
+          "entries": [
+            "shopify--age-group|adults"
+          ],
+          "labels": [
+            "Adults"
+          ]
+        }
+      ],
+      "issues": [],
+      "status": "DRAFT"
+    }
+  ],
+  "approvalCode": "6c3677de92a6"
+}

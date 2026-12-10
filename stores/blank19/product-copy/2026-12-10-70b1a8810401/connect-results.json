@@ -1,0 +1,144 @@
+{
+  "entries": {
+    "shopify--color-pattern|olive green": "gid://shopify/Metaobject/680532181282",
+    "shopify--size|s (36)": "gid://shopify/Metaobject/680532214050",
+    "shopify--size|m (38)": "gid://shopify/Metaobject/680532246818",
+    "shopify--size|l (40)": "gid://shopify/Metaobject/680532279586",
+    "shopify--size|xl (42)": "gid://shopify/Metaobject/680532312354",
+    "shopify--size|xxl (44)": "gid://shopify/Metaobject/680532345122",
+    "shopify--size|3xl (46)": "gid://shopify/Metaobject/680532377890",
+    "shopify--size|small - 28\"": "gid://shopify/Metaobject/680532410658",
+    "shopify--size|medium - 30\"": "gid://shopify/Metaobject/680532443426",
+    "shopify--size|large - 32\"": "gid://shopify/Metaobject/680532476194",
+    "shopify--size|x-large - 34\"": "gid://shopify/Metaobject/680532508962",
+    "shopify--color-pattern|baby blue": "gid://shopify/Metaobject/680532541730",
+    "shopify--color-pattern|light gray": "gid://shopify/Metaobject/680532574498",
+    "shopify--color-pattern|burgundy": "gid://shopify/Metaobject/680532607266",
+    "shopify--color-pattern|black pants": "gid://shopify/Metaobject/680532640034",
+    "shopify--color-pattern|light grey pants": "gid://shopify/Metaobject/680532672802",
+    "shopify--color-pattern|light grey hoodie": "gid://shopify/Metaobject/680532705570",
+    "shopify--color-pattern|dark gray": "gid://shopify/Metaobject/680532738338",
+    "shopify--color-pattern|black houndstooth": "gid://shopify/Metaobject/680532771106",
+    "shopify--color-pattern|brown houndstooth": "gid://shopify/Metaobject/680532803874",
+    "shopify--color-pattern|dark brown herringbone": "gid://shopify/Metaobject/680532836642",
+    "shopify--color-pattern|dark gray herringbone": "gid://shopify/Metaobject/680532869410",
+    "shopify--color-pattern|ink green": "gid://shopify/Metaobject/680532902178",
+    "shopify--color-pattern|light green": "gid://shopify/Metaobject/680532934946",
+    "shopify--color-pattern|violet": "gid://shopify/Metaobject/680532967714",
+    "shopify--color-pattern|light brown": "gid://shopify/Metaobject/680533000482",
+    "shopify--color-pattern|royal blue": "gid://shopify/Metaobject/680533033250",
+    "shopify--color-pattern|natural yellow": "gid://shopify/Metaobject/680533066018"
+  },
+  "products": {
+    "wilfred-mens-fleece-jacket-with-teddy-borg-texture-zip-pockets": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:13.435Z"
+    },
+    "aaron-relaxed-pants": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:15.262Z"
+    },
+    "faded-light-blue-baggy-jorts": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:16.408Z"
+    },
+    "urbansoar-sports-pants-1": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:18.062Z"
+    },
+    "vanish-flared-jeans": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:19.945Z"
+    },
+    "men-s-wool-sweatpants-with-side-pockets": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:21.548Z"
+    },
+    "men-s-ninja-hoodie-with-face-covering-and-thumbholes": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:23.089Z"
+    },
+    "drenn-leopard-print-hoodie-and-joggers": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:24.597Z"
+    },
+    "aaron-textured-sweater": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:26.421Z"
+    },
+    "axel-everest-leather-gloves": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:27.564Z"
+    },
+    "black-baggy-jorts": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:28.571Z"
+    },
+    "men-s-waffle-pullover-sweater": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:30.414Z"
+    },
+    "vintage-inspired-lapel-houndstooth-blazer-and-pants-set": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:32.269Z"
+    },
+    "men-s-waffle-knit-henley-shirt-with-chest-pocket": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:34.429Z"
+    },
+    "men-s-zipper-pocket-sweatpants-with-drawstring": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:36.186Z"
+    },
+    "cargo-pants-with-camouflage-print-and-drawstring-waist": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:37.803Z"
+    },
+    "men-s-quilted-fleece-lined-jacket": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:39.324Z"
+    },
+    "men-s-relaxed-crew-neck-cotton-blend-sweatshirt": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:41.260Z"
+    },
+    "men-s-lined-raincoat-classic-fit": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:42.998Z"
+    },
+    "men-s-linen-henley-hoodie-set-with-pants": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:44.796Z"
+    },
+    "men-s-cable-knit-turtleneck-sweater": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:47.303Z"
+    },
+    "mens-zipper-cotton-sweatshirt-jacket-breathable-classic-fit": {
+      "status": "done",
+      "differences": [],
+      "at": "2026-12-10T14:07:49.154Z"
+    }
+  }
+}

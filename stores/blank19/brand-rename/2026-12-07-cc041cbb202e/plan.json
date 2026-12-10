@@ -1,0 +1,322 @@
+{
+  "store": "blank19",
+  "find": "Drenn",
+  "replace": "BLANK19",
+  "createdAt": "2026-12-07T11:47:10.548Z",
+  "products": [
+    {
+      "title": "Drenn Retro Graffiti | Y2K Punk Skate Sneakers",
+      "productId": "gid://shopify/Product/15477228994850",
+      "status": "ACTIVE",
+      "redirect": true,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Retro Graffiti | Y2K Punk Skate Sneakers",
+          "after": "BLANK19 Retro Graffiti | Y2K Punk Skate Sneakers"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-retro-graffiti-y2k-punk-skate-sneakers",
+          "after": "blank19-retro-graffiti-y2k-punk-skate-sneakers"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "title": "Drenn Thermo Fleece Hoodie",
+      "productId": "gid://shopify/Product/15477229256994",
+      "status": "ACTIVE",
+      "redirect": true,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Thermo Fleece Hoodie",
+          "after": "BLANK19 Thermo Fleece Hoodie"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-thermo-fleece-hoodie",
+          "after": "blank19-thermo-fleece-hoodie"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "title": "Drenn Abstract Embrace | Artistic Graphic Knit Sweater",
+      "productId": "gid://shopify/Product/15477229388066",
+      "status": "ACTIVE",
+      "redirect": true,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Abstract Embrace | Artistic Graphic Knit Sweater",
+          "after": "BLANK19 Abstract Embrace | Artistic Graphic Knit Sweater"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-abstract-embrace-artistic-graphic-knit-sweater",
+          "after": "blank19-abstract-embrace-artistic-graphic-knit-sweater"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "title": "Drenn Ink Splash Letter Print T-Shirt",
+      "productId": "gid://shopify/Product/15485642047778",
+      "status": "DRAFT",
+      "redirect": false,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Ink Splash Letter Print T-Shirt",
+          "after": "BLANK19 Ink Splash Letter Print T-Shirt"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-ink-splash-letter-print-t-shirt",
+          "after": "blank19-ink-splash-letter-print-t-shirt"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "title": "Drenn Unisex Oversized Abstract Eye Jacquard Knit Sweater",
+      "productId": "gid://shopify/Product/15485642244386",
+      "status": "DRAFT",
+      "redirect": false,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Unisex Oversized Abstract Eye Jacquard Knit Sweater",
+          "after": "BLANK19 Unisex Oversized Abstract Eye Jacquard Knit Sweater"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-unisex-oversized-abstract-eye-jacquard-knit-sweater",
+          "after": "blank19-unisex-oversized-abstract-eye-jacquard-knit-sweater"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "title": "Drenn Dark Contrast | Hooded Winter Jacket",
+      "productId": "gid://shopify/Product/15485642506530",
+      "status": "DRAFT",
+      "redirect": false,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Dark Contrast | Hooded Winter Jacket",
+          "after": "BLANK19 Dark Contrast | Hooded Winter Jacket"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-dark-contrast-hooded-winter-jacket",
+          "after": "blank19-dark-contrast-hooded-winter-jacket"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "title": "Gradient Sandwash Detachable Tie Baggy Jeans",
+      "productId": "gid://shopify/Product/15485642670370",
+      "status": "DRAFT",
+      "redirect": false,
+      "changes": [],
+      "alts": [
+        {
+          "mediaId": "gid://shopify/MediaImage/57444469637410",
+          "before": "Gradient Sandwash Detachable Tie Baggy Jeans - Drenn",
+          "after": "Gradient Sandwash Detachable Tie Baggy Jeans - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444469670178",
+          "before": "Gradient Sandwash Detachable Tie Baggy Jeans - Drenn",
+          "after": "Gradient Sandwash Detachable Tie Baggy Jeans - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444469702946",
+          "before": "Gradient Sandwash Detachable Tie Baggy Jeans - Drenn",
+          "after": "Gradient Sandwash Detachable Tie Baggy Jeans - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444469735714",
+          "before": "Gradient Sandwash Detachable Tie Baggy Jeans - Drenn",
+          "after": "Gradient Sandwash Detachable Tie Baggy Jeans - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444469768482",
+          "before": "Gradient Sandwash Detachable Tie Baggy Jeans - Drenn",
+          "after": "Gradient Sandwash Detachable Tie Baggy Jeans - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444469801250",
+          "before": "Gradient Sandwash Detachable Tie Baggy Jeans - Drenn",
+          "after": "Gradient Sandwash Detachable Tie Baggy Jeans - BLANK19"
+        }
+      ]
+    },
+    {
+      "title": "Striped Panel Wide Leg Sweatpants",
+      "productId": "gid://shopify/Product/15485642801442",
+      "status": "DRAFT",
+      "redirect": false,
+      "changes": [],
+      "alts": [
+        {
+          "mediaId": "gid://shopify/MediaImage/57444470489378",
+          "before": "Striped Panel Wide Leg Sweatpants - Drenn",
+          "after": "Striped Panel Wide Leg Sweatpants - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444470522146",
+          "before": "Striped Panel Wide Leg Sweatpants - Drenn",
+          "after": "Striped Panel Wide Leg Sweatpants - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444470554914",
+          "before": "Striped Panel Wide Leg Sweatpants - Drenn",
+          "after": "Striped Panel Wide Leg Sweatpants - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444470587682",
+          "before": "Striped Panel Wide Leg Sweatpants - Drenn",
+          "after": "Striped Panel Wide Leg Sweatpants - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444470620450",
+          "before": "Striped Panel Wide Leg Sweatpants - Drenn",
+          "after": "Striped Panel Wide Leg Sweatpants - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444470653218",
+          "before": "Striped Panel Wide Leg Sweatpants - Drenn",
+          "after": "Striped Panel Wide Leg Sweatpants - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444470685986",
+          "before": "Striped Panel Wide Leg Sweatpants - Drenn",
+          "after": "Striped Panel Wide Leg Sweatpants - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444470718754",
+          "before": "Striped Panel Wide Leg Sweatpants - Drenn",
+          "after": "Striped Panel Wide Leg Sweatpants - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444470751522",
+          "before": "Striped Panel Wide Leg Sweatpants - Drenn",
+          "after": "Striped Panel Wide Leg Sweatpants - BLANK19"
+        },
+        {
+          "mediaId": "gid://shopify/MediaImage/57444470784290",
+          "before": "Striped Panel Wide Leg Sweatpants - Drenn",
+          "after": "Striped Panel Wide Leg Sweatpants - BLANK19"
+        }
+      ]
+    },
+    {
+      "title": "Drenn Streetwear Outerwear | Gothic Fleece Jacket",
+      "productId": "gid://shopify/Product/15485643456802",
+      "status": "DRAFT",
+      "redirect": false,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Streetwear Outerwear | Gothic Fleece Jacket",
+          "after": "BLANK19 Streetwear Outerwear | Gothic Fleece Jacket"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-streetwear-outerwear-gothic-fleece-jacket",
+          "after": "blank19-streetwear-outerwear-gothic-fleece-jacket"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "title": "Drenn Color Block Hooded Oversized Jacket",
+      "productId": "gid://shopify/Product/15485644177698",
+      "status": "DRAFT",
+      "redirect": false,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Color Block Hooded Oversized Jacket",
+          "after": "BLANK19 Color Block Hooded Oversized Jacket"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-color-block-hooded-oversized-jacket",
+          "after": "blank19-color-block-hooded-oversized-jacket"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "title": "Drenn Y2K Men's Oversized Fleece Hoodie",
+      "productId": "gid://shopify/Product/15485644308770",
+      "status": "DRAFT",
+      "redirect": false,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Y2K Men's Oversized Fleece Hoodie",
+          "after": "BLANK19 Y2K Men's Oversized Fleece Hoodie"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-y2k-mens-oversized-fleece-hoodie",
+          "after": "blank19-y2k-mens-oversized-fleece-hoodie"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "title": "Drenn Oversized Varsity Racing Graphic T-Shirt",
+      "productId": "gid://shopify/Product/15485645127970",
+      "status": "DRAFT",
+      "redirect": false,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Oversized Varsity Racing Graphic T-Shirt",
+          "after": "BLANK19 Oversized Varsity Racing Graphic T-Shirt"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-oversized-varsity-racing-graphic-t-shirt",
+          "after": "blank19-oversized-varsity-racing-graphic-t-shirt"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "title": "Drenn Yeti Fur Reversible Zip Up Hoodie",
+      "productId": "gid://shopify/Product/15485647388962",
+      "status": "DRAFT",
+      "redirect": false,
+      "changes": [
+        {
+          "field": "title",
+          "before": "Drenn Yeti Fur Reversible Zip Up Hoodie",
+          "after": "BLANK19 Yeti Fur Reversible Zip Up Hoodie"
+        },
+        {
+          "field": "handle",
+          "before": "drenn-yeti-fur-reversible-zip-up-hoodie",
+          "after": "blank19-yeti-fur-reversible-zip-up-hoodie"
+        },
+        {
+          "field": "descriptionHtml",
+          "before": "<p>The Drenn Yeti Fur Reversible Zip Hoodie is designed for those who refuse to be defined by one look. Flip it inside out and you have a completely different piece a clean, modern 100% cotton finish on one side, and a soft, fluffy Yeti-style texture on the other. The baggy, slightly cropped fit gives it a strong streetwear silhouette while the silver metal hardware adds a premium finishing touch.</p>\n<p><strong>The Details</strong></p>\n<ul>\n<li>Fully reversible design, two completely different looks in one piece</li>\n<li>100% cotton finish on one side for a clean, modern aesthetic</li>\n<li>Soft Yeti-style synthetic fur on the reverse for warmth and texture</li>\n<li>Baggy and slightly cropped fit for a strong streetwear silhouette</li>\n<li>Silver SDN metal hardware for a premium finish</li>\n<li>Unisex design built for everyone</li>\n</ul>\n<p><strong>How to Style It</strong></p>\n<p>Wear the cotton side for a cleaner, more minimal look. Flip to the fluffy side when you want to make a statement. Wear it with simple joggers to let the jacket do the talking. Two moods, zero effort.</p>\n<p><strong>Perfect for:</strong></p>\n<ul>\n<li>Streetwear statement looks</li>\n<li>Cold weather layering</li>\n<li>Everyday casual outfits</li>\n</ul>\n<p><strong>Wear it both ways.<br></strong></p>\n<div>\n<p><strong>Size Chart (cm)</strong></p>\n<table>\n<thead>\n<tr>\n<th>Size</th>\n<th>Bust</th>\n<th>Shoulder</th>\n<th>Length</th>\n<th>Sleeve</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>S</td>\n<td>124</td>\n<td>62</td>\n<td>67</td>\n<td>53</td>\n</tr>\n<tr>\n<td>M</td>\n<td>128</td>\n<td>64</td>\n<td>69</td>\n<td>54</td>\n</tr>\n<tr>\n<td>L</td>\n<td>132</td>\n<td>66</td>\n<td>71</td>\n<td>55</td>\n</tr>\n<tr>\n<td>XL</td>\n<td>136</td>\n<td>68</td>\n<td>73</td>\n<td>56</td>\n</tr>\n<tr>\n<td>2XL</td>\n<td>140</td>\n<td>70</td>\n<td>75</td>\n<td>57</td>\n</tr>\n<tr>\n<td>3XL</td>\n<td>144</td>\n<td>72</td>\n<td>77</td>\n<td>59</td>\n</tr>\n</tbody>\n</table>\n<p><em>Measurements may vary slightly (1–2 cm) due to manual measurement.</em></p>\n</div>\n<p><strong><br></strong></p>",
+          "after": "<p>The BLANK19 Yeti Fur Reversible Zip Hoodie is designed for those who refuse to be defined by one look. Flip it inside out and you have a completely different piece a clean, modern 100% cotton finish on one side, and a soft, fluffy Yeti-style texture on the other. The baggy, slightly cropped fit gives it a strong streetwear silhouette while the silver metal hardware adds a premium finishing touch.</p>\n<p><strong>The Details</strong></p>\n<ul>\n<li>Fully reversible design, two completely different looks in one piece</li>\n<li>100% cotton finish on one side for a clean, modern aesthetic</li>\n<li>Soft Yeti-style synthetic fur on the reverse for warmth and texture</li>\n<li>Baggy and slightly cropped fit for a strong streetwear silhouette</li>\n<li>Silver SDN metal hardware for a premium finish</li>\n<li>Unisex design built for everyone</li>\n</ul>\n<p><strong>How to Style It</strong></p>\n<p>Wear the cotton side for a cleaner, more minimal look. Flip to the fluffy side when you want to make a statement. Wear it with simple joggers to let the jacket do the talking. Two moods, zero effort.</p>\n<p><strong>Perfect for:</strong></p>\n<ul>\n<li>Streetwear statement looks</li>\n<li>Cold weather layering</li>\n<li>Everyday casual outfits</li>\n</ul>\n<p><strong>Wear it both ways.<br></strong></p>\n<div>\n<p><strong>Size Chart (cm)</strong></p>\n<table>\n<thead>\n<tr>\n<th>Size</th>\n<th>Bust</th>\n<th>Shoulder</th>\n<th>Length</th>\n<th>Sleeve</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>S</td>\n<td>124</td>\n<td>62</td>\n<td>67</td>\n<td>53</td>\n</tr>\n<tr>\n<td>M</td>\n<td>128</td>\n<td>64</td>\n<td>69</td>\n<td>54</td>\n</tr>\n<tr>\n<td>L</td>\n<td>132</td>\n<td>66</td>\n<td>71</td>\n<td>55</td>\n</tr>\n<tr>\n<td>XL</td>\n<td>136</td>\n<td>68</td>\n<td>73</td>\n<td>56</td>\n</tr>\n<tr>\n<td>2XL</td>\n<td>140</td>\n<td>70</td>\n<td>75</td>\n<td>57</td>\n</tr>\n<tr>\n<td>3XL</td>\n<td>144</td>\n<td>72</td>\n<td>77</td>\n<td>59</td>\n</tr>\n</tbody>\n</table>\n<p><em>Measurements may vary slightly (1–2 cm) due to manual measurement.</em></p>\n</div>\n<p><strong><br></strong></p>"
+        }
+      ],
+      "alts": []
+    }
+  ],
+  "skipped": [],
+  "approvalCode": "cc041cbb202e"
+}

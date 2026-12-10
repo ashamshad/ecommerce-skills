@@ -1,0 +1,24 @@
+{
+  "mens-versatile-chunky-soled-dr-martens-boots": {
+    "title": "Men's Versatile Chunky-Soled Boots",
+    "handle": "mens-versatile-chunky-soled-boots",
+    "reason": "Dr. Martens is another company's brand name, and these boots aren't Dr. Martens."
+  },
+  "vanish-flared-jeans": {
+    "descriptionHtml": "<p>These jeans took social media by storm – and for good reason. Designed with a modern flared leg and a true-to-size, relaxed fit. Made from durable, breathable cotton denim, they are your key piece for a bold everyday look or laid-back cool.</p>\n<ul>\n<li>Flared, relaxed fit</li>\n<li>100% cotton denim</li>\n<li>True to size</li>\n<li>Known from TikTok – a viral favourite</li>\n</ul>",
+    "options": {
+      "Farbe": {
+        "name": "Color",
+        "values": {
+          "Hellgrau": "Light Grey",
+          "Schwarz": "Black",
+          "Babyblau": "Baby Blue"
+        }
+      },
+      "Größe": {
+        "name": "Size"
+      }
+    },
+    "reason": "Translated from German (savaclothing.de)."
+  }
+}
