@@ -54,7 +54,7 @@ const rows = items.map((item) => {
   </header>
   <div class="pair">
     <figure><a href="before/${name(item.n)}.jpg" target="_blank"><img src="before/${name(item.n)}.jpg" alt="Original photo ${item.n}" loading="lazy"></a>
-      <figcaption>Before · ${item.width} × ${item.height}px</figcaption></figure>
+      <figcaption>Before${item.width ? ` · ${item.width} × ${item.height}px` : ''}</figcaption></figure>
     <figure>${done
       ? `<a href="after/${name(item.n)}.png" target="_blank"><img src="after/${name(item.n)}.png" alt="New photo ${item.n}" loading="lazy"></a>
       <figcaption>After · ${dims ? `${dims.w} × ${dims.h}px` : ''}</figcaption>`
@@ -71,7 +71,16 @@ const rows = items.map((item) => {
 });
 
 const removals = fs.existsSync(path.join(folder, 'removals.json')) ? JSON.parse(fs.readFileSync(path.join(folder, 'removals.json'), 'utf8')) : [];
-const cdn = (url) => { try { const u = new URL(url); return u.hostname === 'cdn.shopify.com' ? (u.searchParams.set('width', '360'), u.href) : null; } catch { return null; } };
+// Shopify's image CDN, or the same CDN on a shop's own address (photos of public pages).
+const cdn = (url) => {
+  try {
+    const u = new URL(url);
+    const shopify = u.protocol === 'https:' && (u.hostname === 'cdn.shopify.com' || u.pathname.startsWith('/cdn/shop/'));
+    return shopify ? (u.searchParams.set('width', '360'), u.href) : null;
+  } catch { return null; }
+};
+// The removal previews' own shop addresses, so the page loads only those.
+const imageSources = [...new Set(['https://cdn.shopify.com', ...removals.map((r) => cdn(r.url)).filter(Boolean).map((u) => new URL(u).origin)])].join(' ');
 const removalHtml = removals.length ? `
 <section class="removals">
   <h2>Photos to take off (${removals.length})</h2>
@@ -85,7 +94,7 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: https://cdn.shopify.com; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: ${imageSources}; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
 <title>Photo replacements to review</title>
 <style>
   body { font: 15px/1.5 system-ui, sans-serif; margin: 0 auto; max-width: 1200px; padding: 24px 24px 140px; color: #1c1c1c; }

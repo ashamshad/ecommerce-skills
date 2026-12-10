@@ -451,3 +451,21 @@ test('background check flags only product-only photos off the target colour, mer
   assert.equal(merged[1].width, 600);
   assert.deepEqual(mergePhotoIssues(undefined, []), []);
 });
+
+test('applyOverride translates options and values, with the variants, and the description', async () => {
+  const { applyOverride } = await import('../lib/product-copy/plan.js');
+  const copy = buildProductCopy(sourceProduct(), OPTIONS);
+  applyOverride(copy, {
+    descriptionHtml: '<p>English.</p>',
+    options: { Colour: { name: 'Color', values: { Navy: 'Navy Blue', Grey: 'Gray', Black: 'Black' } } },
+    reason: 'translated',
+  });
+  // The fixture's variants use Navy and Grey only.
+  assert.deepEqual(copy.input.productOptions[0], { name: 'Color', position: 1, values: [{ name: 'Navy Blue' }, { name: 'Gray' }] });
+  assert.ok(copy.input.variants.every((v) => v.optionValues[0].optionName === 'Color'));
+  assert.deepEqual([...new Set(copy.input.variants.map((v) => v.optionValues[0].name))].sort(), ['Gray', 'Navy Blue']);
+  assert.equal(copy.input.descriptionHtml, '<p>English.</p>');
+  assert.throws(() => applyOverride(buildProductCopy(sourceProduct(), OPTIONS), { options: { Colour: { values: { Navy: 'Black', Grey: 'Black' } } } }), /same name/);
+  assert.throws(() => applyOverride(buildProductCopy(sourceProduct(), OPTIONS), { options: { Colour: { values: { Navy: 'X' } } } }), /no new name/);
+  assert.throws(() => applyOverride(buildProductCopy(sourceProduct(), OPTIONS), { options: { Farbe: { name: 'Color' } } }), /no option "Farbe"/);
+});

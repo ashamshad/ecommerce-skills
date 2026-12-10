@@ -5,6 +5,10 @@
 //     --backgrounds <copy folder>/backgrounds.json --visual <copy folder>/visual-review.json \
 //     --choices choices.txt [--notes notes.json] [--out stores/blank19/photo-replacements/<folder>]
 //
+// --before-copy plans remakes of a copy plan's source photos before the copies exist, so the
+// store isn't read and --store only names the folder. Items carry the source photo and its
+// position; the copy's photo IDs are added after the copy is made, before any swap.
+//
 // choices.txt is the text the review page copies ("remake: 1-1, 1-2 ..." and "remove: ...").
 // notes.json gives extra instructions by photo ID ({ "4-1": "Centre the product." }) and can add
 // photos that weren't chosen, with problems, productOnly, several and reference images:
@@ -22,6 +26,7 @@ const { values: args } = parseArgs({
   options: {
     store: { type: 'string' }, plan: { type: 'string' }, backgrounds: { type: 'string' }, visual: { type: 'string' },
     choices: { type: 'string' }, notes: { type: 'string' }, out: { type: 'string' },
+    'before-copy': { type: 'boolean', default: false },
   },
 });
 const fail = (message) => { console.error(message); process.exit(1); };
@@ -37,7 +42,13 @@ if (remake.some((id) => remove.includes(id))) fail('A photo is both remade and r
 
 const copyPlanFile = path.resolve(args.plan);
 const copyPlan = read(copyPlanFile);
-const copyResults = read(path.join(path.dirname(copyPlanFile), 'results.json'));
+const beforeCopy = args['before-copy'];
+const resultsFile = path.join(path.dirname(copyPlanFile), 'results.json');
+const copyResults = fs.existsSync(resultsFile) ? read(resultsFile) : {};
+if (!beforeCopy && !fs.existsSync(resultsFile)) fail('The copy plan has no results yet. Use --before-copy to remake its source photos first.');
+// Before the copy, a photo's variant links are the copy plan's own.
+const plannedLinks = new Map(copyPlan.products.map((p) => [p.handle, p.input.variants
+  .filter((v) => v.file).reduce((m, v) => m.set(v.file.originalSource, (m.get(v.file.originalSource) ?? 0) + 1), new Map())]));
 const products = copyPlan.products.filter((p) => !p.existing).map((p) => ({
   handle: p.handle, title: p.title, files: p.input.files.map((f) => f.originalSource), issues: p.photoIssues ?? [],
   productId: copyResults[p.handle]?.productId,
@@ -48,9 +59,18 @@ const review = reviewItems(products, backgrounds, visual);
 const measured = new Map(backgrounds.map((b) => [`${b.handle}#${b.position}`, b]));
 const seen = new Map(visual.map((v) => [`${v.handle}#${v.position}`, v]));
 
-const target = await connect(args.store);
+const target = beforeCopy ? null : await connect(args.store);
 const media = new Map();
-async function productMedia(productId) {
+async function productMedia(productId, product) {
+  if (beforeCopy) {
+    const files = copyPlan.products.find((p) => p.handle === product.handle).input.files;
+    return {
+      title: product.title,
+      images: files.map((f) => ({ id: null, image: { url: f.originalSource, width: null, height: null } })),
+      links: new Map(files.map((f) => [f.originalSource, plannedLinks.get(product.handle).get(f.originalSource) ?? 0])),
+      byUrl: true,
+    };
+  }
   if (!media.has(productId)) {
     const data = await target.graphql(`query($id: ID!) { product(id: $id) { title media(first: 250) { nodes { id mediaContentType ... on MediaImage { image { url width height } } } }
       variants(first: 250) { nodes { media(first: 1) { nodes { id } } } } } }`, { id: productId });
@@ -80,8 +100,8 @@ const SEVERAL = /two|side by side|stacked|front and back|piled|three/i;
 const items = [];
 for (const [index, id] of remake.entries()) {
   const { product, photo } = findPhoto(id);
-  if (!product.productId) fail(`${product.title} wasn't copied, so photo ${id} has nowhere to go.`);
-  const { title, images, links } = await productMedia(product.productId);
+  if (!product.productId && !beforeCopy) fail(`${product.title} wasn't copied, so photo ${id} has nowhere to go.`);
+  const { title, images, links, byUrl } = await productMedia(product.productId, product);
   const image = images[photo.position - 1];
   if (!image) fail(`${title} has no photo ${photo.position} in ${args.store}.`);
   const m = measured.get(`${product.handle}#${photo.position}`);
@@ -91,7 +111,8 @@ for (const [index, id] of remake.entries()) {
   // A product that touches the edge makes the border uneven, so the background check reads the
   // photo as a scene. Claude's "touches the edges" note marks those as product-only photos.
   const touching = /^The [\w-]+ (touches|nearly touches) the edges/.test(v.zoom ?? '');
-  const productOnly = extra.productOnly ?? (Boolean(m?.box) || touching || /^Products? (only|laid|hung|on)/i.test(v.background ?? ''));
+  // A lifestyle photo (someone wearing the product) is never product-only, so it keeps its background.
+  const productOnly = extra.productOnly ?? (v.kind !== 'worn' && (Boolean(m?.box) || touching || /^Products? (only|laid|hung|on)/i.test(v.background ?? '')));
   const several = extra.several ?? SEVERAL.test(`${v.zoom ?? ''} ${v.collage ?? ''}`);
   const problems = [...photo.problems, ...(extra.problems ?? [])];
   // The border of an edge-touching photo mixes product and background, so its colour can't be
@@ -113,7 +134,7 @@ for (const [index, id] of remake.entries()) {
   items.push({
     n: index + 1,
     id,
-    productId: product.productId,
+    productId: product.productId ?? null,
     handle: product.handle,
     title,
     position: photo.position,
@@ -122,7 +143,7 @@ for (const [index, id] of remake.entries()) {
     url: image.image.url,
     width: image.image.width,
     height: image.image.height,
-    variantLinks: links.get(image.id) ?? 0,
+    variantLinks: links.get(byUrl ? image.image.url : image.id) ?? 0,
     problems,
     face: false,
     body: false,
@@ -136,9 +157,9 @@ for (const [index, id] of remake.entries()) {
 const removals = [];
 for (const id of remove) {
   const { product, photo } = findPhoto(id);
-  const { images, links } = await productMedia(product.productId);
+  const { images, links, byUrl } = await productMedia(product.productId, product);
   const image = images[photo.position - 1];
-  removals.push({ id, productId: product.productId, title: product.title, position: photo.position, mediaId: image.id, url: image.image.url, variantLinks: links.get(image.id) ?? 0 });
+  removals.push({ id, productId: product.productId ?? null, title: product.title, position: photo.position, mediaId: image.id, url: image.image.url, variantLinks: links.get(byUrl ? image.image.url : image.id) ?? 0 });
 }
 fs.writeFileSync(path.join(folder, 'items.json'), JSON.stringify(items, null, 2));
 fs.writeFileSync(path.join(folder, 'removals.json'), JSON.stringify(removals, null, 2));

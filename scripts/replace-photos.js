@@ -1,27 +1,28 @@
 // Swaps product photos for approved replacements, in the refiner's safe order.
 //
 // Step 1 (reads only, writes a plan to review):
-//   node scripts/replace-photos.js plan --store blank19 --folder stores/blank19/photo-replacements/<folder> --approved 1,2,5
+//   node scripts/replace-photos.js plan --store blank19 --folder stores/blank19/photo-replacements/<folder> --approved 1,2,5 [--remove]
+//   --remove also takes off the photos in the folder's removals.json, without a replacement.
 // Step 2 (changes only what that exact plan lists, after approval):
 //   node scripts/replace-photos.js apply --plan <folder>/swap-plan.json --approve <code>
 //
 // For each product: upload the new photos, wait until Shopify has processed them, link each
 // variant to its new photo, put each new photo where its old one was, then take the old photo
-// off the product. Old photos stay in Shopify Files. If a step fails, the steps after it don't
+// (and any photo being removed) off the product. Old photos stay in Shopify Files. If a step fails, the steps after it don't
 // run, so the old photos stay on the product. A product changed since the plan is skipped.
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { connect } from '../lib/product-copy/shopify.js';
-import { approvalCode, changedSincePlan, checkSwapped, interimOrder, finalOrder, planProduct } from '../lib/photo-replace/plan.js';
+import { approvalCode, changedSincePlan, checkSwapped, detachIds, interimOrder, finalOrder, planProduct } from '../lib/photo-replace/plan.js';
 import {
   addMedia, detachMedia, linkVariants, orderMedia, readProductMedia, stageUploads, UnknownResultError,
 } from '../lib/photo-replace/shopify.js';
 
 const { positionals, values: args } = parseArgs({
   allowPositionals: true,
-  options: { store: { type: 'string' }, folder: { type: 'string' }, approved: { type: 'string' }, plan: { type: 'string' }, approve: { type: 'string' } },
+  options: { store: { type: 'string' }, folder: { type: 'string' }, approved: { type: 'string' }, remove: { type: 'boolean' }, plan: { type: 'string' }, approve: { type: 'string' } },
 });
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const sha256 = (file) => createHash('sha256').update(fs.readFileSync(file)).digest('hex');
@@ -50,16 +51,22 @@ async function makePlan() {
     list.push({ n: item.n, mediaId: item.mediaId, file: path.relative(folder, file), sha256: sha256(file) });
     byProduct.set(item.productId, list);
   }
+  const removals = args.remove ? JSON.parse(fs.readFileSync(path.join(folder, 'removals.json'), 'utf8')) : [];
+  const removing = new Map();
+  for (const r of removals) {
+    removing.set(r.productId, [...(removing.get(r.productId) ?? []), { id: r.id, mediaId: r.mediaId }]);
+    if (!byProduct.has(r.productId)) byProduct.set(r.productId, []);
+  }
   const products = [];
-  for (const [productId, swaps] of byProduct) products.push(planProduct(await readProductMedia(session, productId), swaps));
+  for (const [productId, swaps] of byProduct) products.push(planProduct(await readProductMedia(session, productId), swaps, removing.get(productId)));
   const plan = { format: 1, createdAt: new Date().toISOString(), store: args.store, domain: session.domain, folder, products };
   plan.approvalCode = approvalCode(plan);
   fs.writeFileSync(path.join(folder, 'swap-plan.json'), JSON.stringify(plan, null, 2));
-  const rows = products.map((p) => `| ${p.title.replace(/\|/g, '\\|')} | ${p.photos.map((x) => `${x.n} (photo ${x.position})`).join(', ')} | ${p.photos.reduce((s, x) => s + x.variantIds.length, 0) || '–'} |`);
+  const rows = products.map((p) => `| ${p.title.replace(/\|/g, '\\|')} | ${p.photos.map((x) => `${x.n} (photo ${x.position})`).join(', ') || '–'} | ${p.photos.reduce((s, x) => s + x.variantIds.length, 0) || '–'} | ${(p.removals ?? []).map((r) => `${r.id} (photo ${r.position})`).join(', ') || '–'} |`);
   const md = [
-    `# Swap ${chosen.length} photos on ${products.length} products in ${args.store}`, '',
-    `Approval code: \`${plan.approvalCode}\`. Each new photo takes its old photo's place, alt text and variant links. Old photos stay in Shopify Files.`, '',
-    '| Product | Photos (position) | Variant links moved |', '|---|---|---:|', ...rows, '',
+    `# Swap ${chosen.length} photos${removals.length ? ` and remove ${removals.length}` : ''} on ${products.length} products in ${args.store}`, '',
+    `Approval code: \`${plan.approvalCode}\`. Each new photo takes its old photo's place, alt text and variant links. Old and removed photos stay in Shopify Files.`, '',
+    '| Product | Photos (position) | Variant links moved | Removed (position) |', '|---|---|---:|---|', ...rows, '',
   ].join('\n');
   fs.writeFileSync(path.join(folder, 'swap-plan.md'), md);
   console.log(md);
@@ -110,12 +117,14 @@ async function swapProduct(session, folder, product, previous, save) {
     // Nothing new is on the product, so even after an unconfirmed run it's safe to send once.
     const changed = changedSincePlan(product, current);
     if (changed.length) return save({ status: 'skipped', reason: `It changed after the plan was made: ${changed.join(' ')}` });
-    const files = product.photos.map((p) => ({ body: fs.readFileSync(path.join(folder, p.file)), filename: `${product.handle}-${p.position}.png` }));
-    const sources = await stageUploads(session, files);
-    save({ status: 'sending' });
-    await addMedia(session, product.productId, product.photos.map((p, i) => ({ source: sources[i], alt: p.alt })));
-    current = await readProductMedia(session, product.productId);
-    added = current.media.filter((m) => !product.before.mediaIds.includes(m.id)).map((m) => m.id);
+    if (product.photos.length) {
+      const files = product.photos.map((p) => ({ body: fs.readFileSync(path.join(folder, p.file)), filename: `${product.handle}-${p.position}.png` }));
+      const sources = await stageUploads(session, files);
+      save({ status: 'sending' });
+      await addMedia(session, product.productId, product.photos.map((p, i) => ({ source: sources[i], alt: p.alt })));
+      current = await readProductMedia(session, product.productId);
+      added = current.media.filter((m) => !product.before.mediaIds.includes(m.id)).map((m) => m.id);
+    }
   } else if (!['sending', 'unknown', 'swapping'].includes(previous.status)) {
     return save({ status: 'skipped', reason: 'Someone added photos to it after the plan was made.' });
   }
@@ -137,14 +146,14 @@ async function swapProduct(session, folder, product, previous, save) {
 
   await linkVariants(session, product.productId, product.photos.flatMap((p) => p.variantIds.map((variantId) => ({ variantId, mediaId: newIds[p.oldMediaId] }))));
   const order = interimOrder(product, newIds).filter((id) => current.media.some((m) => m.id === id));
-  await orderMedia(session, product.productId, order);
+  if (product.photos.length) await orderMedia(session, product.productId, order);
   for (let check = 0; ; check += 1) {
     current = await readProductMedia(session, product.productId);
     if (JSON.stringify(current.media.map((m) => m.id)) === JSON.stringify(order)) break;
     if (check >= 20) throw new Error('Shopify hasn\'t finished moving the new photos. The old photos are still on the product.');
     await wait(1500);
   }
-  await detachMedia(session, product.productId, product.photos.map((p) => p.oldMediaId).filter((id) => current.media.some((m) => m.id === id)));
+  await detachMedia(session, product.productId, detachIds(product).filter((id) => current.media.some((m) => m.id === id)));
 
   let differences = [];
   for (let check = 0; check < 10; check += 1) {

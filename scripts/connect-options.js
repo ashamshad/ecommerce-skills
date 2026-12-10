@@ -3,6 +3,9 @@
 //
 // Step 1 (reads both stores, writes a plan):
 //   node scripts/connect-options.js plan --from thedrenn --to blank19 --copy-plan <product-copy plan.json> [--size-map stores/<to>/shoe-sizes.json]
+//   node scripts/connect-options.js plan --from public --to blank19 --copy-plan <product-copy plan.json>
+//     For copies of public pages: each colour and size is worked out from its name and the
+//     copy's Shopify category (lib/option-links/from-names.js), as the Hub's importer does.
 // Step 2 (after approval; only writes to the --to store):
 //   node scripts/connect-options.js apply --plan <folder>/connect-plan.json --approve <code>
 //
@@ -14,6 +17,7 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { connect } from '../lib/product-copy/shopify.js';
 import { approvalCode, checkLinked, entryKey, planLinks, resolveEntries } from '../lib/option-links/plan.js';
+import { categoryValues, sourceFromNames } from '../lib/option-links/from-names.js';
 
 const { positionals, values: args } = parseArgs({
   allowPositionals: true,
@@ -38,7 +42,17 @@ async function makePlan() {
   const copyPlan = JSON.parse(fs.readFileSync(copyPlanFile, 'utf8'));
   const copyResults = JSON.parse(fs.readFileSync(path.join(path.dirname(copyPlanFile), 'results.json'), 'utf8'));
   const sizeMaps = args['size-map'] ? JSON.parse(fs.readFileSync(args['size-map'], 'utf8')) : {};
-  const [source, target] = await Promise.all([connect(args.from), connect(args.to)]);
+  const isPublic = args.from === 'public';
+  const [source, target] = await Promise.all([isPublic ? null : connect(args.from), connect(args.to)]);
+  const valuesByCategory = new Map();
+  const valuesFor = async (category) => {
+    if (!valuesByCategory.has(category)) {
+      const data = await gql(target, `query($id: ID!) { node(id: $id) { ... on TaxonomyCategory {
+        attributes(first: 50) { nodes { ... on TaxonomyChoiceListAttribute { name values(first: 250) { nodes { id name } } } } } } } }`, { id: category });
+      valuesByCategory.set(category, categoryValues(data.node?.attributes.nodes ?? []));
+    }
+    return valuesByCategory.get(category);
+  };
 
   // Shopify's shoe sizes are plain numbers, such as "6", whichever country's sizes are shown.
   const shoe = await gql(target, `{ node(id: "gid://shopify/TaxonomyCategory/aa-8-8") { ... on TaxonomyCategory {
@@ -58,7 +72,21 @@ async function makePlan() {
   const products = [];
   const needed = new Map();
   for (const copy of copies) {
-    const t = (await gql(target, `query($id: ID!) { product(id: $id) { id handle title ${OPTIONS} } }`, { id: copy.productId })).product;
+    const t = (await gql(target, `query($id: ID!) { product(id: $id) { id handle title category { id } ${OPTIONS} } }`, { id: copy.productId })).product;
+    if (isPublic) {
+      let shape = { options: [] };
+      let problems = ['No Shopify category is set, so nothing can be connected.'];
+      if (t.category) ({ problems, ...shape } = sourceFromNames(t.options, await valuesFor(t.category.id)));
+      const product = planLinks(t, shape);
+      product.issues = [...problems, ...product.issues.filter((i) => !i.includes('on the source product either'))];
+      for (const option of product.options) {
+        for (const value of option.values) {
+          needed.set(value.entry, shape.options.flatMap((o) => o.optionValues).find((v) => v.name === value.name).entry);
+        }
+      }
+      products.push(product);
+      continue;
+    }
     const s = (await gql(source, `query($h: String!) { productByIdentifier(identifier: { handle: $h }) { ${OPTIONS} } }`, { h: copy.handle })).productByIdentifier;
     const ids = s.options.flatMap((o) => o.optionValues.map((v) => v.linkedMetafieldValue).filter(Boolean));
     const entries = ids.length ? (await gql(source, `query($ids: [ID!]!) { nodes(ids: $ids) { ... on Metaobject { id type fields { key value } } } }`, { ids })).nodes : [];

@@ -48,3 +48,18 @@ test('combines code checks with Claude notes, preferring the measurement for siz
   assert.ok(html.includes('<option value="remake" selected>Remake (suggested)</option>'));
   assert.ok(html.includes('4 photos on 2 products. 3 have something to check'));
 });
+
+test('lifestyle photos keep their background and framing, but their other problems stay', () => {
+  const products = [{ handle: 'h', title: 'T', files: ['a', 'b'], issues: [] }];
+  const backgrounds = [
+    { handle: 'h', position: 1, verdict: 'other plain background', mean: [255, 255, 255], box: { top: 0, bottom: 1, left: 0.3, right: 0.7, height: 1, width: 0.4 } },
+    { handle: 'h', position: 2, verdict: 'other plain background', mean: [255, 255, 255] },
+  ];
+  const visual = [
+    { handle: 'h', position: 1, kind: 'worn', background: 'On a street.', brand: 'Adidas shoes.' },
+    { handle: 'h', position: 2, kind: 'product', background: 'On a floor.' },
+  ];
+  const [worn, product] = reviewItems(products, backgrounds, visual)[0].photos;
+  assert.deepEqual(worn.problems.map((p) => p.type), ['brand']);
+  assert.deepEqual(product.problems.map((p) => p.type), ['background', 'background']);
+});

@@ -2,7 +2,8 @@
 // An even border means a product-only photo; it's flagged if it isn't the target colour.
 // A varied border means a scene, which is left alone. For product-only photos it also measures
 // the box around the product, as shares of the photo, so the zoom can be compared. Needs Playwright (run with NODE_PATH set
-// to a node_modules that has it) and only reads Shopify's own image links.
+// to a node_modules that has it) and only reads Shopify's image links (cdn.shopify.com, or
+// /cdn/shop/ on a shop's own address).
 //   node scripts/photo-backgrounds.cjs <copy plan.json> <out.json> [#ececec]
 const fs = require('fs');
 const { chromium } = require('playwright');
@@ -18,7 +19,10 @@ const want = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16));
   for (const product of plan.products.filter((p) => !p.existing)) {
     for (const [index, file] of product.input.files.entries()) {
       const url = new URL(file.originalSource);
-      if (url.hostname !== 'cdn.shopify.com') continue;
+      // Shopify's image CDN, or the same CDN on a shop's own address (copies of public pages).
+      const shopifyImage = url.protocol === 'https:'
+        && (url.hostname === 'cdn.shopify.com' || url.pathname.startsWith('/cdn/shop/'));
+      if (!shopifyImage) continue;
       url.searchParams.set('width', '300');
       const response = await fetch(url, { signal: AbortSignal.timeout(30_000) }).catch(() => null);
       if (!response?.ok) { results.push({ handle: product.handle, title: product.title, position: index + 1, url: file.originalSource, error: 'download failed' }); continue; }

@@ -2,6 +2,10 @@
 //
 // Step 1 (reads only, writes a plan to review):
 //   node scripts/copy-products.js plan --from thedrenn --to blank19 --links links.txt
+//   node scripts/copy-products.js plan --from public --to blank19 --links links.txt --keep-price
+//     --from public reads each link from its shop's public product feed, for shops without an
+//     admin login here. Each product records its own shop. A Shopify category is guessed from
+//     the title. --keep-price keeps each price's number in the target's currency (£59.95 → $59.95).
 //     [--vendor "NAME"] [--keep-compare-at] [--continue-selling]
 //     [--colour-option Color] [--size-option Size] [--size-map stores/<to>/shoe-sizes.json]
 //     [--publish "Online Store,Point of Sale,Shop"] [--overrides stores/<to>/copy-overrides.json] [--costs costs.json]
@@ -24,8 +28,9 @@
 // listed product's "chart" converts the size chart in its description. Products
 // in the size map that the target already has, including the store's own, get
 // their sizes and chart converted too, and nothing else.
-// --overrides gives a copy a different title or web address, keyed by the source's handle,
-// such as to remove another company's brand name.
+// --overrides gives a copy a different title, web address or description, or renamed options
+// and values, keyed by the source's handle: to remove another company's brand name, or to
+// translate a product. See applyOverride in lib/product-copy/plan.js.
 // --publish makes copies available on those sales channels. They stay Drafts,
 // so shoppers can't see them until someone sets them to Active.
 // Copies that already exist in the target, made by this script from the same
@@ -41,11 +46,12 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import {
-  approvalCode, buildCopyUpdate, buildProductCopy, compareCreated, compareUpdated, copiedFrom, productHandle,
+  applyOverride, approvalCode, buildCopyUpdate, buildProductCopy, compareCreated, compareUpdated, copiedFrom, productHandle,
 } from '../lib/product-copy/plan.js';
 import { backgroundIssues, mergePhotoIssues, photoIssues } from '../lib/product-copy/photo-checks.js';
 import { photoReportHtml } from '../lib/product-copy/photo-report.js';
 import { reviewItems, reviewPageHtml } from '../lib/product-copy/photo-review.js';
+import { brandWarnings, publicLink, readPublicProduct } from '../lib/product-copy/public-source.js';
 import {
   adminUrl, connect, createProduct, findPublications, findTargetProduct, missingPublications, publishProduct, readCopy,
   readCreated, readShop, readSourceProduct, UnknownResultError, updateCopy,
@@ -63,6 +69,7 @@ const { positionals, values: args } = parseArgs({
     vendor: { type: 'string' },
     rate: { type: 'string' },
     'keep-compare-at': { type: 'boolean', default: false },
+    'keep-price': { type: 'boolean', default: false },
     'continue-selling': { type: 'boolean', default: false },
     'colour-option': { type: 'string' },
     'size-option': { type: 'string' },
@@ -147,14 +154,22 @@ async function makePlan() {
   if (!args.from || !args.to || !args.links) fail('plan needs --from, --to and --links.');
   const lines = (fs.existsSync(args.links) ? fs.readFileSync(args.links, 'utf8') : args.links)
     .split(/[\s,]+/).filter(Boolean);
-  const handles = lines.map(productHandle);
+  const isPublic = args.from === 'public';
+  const handles = lines.map((line) => (isPublic ? publicLink(line).handle : productHandle(line)));
   const duplicates = handles.filter((h, i) => handles.indexOf(h) !== i);
   if (duplicates.length) fail(`These products are listed twice: ${[...new Set(duplicates)].join(', ')}`);
+  if (isPublic && !args['keep-price']) fail('--from public needs --keep-price: public shops\' currencies aren\'t known.');
 
-  const [source, target] = await Promise.all([connect(args.from), connect(args.to)]);
-  const [sourceShop, targetShop] = await Promise.all([readShop(source), readShop(target)]);
-  if (sourceShop.currencyCode === targetShop.currencyCode) fail('Both stores use the same currency, which this script doesn\'t handle yet.');
-  const fx = await exchangeRate(sourceShop.currencyCode, targetShop.currencyCode);
+  const target = await connect(args.to);
+  const source = isPublic ? null : await connect(args.from);
+  const [sourceShop, targetShop] = await Promise.all([
+    isPublic ? { name: 'public shop pages', currencyCode: null } : readShop(source),
+    readShop(target),
+  ]);
+  if (!isPublic && sourceShop.currencyCode === targetShop.currencyCode) fail('Both stores use the same currency, which this script doesn\'t handle yet.');
+  const fx = args['keep-price']
+    ? { rate: 1, kept: true, date: new Date().toISOString().slice(0, 10), source: `prices kept as the same number, in ${targetShop.currencyCode}` }
+    : await exchangeRate(sourceShop.currencyCode, targetShop.currencyCode);
 
   const sizeMaps = args['size-map'] ? JSON.parse(fs.readFileSync(args['size-map'], 'utf8')) : {};
   const overrides = args.overrides ? JSON.parse(fs.readFileSync(args.overrides, 'utf8')) : {};
@@ -162,6 +177,7 @@ async function makePlan() {
   const costs = args.costs ? JSON.parse(fs.readFileSync(args.costs, 'utf8')).costs : null;
   const options = {
     keepCompareAt: args['keep-compare-at'],
+    keepPrice: args['keep-price'],
     continueSelling: args['continue-selling'],
     optionNames: { colour: args['colour-option'], size: args['size-option'] },
   };
@@ -170,24 +186,52 @@ async function makePlan() {
   const products = [];
   const updates = [];
   const problems = [];
-  for (const handle of handles) {
-    const product = await readSourceProduct(source, handle);
+  const skipped = [];
+  for (const [index, handle] of handles.entries()) {
+    let product;
+    let sourceStore = args.from;
+    let sourceUrl = null;
+    if (isPublic) {
+      // Shops limit how often they're asked, so requests are spaced out.
+      if (index > 0) await new Promise((resolve) => setTimeout(resolve, 4000));
+      try {
+        const read = await readPublicProduct(lines[index]);
+        if (read) ({ product, host: sourceStore } = read);
+        sourceUrl = publicLink(lines[index]).pageUrl;
+      } catch (error) {
+        problems.push(`${handle}: ${error.message}`);
+        continue;
+      }
+    } else {
+      product = await readSourceProduct(source, handle);
+    }
     if (!product) {
-      problems.push(`${handle}: not found in ${sourceShop.name}.`);
+      problems.push(`${handle}: not found in ${isPublic ? lines[index] : sourceShop.name}.`);
       continue;
     }
     const sizeValues = sizeMaps[handle]?.sizes ?? null;
     const sizeChart = sizeMaps[handle]?.chart ?? null;
-    const copy = buildProductCopy(product, {
-      ...options, sizeValues, sizeChart, costs, rate: fx.rate, vendor: args.vendor, sourceStore: args.from,
-    });
-    const override = overrides[handle];
-    if (override) {
-      if (override.title) copy.input.title = override.title;
-      if (override.handle) copy.input.handle = productHandle(override.handle);
-      copy.title = copy.input.title;
-      copy.warnings.push(`Renamed for ${target.domain}: ${override.reason ?? 'as asked'}`);
+    let copy;
+    try {
+      copy = buildProductCopy(product, {
+        ...options, sizeValues, sizeChart, costs, rate: fx.rate, vendor: args.vendor, sourceStore,
+      });
+    } catch (error) {
+      // A public page that can't be copied is left out and listed. A store's own product stops the plan.
+      if (!isPublic) throw error;
+      skipped.push({ link: lines[index], reason: error.message });
+      continue;
     }
+    copy.sourceStore = sourceStore;
+    if (isPublic) {
+      copy.sourceUrl = sourceUrl;
+      copy.warnings.unshift(product.category
+        ? `Category: ${product.category.fullName} (from the title).`
+        : '**No Shopify category fits the title, so colours and sizes can\'t be connected.**');
+      copy.warnings.push(...brandWarnings(product, sourceStore));
+    }
+    const override = overrides[handle];
+    if (override) applyOverride(copy, override);
     // Not part of the approval code: it's a list of photos to replace later, not something created.
     copy.photoIssues = photoIssues(product);
     const existing = await findTargetProduct(target, copy.input.handle);
@@ -195,7 +239,7 @@ async function makePlan() {
       copy.existing = existing;
       // Copies this script made from the same product are updated. The store's own products only
       // get the size conversion they're listed for, and nothing else.
-      const ours = existing.copiedFrom === copiedFrom(args.from, product.id);
+      const ours = existing.copiedFrom === copiedFrom(sourceStore, product.id);
       if (ours || sizeValues) {
         const update = buildCopyUpdate(
           product,
@@ -213,13 +257,14 @@ async function makePlan() {
   const plan = {
     format: 1,
     createdAt: new Date().toISOString(),
-    source: { store: args.from, domain: source.domain, name: sourceShop.name, currency: sourceShop.currencyCode },
+    source: { store: args.from, domain: source?.domain ?? null, name: sourceShop.name, currency: sourceShop.currencyCode },
     target: { store: args.to, domain: target.domain, name: targetShop.name, currency: targetShop.currencyCode },
     fx: { from: sourceShop.currencyCode, to: targetShop.currencyCode, ...fx },
     options: { vendor: args.vendor ?? null, ...options },
     publications,
     products,
     updates,
+    ...(skipped.length ? { skipped } : {}),
   };
   plan.approvalCode = approvalCode(plan);
 
@@ -289,23 +334,29 @@ function planMarkdown(plan) {
           : '**Already copied: updated below.**')
         : `**Skipped: ${target.name} already has this web address.**`);
     }
-    return `| ${i + 1} | ${cell(p.title)} | ${cell(p.input.vendor)} | ${p.input.variants.length} | ${p.input.files.length} | `
+    const title = p.sourceUrl ? `[${cell(p.title)}](${p.sourceUrl})` : cell(p.title);
+    return `| ${i + 1} | ${title} | ${cell(p.input.vendor)} | ${p.input.variants.length} | ${p.input.files.length} | `
       + `${range(p.priceRows.map((r) => r.price))} | ${range(p.priceRows.map((r) => r.compareAtPrice))} | `
       + `**${range(p.priceRows.map((r) => r.newPrice))}** | ${range(p.priceRows.map((r) => r.newCompareAtPrice))} | ${cell(notes.join(' ') || '–')} |`;
   });
   return [
     `# Copy ${plan.products.length} products from ${source.name} to ${target.name}`,
     '',
-    `Rate: 1 ${fx.from} = ${fx.rate} ${fx.to} (${fx.date}, ${fx.source}). Prices are rounded to the nearest .95.`,
+    fx.kept
+      ? `Prices: ${fx.source}.`
+      : `Rate: 1 ${fx.from} = ${fx.rate} ${fx.to} (${fx.date}, ${fx.source}). Prices are rounded to the nearest .95.`,
     plan.publications?.length
       ? `All copies are Drafts, made available on ${plan.publications.map((p) => p.name).join(', ')}. Shoppers can't see them until they're set to Active. Approval code: \`${plan.approvalCode}\``
       : `All copies are Drafts and aren't added to any sales channel. Approval code: \`${plan.approvalCode}\``,
     plan.options.continueSelling ? 'Every variant keeps selling when out of stock.' : '',
     '',
-    `| # | Product | Vendor | Variants | Photos | Price (${fx.from}) | Was (${fx.from}) | Price (${fx.to}) | Was (${fx.to}) | Notes |`,
+    `| # | Product | Vendor | Variants | Photos | Price (${fx.from ?? 'source'}) | Was (${fx.from ?? 'source'}) | Price (${fx.to}) | Was (${fx.to}) | Notes |`,
     '|---|---|---|---:|---:|---:|---:|---:|---:|---|',
     ...rows,
     '',
+    ...(plan.skipped?.length
+      ? ['## Not copied', '', ...plan.skipped.map((s) => `- ${s.link}: ${s.reason}`), '']
+      : []),
     ...updateMarkdown(plan),
   ].join('\n');
 }
@@ -344,9 +395,10 @@ async function applyPlan() {
     const existing = await findTargetProduct(target, targetHandle);
     if (existing) {
       const sentByThisPlan = ['sending', 'unknown'].includes(previous?.status);
-      if (existing.copiedFrom === copiedFrom(plan.source.store, product.sourceId) && sentByThisPlan) {
+      const ours = existing.copiedFrom === copiedFrom(product.sourceStore ?? plan.source.store, product.sourceId);
+      if (ours && sentByThisPlan) {
         await check(product, existing.id);
-      } else if (existing.copiedFrom === copiedFrom(plan.source.store, product.sourceId)) {
+      } else if (ours) {
         save(handle, { status: 'earlier copy', reason: 'Copied before. Its changes are listed with the updates.' });
       } else {
         save(handle, { status: 'skipped', reason: `${plan.target.name} already has a product with this web address.` });
